@@ -1,0 +1,70 @@
+{
+  "checked_utc": "2026-12-20T04:58:51.665Z",
+  "license_evidence": "docs/source_licenses_verified.json",
+  "purpose": "Personal student educational project; noncommercial distribution with original authors and licenses retained.",
+  "unlicensed_optional_inputs": [
+    "data/raw/DSQ_For_Analysis.xlsx",
+    "data/raw/zenodo_pilot.csv",
+    "data/external/attack2023/Survey_Questions_and_Responses.xlsx",
+    "data/sdt/keller2026_items.csv",
+    "data/training/motivation_items.csv",
+    "data/training/sjt_items.csv",
+    "sources/eligibility/reittinger2025.pdf",
+    "sources/eligibility/reittinger2025.txt",
+    "sources/training/Effectiveness_SJT_R.R",
+    "sources/training/Effectiveness_SJT_SPSS.sps"
+  ],
+  "unlicensed_optional_inputs_tracked": 0,
+  "credential_scan": "No common private key, GitHub token, AWS key, Google API key or Slack token found in text files or 504 archive text entries.",
+  "dataset_redistribution_grants": [
+    {
+      "doi": "10.5281/zenodo.20576332",
+      "grants": [
+        "cc-by-4.0"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.6969369",
+      "grants": [
+        "cc-by-4.0"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.8252990",
+      "grants": [
+        "cc-by-nc-4.0"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.18483236",
+      "grants": [
+        "cc-by-4.0"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.10778925",
+      "grants": [
+        "cc-by-4.0"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.7298506",
+      "grants": [
+        "cc-by-4.0"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.17405933",
+      "grants": [
+        "cc-by-4.0"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.13348080",
+      "grants": [
+        "cc-by-4.0"
+      ]
+    }
+  ],
+  "limits": "Single assistant qualitative coding; no original Assal transcript release, independent rater validation or causal confirmation asserted."
+}

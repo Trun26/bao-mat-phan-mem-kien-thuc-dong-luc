@@ -50,10 +50,11 @@
       "title": "Vulnerabilities in Open-Source Dependencies: A Developer's Perspective",
       "author": "Anna Makarudze",
       "kind": "Masters thesis research artifacts",
-      "license": "Copyright Blekinge Institute of Technology; local scholarly analysis, no open redistribution license inferred",
+      "license": "CC BY 4.0. Official DataCite rightsList and Zenodo Rights section verified 2026-12-20. Copyright Blekinge Institute of Technology retained.",
       "domain": "software_security",
       "data_kind": "Published structured interview responses and author coding tables; not all original transcript PDFs obtained",
-      "full_assal_validation": false
+      "full_assal_validation": false,
+      "license_verification": "docs/source_licenses_verified.json"
     },
     {
       "id": "psychsafety",

@@ -242,7 +242,8 @@
         "61 empty/unavailable Q8–Q24 cells are retained as missing in the source audit, not converted to negative statements.",
         "Profile P identifiers are not joined to response R identifiers."
       ],
-      "license": "Copyright BTH; local scholarly analysis. Do not assume a general open redistribution license.",
+      "license": "CC BY 4.0. Official DataCite rightsList and Zenodo Rights section verified 2026-12-20. Copyright Blekinge Institute of Technology retained.",
+      "license_verification": "docs/source_licenses_verified.json",
       "reviewed_units": 296,
       "reviewed_percent_of_included_units": 100
     },
@@ -24860,9 +24861,9 @@
   "repeated_calculations": {
     "n": 3,
     "hashes": [
-      "73657d93e8e8fd9d6a57a4308d0389b854c7f37abeb927e50ce0703a7972254b",
-      "73657d93e8e8fd9d6a57a4308d0389b854c7f37abeb927e50ce0703a7972254b",
-      "73657d93e8e8fd9d6a57a4308d0389b854c7f37abeb927e50ce0703a7972254b"
+      "8a0d12d05d665af163e0fb0d0f8303cbad396b9541a8fd1c5b56d5e1f169daf6",
+      "8a0d12d05d665af163e0fb0d0f8303cbad396b9541a8fd1c5b56d5e1f169daf6",
+      "8a0d12d05d665af163e0fb0d0f8303cbad396b9541a8fd1c5b56d5e1f169daf6"
     ],
     "identical": true,
     "independent_experiments": false

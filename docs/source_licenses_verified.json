@@ -1,0 +1,578 @@
+{
+  "checked_utc": "2026-12-20T04:57:41.706Z",
+  "records": [
+    {
+      "doi": "10.5281/zenodo.20576332",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.20576332",
+      "status": 200,
+      "title": [
+        {
+          "title": "Vulnerabilities in Open-Source Dependencies: A Developer's Perspective"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Makarudze, Anna",
+          "nameType": "Personal",
+          "givenName": "Anna",
+          "familyName": "Makarudze",
+          "affiliation": [
+            "Blekinge Institute of Technology"
+          ],
+          "nameIdentifiers": []
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "Blekinge Institute of Technology",
+          "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+        }
+      ],
+      "landing": "https://zenodo.org/doi/10.5281/zenodo.20576332",
+      "dates": [
+        {
+          "date": "2026-06-07",
+          "dateType": "Issued"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.6969369",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.6969369",
+      "status": 200,
+      "title": [
+        {
+          "title": "Artifacts Package - \"Software Security during Modern Code Review: The Developer's Perspective\""
+        }
+      ],
+      "creators": [
+        {
+          "name": ", Larissa",
+          "nameType": "Personal",
+          "givenName": "Larissa",
+          "familyName": "",
+          "affiliation": [
+            "Braz"
+          ],
+          "nameIdentifiers": [
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0000-0003-2104-788X",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": ", Alberto",
+          "nameType": "Personal",
+          "givenName": "Alberto",
+          "familyName": "",
+          "affiliation": [
+            "Bacchelli"
+          ],
+          "nameIdentifiers": [
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0000-0003-0193-6823",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "Open Access",
+          "rightsUri": "info:eu-repo/semantics/openAccess"
+        }
+      ],
+      "landing": "https://zenodo.org/record/6969369",
+      "dates": [
+        {
+          "date": "2022-07-21",
+          "dateType": "Issued"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.8252990",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.8252990",
+      "status": 200,
+      "title": [
+        {
+          "title": "Source Code and Interviews with Industry Experts Regarding Compliance Management of IaC-Based Deployments During Runtime"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Falazi, Ghareeb",
+          "nameType": "Personal",
+          "givenName": "Ghareeb",
+          "familyName": "Falazi",
+          "affiliation": [
+            "University of Stuttgart"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0002-8064-9293",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Harzenetter, Lukas",
+          "nameType": "Personal",
+          "givenName": "Lukas",
+          "familyName": "Harzenetter",
+          "affiliation": [
+            "University of Stuttgart"
+          ],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Képes, Kálmán",
+          "nameType": "Personal",
+          "givenName": "Kálmán",
+          "familyName": "Képes",
+          "affiliation": [
+            "University of Stuttgart"
+          ],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Leymann, Frank",
+          "nameType": "Personal",
+          "givenName": "Frank",
+          "familyName": "Leymann",
+          "affiliation": [
+            "University of Stuttgart"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0002-9123-259X",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Breitenbücher, Uwe",
+          "nameType": "Personal",
+          "givenName": "Uwe",
+          "familyName": "Breitenbücher",
+          "affiliation": [
+            "Reutlingen University"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0002-8816-5541",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Ntentos, Evangelos",
+          "nameType": "Personal",
+          "givenName": "Evangelos",
+          "familyName": "Ntentos",
+          "affiliation": [
+            "University of Vienna"
+          ],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Zdun, Uwe",
+          "nameType": "Personal",
+          "givenName": "Uwe",
+          "familyName": "Zdun",
+          "affiliation": [
+            "University of Vienna"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0002-6233-2591",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Becker, Martin",
+          "nameType": "Personal",
+          "givenName": "Martin",
+          "familyName": "Becker",
+          "affiliation": [
+            "IBM (Germany)"
+          ],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Heldwein, Elena",
+          "nameType": "Personal",
+          "givenName": "Elena",
+          "familyName": "Heldwein",
+          "affiliation": [
+            "IBM (Germany)"
+          ],
+          "nameIdentifiers": []
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution Non Commercial 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-nc-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "landing": "https://zenodo.org/doi/10.5281/zenodo.8252990",
+      "dates": [
+        {
+          "date": "2023-08-16",
+          "dateType": "Issued"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.18483236",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.18483236",
+      "status": 200,
+      "title": [
+        {
+          "title": "Psychological Safety in Software Development: Interview Transcripts, Coding Schema, and Empirical Dataset"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Silva de Santana, Beatriz",
+          "nameType": "Personal",
+          "givenName": "Beatriz",
+          "familyName": "Silva de Santana",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0003-4048-1921",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ],
+          "affiliation": []
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "landing": "https://zenodo.org/doi/10.5281/zenodo.18483236",
+      "dates": [
+        {
+          "date": "2026-02-04",
+          "dateType": "Issued"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.10778925",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.10778925",
+      "status": 200,
+      "title": [
+        {
+          "title": "Replication Package of Understanding Developers Well-Being and Productivity: a 2-year Longitudinal Analysis during the COVID-19 Pandemic"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Russo, Daniel",
+          "nameType": "Personal",
+          "givenName": "Daniel",
+          "familyName": "Russo",
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0001-7253-101X",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ],
+          "affiliation": []
+        },
+        {
+          "name": "Hanel, Paul",
+          "nameType": "Personal",
+          "givenName": "Paul",
+          "familyName": "Hanel",
+          "nameIdentifiers": [],
+          "affiliation": []
+        },
+        {
+          "name": "van Berkel, Niels",
+          "nameType": "Personal",
+          "givenName": "Niels",
+          "familyName": "van Berkel",
+          "nameIdentifiers": [],
+          "affiliation": []
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "landing": "https://zenodo.org/doi/10.5281/zenodo.10778925",
+      "dates": [
+        {
+          "date": "2024-03-04",
+          "dateType": "Issued"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.7298506",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.7298506",
+      "status": 200,
+      "title": [
+        {
+          "title": "Supplementary Materials: Developers Activity Satisfaction and Performance during the COVID-19 Pandemic"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Russo, Daniel",
+          "givenName": "Daniel",
+          "familyName": "Russo",
+          "affiliation": [
+            "Aalborg University"
+          ],
+          "nameIdentifiers": [
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0000-0001-7253-101X",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Hanel, Paul H. P.",
+          "givenName": "Paul H. P.",
+          "familyName": "Hanel",
+          "affiliation": [
+            "University of Essex"
+          ],
+          "nameIdentifiers": [
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0000-0002-3225-1395",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Altnickel, Seraphina",
+          "givenName": "Seraphina",
+          "familyName": "Altnickel",
+          "affiliation": [],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "van Berkel, Niels",
+          "givenName": "Niels",
+          "familyName": "van Berkel",
+          "affiliation": [
+            "Aalborg University"
+          ],
+          "nameIdentifiers": [
+            {
+              "schemeUri": "https://orcid.org",
+              "nameIdentifier": "https://orcid.org/0000-0001-5106-7692",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        },
+        {
+          "rights": "Open Access",
+          "rightsUri": "info:eu-repo/semantics/openAccess"
+        }
+      ],
+      "landing": "https://zenodo.org/record/7298506",
+      "dates": [
+        {
+          "date": "2022-11-07",
+          "dateType": "Issued"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.17405933",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.17405933",
+      "status": 200,
+      "title": [
+        {
+          "title": "Game-Based Learning for Large-Scale Online Education: Replication Dataset and Materials"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Pande, Jeetendra",
+          "nameType": "Personal",
+          "givenName": "Jeetendra",
+          "familyName": "Pande",
+          "nameIdentifiers": [],
+          "affiliation": []
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "landing": "https://zenodo.org/doi/10.5281/zenodo.17405933",
+      "dates": [
+        {
+          "date": "2025-10-21",
+          "dateType": "Issued"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.13348080",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.13348080",
+      "status": 200,
+      "title": [
+        {
+          "title": "A Developer-Centric Study Exploring Mobile Application Security Practices and Challenges"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Peruma, Anthony",
+          "nameType": "Personal",
+          "givenName": "Anthony",
+          "familyName": "Peruma",
+          "affiliation": [
+            "University of Hawaiʻi at Mānoa"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0003-2585-657X",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        },
+        {
+          "name": "Huo, Timothy",
+          "nameType": "Personal",
+          "givenName": "Timothy",
+          "familyName": "Huo",
+          "affiliation": [
+            "University of Hawaiʻi at Mānoa"
+          ],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Araújo, Ana",
+          "nameType": "Personal",
+          "givenName": "Ana",
+          "familyName": "Araújo",
+          "affiliation": [
+            "University of Hawaiʻi at Mānoa"
+          ],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Imanaka, Jake",
+          "nameType": "Personal",
+          "givenName": "Jake",
+          "familyName": "Imanaka",
+          "affiliation": [
+            "University of Hawaiʻi at Mānoa"
+          ],
+          "nameIdentifiers": []
+        },
+        {
+          "name": "Kazman, Rick",
+          "nameType": "Personal",
+          "givenName": "Rick",
+          "familyName": "Kazman",
+          "affiliation": [
+            "University of Hawaiʻi at Mānoa"
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "0000-0003-0392-2783",
+              "nameIdentifierScheme": "ORCID"
+            }
+          ]
+        }
+      ],
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemeUri": "https://spdx.org/licenses/",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "landing": "https://zenodo.org/doi/10.5281/zenodo.13348080",
+      "dates": [
+        {
+          "date": "2024-08-19",
+          "dateType": "Issued"
+        }
+      ]
+    }
+  ],
+  "paper": {
+    "doi": "10.1093/cybsec/tyaf005",
+    "metadata_url": "https://api.crossref.org/works/10.1093/cybsec/tyaf005",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              3,
+              12
+            ]
+          ],
+          "date-time": "2025-03-12T00:00:00Z",
+          "timestamp": 1741737600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 70,
+        "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+      }
+    ]
+  },
+  "interpretation": "Explicit Creative Commons grants verified from the official DOI metadata. Copyright notices remain; they are not treated as a prohibition of the accompanying Creative Commons grant. No license inferred merely from public availability."
+}

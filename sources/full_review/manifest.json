@@ -62,7 +62,8 @@
         "61 empty/unavailable Q8–Q24 cells are retained as missing in the source audit, not converted to negative statements.",
         "Profile P identifiers are not joined to response R identifiers."
       ],
-      "license": "Copyright BTH; local scholarly analysis. Do not assume a general open redistribution license."
+      "license": "CC BY 4.0. Official DataCite rightsList and Zenodo Rights section verified 2026-12-20. Copyright Blekinge Institute of Technology retained.",
+      "license_verification": "docs/source_licenses_verified.json"
     },
     {
       "id": "iac",

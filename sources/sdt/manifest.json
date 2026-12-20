@@ -439,6 +439,6 @@
       "explanation": "Only the 300-person confirmatory sample is used. The 192-person exploratory file in this ZIP is excluded because it overlaps the Russo longitudinal study. Zero exact matches in inspected recruitment ID fields is supporting evidence, not proof against all possible undisclosed overlap."
     },
     "coverage": "Task-specific needs in software developers, not security-specific behavior. Uses adapted two/two/three-item scales, unlike the six-item general scales in the longitudinal study.",
-    "license": "No explicit reuse license located in the ZIP README or inspected landing page; local study only pending reuse clarification."
+    "license": "CC BY 4.0. Verified in official DataCite rightsList 2026-12-20; see docs/source_licenses_verified.json."
   }
 }

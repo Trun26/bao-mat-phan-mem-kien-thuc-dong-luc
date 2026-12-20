@@ -16,3 +16,5 @@ Mã nguồn triển khai thuộc project của sinh viên Đào Quốc Trung. C�
 Hình chụp giao diện của project, sơ đồ quy trình và biểu đồ C/R/A trong assets/report được tạo từ chương trình và số liệu đã nêu; ảnh và bảng lấy từ bài báo giữ công trạng Assal và cộng sự. File nguồn tạo biểu đồ và bảng số được lưu cạnh hình. Các trường hợp chưa rõ giấy phép nằm trong docs/OPTIONAL_INPUTS.md và không được công khai dữ liệu dòng.
 
 Các thư viện npm có giấy phép riêng trong gói tương ứng; package-lock.json khóa phiên bản để cài lại bằng npm ci.
+
+Chứng cứ giấy phép mới nhất: [source_licenses_verified.json](docs/source_licenses_verified.json). Các manifest Framework, Full Review và Russo confirmatory đã cập nhật giấy phép theo metadata chính thức; các checksum và dữ liệu phản hồi gốc không đổi. [publication_audit.json](docs/publication_audit.json) xác nhận không track các đầu vào phụ chưa rõ giấy phép.
