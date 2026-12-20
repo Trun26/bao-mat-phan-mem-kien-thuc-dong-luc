@@ -1,2 +1,2 @@
 @echo off
-call "%~dp0project\CHAY_WEB.cmd"
+call "%~dp0bao-mat-phan-mem-kien-thuc-dong-luc\CHAY_WEB.cmd"

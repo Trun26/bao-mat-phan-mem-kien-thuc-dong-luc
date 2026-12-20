@@ -19,7 +19,7 @@ Cần **Node.js 24.x** và npm. Không cần Python hoặc Docker.
 
 ```powershell
 git clone https://github.com/Trun26/bao-mat-phan-mem-kien-thuc-dong-luc.git
-cd bao-mat-phan-mem-kien-thuc-dong-luc/project
+cd bao-mat-phan-mem-kien-thuc-dong-luc/bao-mat-phan-mem-kien-thuc-dong-luc
 npm ci
 npm run verify
 npm start

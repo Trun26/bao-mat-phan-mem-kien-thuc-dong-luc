@@ -4,21 +4,21 @@
 Môn **AN TOÀN BẢO MẬT HỆ THỐNG THÔNG TIN**.
 Giảng viên hướng dẫn: **Phạm Trọng Huynh**.
 
-Toàn bộ chương trình và tài nguyên được đặt trong **[project](project)** để trang chính gọn và dễ tìm. Các đường dẫn mã nguồn trong báo cáo được tính từ thư mục này.
+Toàn bộ chương trình và tài nguyên được đặt trong **[bao-mat-phan-mem-kien-thuc-dong-luc](bao-mat-phan-mem-kien-thuc-dong-luc)** để trang chính gọn và dễ tìm. Các đường dẫn mã nguồn trong báo cáo được tính từ thư mục này.
 
 | Cần xem | Mở tại đây |
 | --- | --- |
-| Hướng dẫn đầy đủ và phạm vi kết quả | [project/README.md](project/README.md) |
-| Mã nguồn xử lý | [lib](project/lib), [scripts](project/scripts), [máy chủ](project/server.mjs) |
-| Giao diện phần mềm | [public](project/public) |
-| Dữ liệu và mô hình | [data](project/data), [nguồn và checksum](project/sources) |
-| Kết quả chính | [bản tổng hợp](project/docs/Ket_qua_nghien_cuu_hoan_chinh.md), [các bảng CSV/JSON](project/results) |
-| Hình trong báo cáo | [7 hình và chú thích](project/assets/report) |
-| Nguồn và giấy phép | [ghi công tác giả](project/THIRD_PARTY_NOTICES.md), [metadata DOI đã xác minh](project/docs/source_licenses_verified.json) |
+| Hướng dẫn đầy đủ và phạm vi kết quả | [bao-mat-phan-mem-kien-thuc-dong-luc/README.md](bao-mat-phan-mem-kien-thuc-dong-luc/README.md) |
+| Mã nguồn xử lý | [lib](bao-mat-phan-mem-kien-thuc-dong-luc/lib), [scripts](bao-mat-phan-mem-kien-thuc-dong-luc/scripts), [máy chủ](bao-mat-phan-mem-kien-thuc-dong-luc/server.mjs) |
+| Giao diện phần mềm | [public](bao-mat-phan-mem-kien-thuc-dong-luc/public) |
+| Dữ liệu và mô hình | [data](bao-mat-phan-mem-kien-thuc-dong-luc/data), [nguồn và checksum](bao-mat-phan-mem-kien-thuc-dong-luc/sources) |
+| Kết quả chính | [bản tổng hợp](bao-mat-phan-mem-kien-thuc-dong-luc/docs/Ket_qua_nghien_cuu_hoan_chinh.md), [các bảng CSV/JSON](bao-mat-phan-mem-kien-thuc-dong-luc/results) |
+| Hình trong báo cáo | [7 hình và chú thích](bao-mat-phan-mem-kien-thuc-dong-luc/assets/report) |
+| Nguồn và giấy phép | [ghi công tác giả](bao-mat-phan-mem-kien-thuc-dong-luc/THIRD_PARTY_NOTICES.md), [metadata DOI đã xác minh](bao-mat-phan-mem-kien-thuc-dong-luc/docs/source_licenses_verified.json) |
 
 ## Chạy phần mềm
 
-Cài Node.js 24.x, tải repository và mở thư mục **project** bằng Visual Studio Code. Trong terminal của thư mục project, chạy:
+Cài Node.js 24.x, tải repository và mở thư mục **bao-mat-phan-mem-kien-thuc-dong-luc** bằng Visual Studio Code. Trong terminal của thư mục này, chạy:
 
 ```powershell
 npm ci
@@ -28,4 +28,4 @@ npm start
 
 Mở **http://127.0.0.1:3039/#corpus-review**. Trên Windows cũng có thể bấm **CHAY_WEB.cmd** ở trang gốc sau khi tải về và giải nén.
 
-Phần chính đối chiếu khung Assal trên ba nguồn thứ cấp, gồm 448 đơn vị văn bản và 247 bản ghi bằng chứng. Đây là phân tích định tính được trợ lý hỗ trợ, chưa có người mã hóa độc lập; không nhận là kiểm chứng nhân quả hoặc chạy lại checkpoint học máy. Đầu vào phụ chưa rõ quyền phân phối lại được ghi riêng trong [hướng dẫn dữ liệu phụ](project/docs/OPTIONAL_INPUTS.md).
+Phần chính đối chiếu khung Assal trên ba nguồn thứ cấp, gồm 448 đơn vị văn bản và 247 bản ghi bằng chứng. Đây là phân tích định tính được trợ lý hỗ trợ, chưa có người mã hóa độc lập; không nhận là kiểm chứng nhân quả hoặc chạy lại checkpoint học máy. Đầu vào phụ chưa rõ quyền phân phối lại được ghi riêng trong [hướng dẫn dữ liệu phụ](bao-mat-phan-mem-kien-thuc-dong-luc/docs/OPTIONAL_INPUTS.md).

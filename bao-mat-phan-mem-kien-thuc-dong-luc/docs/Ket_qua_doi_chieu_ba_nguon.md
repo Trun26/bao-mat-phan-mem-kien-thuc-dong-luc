@@ -1,17 +1,4 @@
-import fs from 'node:fs/promises';
-import {analyzeResearchEvaluation} from '../lib/research_evaluation.mjs';
-const root=new URL('../',import.meta.url),r=await analyzeResearchEvaluation();
-await fs.writeFile(new URL('results/research_evaluation.json',root),JSON.stringify(r,null,2)+'\n');
-const cell=v=>'"'+String(v??'').replaceAll('"','""')+'"';
-async function csv(file,cols,rows){await fs.writeFile(new URL('results/'+file,root),'\ufeff'+cols.join(',')+'\n'+rows.map(row=>cols.map(k=>cell(row[k])).join(',')).join('\n')+'\n');}
-const rows=r.evidence.map(e=>({study:e.study,id:e.id,participant_key:e.participant_key,source:JSON.stringify(e.source),anchor:e.anchor,codes:e.codes.join(';'),competence:e.states.competence,relatedness:e.states.relatedness,autonomy:e.states.autonomy,retain_strict:e.retain_strict,reason_vi:e.scope_reason_vi,coding_status:e.coding_status,paraphrase_vi:e.paraphrase_vi}));
-await csv('research_evidence_audit.csv',Object.keys(rows[0]),rows);
-const sensitivity=r.scenarios.flatMap(s=>s.studies.map(st=>({scenario:s.id,study:st.id,selected_excerpts:st.selected_excerpts,competence_support:st.counts.competence.supporting_evidence,competence_barrier:st.counts.competence.barrier_evidence,relatedness_support:st.counts.relatedness.supporting_evidence,autonomy_support:st.counts.autonomy.supporting_evidence,scope:'Selected draft examples only; no prevalence or causal estimates'})));
-await csv('research_sensitivity.csv',Object.keys(sensitivity[0]),sensitivity);
-const lopo=r.scenarios.flatMap(s=>s.studies.flatMap(st=>st.leave_one_participant_out.map(v=>({scenario:s.id,study:st.id,removed_participant_key:v.removed_participant_key,remaining_excerpts:v.selected_excerpts,competence_support:v.counts.competence.supporting_evidence,competence_barrier:v.counts.competence.barrier_evidence,relatedness_support:v.counts.relatedness.supporting_evidence,autonomy_support:v.counts.autonomy.supporting_evidence,scope:'Delete one selected participant key; not a new dataset or validation fold'}))));
-await csv('research_leave_one_out.csv',Object.keys(lopo[0]),lopo);
-const scenarios=r.scenarios.map(s=>`| ${s.id} | ${s.selected_excerpts} | ${s.counts.competence.supporting_evidence} / ${s.counts.competence.barrier_evidence} | ${s.counts.relatedness.supporting_evidence} | ${s.counts.autonomy.supporting_evidence} |`).join('\n');
-await fs.writeFile(new URL('docs/Ket_qua_doi_chieu_ba_nguon.md',root),`# Kết quả đối chiếu khung Assal trên ba nguồn bảo mật
+# Kết quả đối chiếu khung Assal trên ba nguồn bảo mật
 
 Đào Quốc Trung · 15/12/2026 · bài gốc DOI [10.1093/cybsec/tyaf005](https://doi.org/10.1093/cybsec/tyaf005).
 
@@ -45,9 +32,10 @@ Ba corpus phỏng vấn công khai có cung cấp bằng chứng phù hợp vớ
 
 | Phạm vi | Số đoạn | Năng lực: hỗ trợ / rào cản | Gắn kết: hỗ trợ | Tự chủ: hỗ trợ |
 |---|---:|---:|---:|---:|
-${scenarios}
+| selected_draft | 21 | 1 / 6 | 2 | 2 |
+| strict_security_self_report | 11 | 1 / 6 | 1 | 1 |
 
-${r.interpretation.conclusion_vi}
+Khó khăn về kiến thức bảo mật xuất hiện trong ví dụ của cả ba nguồn, kể cả khi loại phát biểu giả định và hỗ trợ kiến trúc. Bằng chứng gắn kết và tự chủ mỏng, nhạy với tiêu chí chọn đoạn; chưa đủ kiểm tra các quan hệ và vòng phản hồi của Assal. Đây là kết quả đánh giá khả năng áp dụng trên dữ liệu thứ cấp.
 
 Khi dùng tiêu chí chặt hơn, ví dụ tự chủ của nguồn thư viện bị loại vì hành động là giả định; ví dụ hỗ trợ của IaC bị loại vì nói về giải thích kiến trúc. Chưa đủ chứng cứ trong một đoạn không đồng nghĩa người tham gia thiếu động lực hoặc mô hình sai. Bỏ một ví dụ duy nhất có thể làm mất một thành phần trong một nguồn; xem khoảng đếm trong JSON và research_leave_one_out.csv. Không có ước lượng hướng tác động hoặc vòng phản hồi từ các đoạn chọn lọc này.
 
@@ -68,8 +56,6 @@ Khi dùng tiêu chí chặt hơn, ví dụ tự chủ của nguồn thư viện 
 
 ## Chạy lại
 
-Trong thư mục project: npm.cmd run research. Xem results/research_evaluation.json, research_evidence_audit.csv, research_sensitivity.csv và research_leave_one_out.csv. Chạy npm.cmd run verify để kiểm tra toàn bộ chương trình. Mở web bằng CHAY_WEB.cmd; trang Dữ liệu kiểm chứng Assal có phần Kết quả đối chiếu ba nguồn.
+Trong thư mục mã nguồn của đề tài: npm.cmd run research. Xem results/research_evaluation.json, research_evidence_audit.csv, research_sensitivity.csv và research_leave_one_out.csv. Chạy npm.cmd run verify để kiểm tra toàn bộ chương trình. Mở web bằng CHAY_WEB.cmd; trang Dữ liệu kiểm chứng Assal có phần Kết quả đối chiếu ba nguồn.
 
 Chưa tạo Word/PPT. Giữ rõ các hạn chế khi dùng kết quả để chuẩn bị báo cáo.
-`);
-console.log(JSON.stringify({studies:r.distinct_security_study_corpora,selected:r.selected_excerpts,strict:r.scenarios[1].selected_excerpts,repeats_identical:r.repeats.all_identical,relations_estimated:r.interpretation.relations_estimated}));
