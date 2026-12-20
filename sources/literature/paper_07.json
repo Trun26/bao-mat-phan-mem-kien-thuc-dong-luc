@@ -1,0 +1,47 @@
+{
+  "doi": "10.1109/tse.2023.3235684",
+  "title": "DASP: A Framework for Driving the Adoption of Software Security Practices",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "venue": "IEEE Transactions on Software Engineering",
+  "type": "journal-article",
+  "authors": [
+    {
+      "given": "Enrique",
+      "family": "Larios-Vargas"
+    },
+    {
+      "given": "Omar",
+      "family": "Elazhary"
+    },
+    {
+      "given": "Soroush",
+      "family": "Yousefi"
+    },
+    {
+      "given": "Derek",
+      "family": "Lowlind"
+    },
+    {
+      "given": "Michael L. W.",
+      "family": "Vliek"
+    },
+    {
+      "given": "Margaret-Anne",
+      "family": "Storey"
+    }
+  ],
+  "published": [
+    [
+      2023,
+      4,
+      1
+    ]
+  ],
+  "url": "https://doi.org/10.1109/tse.2023.3235684",
+  "links": [
+    {
+      "url": "http://xplorestaging.ieee.org/ielx7/32/10103953/10014531.pdf?arnumber=10014531",
+      "content_type": "unspecified"
+    }
+  ]
+}

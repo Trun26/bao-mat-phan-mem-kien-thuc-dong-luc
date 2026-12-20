@@ -1,0 +1,6 @@
+AnswerOption,Count
+"('Apple Appstore', 'Google Play', 'Microsoft Store')",2
+"('Apple Appstore', 'Google Play', 'Other')",2
+"('Apple Appstore', 'Microsoft Store', 'Other')",1
+"('Google Play', 'Microsoft Store', 'Other')",1
+"('Amazon Appstore', 'Apple Appstore', 'Google Play')",1

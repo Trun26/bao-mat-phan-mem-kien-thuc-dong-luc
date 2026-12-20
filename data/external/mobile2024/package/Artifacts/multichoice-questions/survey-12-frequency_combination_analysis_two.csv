@@ -1,0 +1,7 @@
+AnswerOption,Count
+"('Adherence to secure coding practices', 'Test the app using penetration and other security-related testing tools')",47
+"('Adherence to secure coding practices', 'Conduct regular security audits or reviews')",39
+"('Conduct regular security audits or reviews', 'Test the app using penetration and other security-related testing tools')",28
+"('Adherence to secure coding practices', 'Other')",2
+"('Conduct regular security audits or reviews', 'Other')",2
+"('Other', 'Test the app using penetration and other security-related testing tools')",1

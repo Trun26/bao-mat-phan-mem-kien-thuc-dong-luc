@@ -1,0 +1,1685 @@
+
+=== PAGE 1 ===
+1/25 
+Audio file 
+audio1949530111.m4a 
+Transcript 
+00:00:01 Interviewer
+É, eu prefiro geralmente fazer em português quando a
+pessoa também fala português, porque eu acho que fala
+mais, sabe?
+00:00:07 Participant 6
+Sim, tudo bem, sem problema.
+00:00:09 Interviewer
+É, então é você pode me dar uma breve descrição do seu
+trabalho atual.
+00:00:17 Participant 6
+Meu trabalho atual, eu sou só é senior software engineer
+00:00:21 Participant 6
+Há trabalho muito com arquitetura de sistemas, mas
+também ainda desenvolvo.
+00:00:28 Participant 6
+Relativamente, bastante.
+00:00:30 Participant 6
+E faço muito code review também tanto code review como
+design review.
+00:00:38 Interviewer
+E há quanto tempo que?
+00:00:38 Interviewer
+Você faz no trabalho.
+00:00:41 Participant 6
+Você está dizendo em na minha carreira em geral, ou.
+00:00:45 Interviewer
+Ah não só desse último...
+00:00:45 Participant 6
+Da empresa? 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30 
+senior developer
+reviews code often 
+=== PAGE 2 ===
+2/25
+00:00:47 Participant 6
+Nesse último? 5 anos.
+00:00:48 Participant 6
+Que eu fiz, né?
+00:00:49 Interviewer
+Certo. E como software developer em geral?
+00:00:52 Participant 6
+Hmm software developer em geral, ih...
+00:00:55 Participant 6
+Há, acho que profissionalmente.
+00:01:01 Participant 6
+Uns 17 anos profissionalmente, não é isso?
+00:01:06 Interviewer
+E você disse que no seu trabalho atual, está envolvido com
+code review, o quanto que você diria que você passa com
+code review?
+00:01:16 Participant 6
+Revisando o código dos outros. Eu diria que eu passo em
+torno de.
+00:01:23 Participant 6
+Uma meia hora por dia.
+00:01:25 Interviewer
+Certo. 5 dias por semana, meia hora por dia.
+00:01:30 Interviewer
+Por que que você faz code review?
+00:01:33 Participant 6
+Há. Bom tenha.
+00:01:36 Participant 6
+A resposta oficial é que é política da empresa.
+00:01:40 Participant 6
+A, mas fora isso, é.
+00:01:43 Participant 6 
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59 
+reviews code often
+company policy 
+=== PAGE 3 ===
+3/25
+Se não existisse isso na empresa, é uma coisa que eu faria
+de qualquer forma. Eu tentaria.
+00:01:52 Participant 6
+Não, não vou dizer impor, mas a sugerir essa política.
+00:01:57 Participant 6
+Porque a existe uma quantidade muito grande de de de de
+problemas que, independentemente da qualidade da pessoa
+que escreveu É Ela acaba fazendo e que precisa de um outro
+par de olhos para achar.
+00:02:12 Participant 6
+Há   um outro motivo é numa empresa do tamanho que eu
+trabalho, tem uma empresa muito grande, é uma empresa
+global.
+00:02:21 Participant 6
+Tem literalmente milhares de de engenheiros trabalhando
+com essa empresa.
+00:02:26 Participant 6
+E quando a gente chega num?
+00:02:29 Participant 6
+Num patamar desse, a gente precisa ter um certo nível de
+padronização, não é?
+00:02:35 Participant 6
+De de do. Do.
+00:02:36 Participant 6
+Código de como são feitas as coisas.
+00:02:39 Participant 6
+A porque quando a gente está desenvolvendo alguma coisa,
+existem diversas maneiras de fazer... de implementar uma
+coisa.
+00:02:49 Participant 6
+Muitas dessas maneiras, são maneiras suficientemente
+boas, suficientemente corretas
+00:02:55 Participant 6
+A mas se a gente permite que que haja um nível de...
+00:03:03 Participant 6
+De libertinagem dentro da empresa, que permita que cada 
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83 
+values code review
+does cr to keep code standards 
+=== PAGE 4 ===
+4/25
+De libertinagem dentro da empresa, que permita que cada
+um faça de um jeito diferente. A gente nunca... vai virar.
+00:03:10 Participant 6
+Uma bagunça, não é? E isso dificulta muito, muito,
+principalmente quando existe projeto que é...
+00:03:18 Participant 6
+Que que tem que ser feito por diversos times e um time tem
+que entender o código do outro. A ou então empresas onde
+existe muita mobilidade interna, onde a uma pessoa pode
+trabalhar em diversos time. Ou uma pessoa, trabalha em
+um time que é horizontal, que tem que colaborar com
+outros times.
+00:03:34 Participant 6
+Em uma situação dessas se a gente não tem um nível de
+padronização a gente é, fica muito mais difícil, fica muito
+mais... tem muito mais fricção.
+00:03:43 Participant 6
+O trabalho e o projeto acaba demorando um pouco mais
+por causa dessas.
+00:03:47 Participant 6
+Fricções. O Code Review Ele ajuda a manter essa
+padronização
+00:03:53 Participant 6
+De novo, independentemente da qualidade da pessoa que
+tá escrevendo, é muito fácil a gente se esquecer uma vez ou
+outra de é qual que é a maneira que a empresa escolheu
+para fazer aquela aquele determinado aquela determinada
+tarefa, né?
+00:04:07 Participant 6
+De de de implementação. E code review ajuda esse segundo
+par de olhos ajuda porque é uma vez que que a gente está
+lendo um código e eu não consigo entender direito esse
+código, eu preciso falar pra pessoa.
+00:04:20 Participant 6
+Olha, não é só que não está claro.
+00:04:22 Participant 6
+Para mim. Está claro para a...
+00:04:23 Participant 6
+Pessoa que está escrevendo, o que é muito comum, né? 
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104 
+does cr to keep code standards
+standards to increase code understandability
+without standards the project takes more time 
+=== PAGE 5 ===
+5/25
+00:04:25 Participant 6
+Pessoa que tá escrevendo realmente entende
+00:04:27 Participant 6
+Tudo que ela está fazendo.
+00:04:28 Participant 6
+Mas não necessariamente vai ser a uma coisa que vai ser
+fácil para outros engenheiros lerem. E como eu disse para
+uma empresa que seja uma empresa de tamanho médio
+para cima, é a capacidade de entender o código dos outros.
+É essencial. É uma coisa bastante crítica. E o code review é
+ele, dá uma certa, um nível de garantia de que esse esse
+nível de entendimento vai vai estar sempre na no codebase
+da empresa.
+00:04:58 Interviewer
+OK, então você estava descrevendo alguns tipos de
+comportamentos durante o código que você procura
+enquanto está fazendo a revisão de código. Por exemplo, se
+está de.
+00:05:09 Interviewer
+Acordo com o.
+00:05:10 Interviewer
+Padrão que a empresa faz em geral. Existe algum outros
+outros tipos de problema que você olha no código? Durante
+uma revisão de código?
+00:05:19 Participant 6
+A gente sempre procura
+00:05:22 Participant 6
+Problemas clássicos, não é? É, por exemplo, se o código
+está testado ou não, está testado é se o código está
+tratando de de de falhas que podem acontecer, é de acordo
+com dependências externas, não é?
+00:05:40 Participant 6
+Se o código...
+00:05:41 Participant 6
+Não só se tem teste, mas se ele é testável, né? Às vezes a
+pessoa está trabalhando num num framework.
+00:05:46 Participant 6
+E ela esquece que as pessoas que vão usar aquele 
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123
+124
+125 
+standards to increase code understandability
+does cr to keep code standards
+looks if the code is tested
+looks if code handles exceptions
+looks if code is in accordance with external libraries
+looks if code is testable 
+=== PAGE 6 ===
+6/25
+E ela esquece que as pessoas que vão usar aquele
+framework vão precisar escrever Unit test para que ele, para
+aquele framework.. então ele está testado?
+00:05:55 Participant 6
+Ele está dependendo de ele tem dependências externas que
+são facilmente, é mockaveis não é?
+00:06:05 Participant 6
+Fora isso, eu acho que eu tento, eu tento prestar o máximo
+de atenção possível no código para achar problemas de
+falha de visão por zero. É certos problemas de segurança,
+por exemplo, obviamente.
+00:06:20 Participant 6
+No patamar que a gente tá, a gente nem é mais possível,
+não é nas linguagens de programação que a gente usa, nem
+é mais possível escrever um SQL usando uma string normal,
+não é? Existe todo um aparato de.
+00:06:32 Participant 6
+De de segurança nos programas que a gente usa, mas não
+tem. Eu não tenho uma. Eu não tenho uma check list de
+coisas que que eu procuro no código.. a minha prioridade
+número um é ter certeza que eu entendo que eu tô
+entendendo o código.
+00:06:49 Participant 6
+É tentar o máximo possível verificar se o código está
+seguindo os guidelines, estilo da da empresa para de novo
+para a gente conseguir uma conformidade com a
+padronização que todo mundo consiga usar.
+00:07:04 Participant 6
+E é, mas fora isso, são são problemas adhocs que que eu
+acabo encontrando aqui aí que eu te falei, é, se eu vejo uma
+operação matemática, eu vejo que existe a possibilidade de
+ser divisão por zero. Já alerto ali.
+00:07:16 Participant 6
+E não é, eu acho que basicamente é isso.
+00:07:19 Interviewer
+Em alguns tipos de problema que você evita procurar, por
+exemplo, você acha que não é parte da sua
+responsabilidade?
+00:07:31 Participant 6
+Não tem nada que.
+00:07:32 Participant 6 
+124
+125
+126
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136
+137
+138
+139
+140
+141
+142
+143
+144
+145 
+looks for bugs
+looks for security issues
+wrong security assumption during cr
+The adopted programming languages have security apparatus
+no checklist
+priority during cr: undestand the code
+looks if code follows company guidelines/standards
+looks for bugs
+doesn't skip looking for any type of issues 
+=== PAGE 7 ===
+7/25
+Eu veja assim que eu diga ah isso aqui não é problema meu
+00:07:38 Participant 6
+Que tal talvez uma coisa que eu não presto muita atenção
+tanto quanto eu deveria, porque eu não tenho expertise?
+00:07:47 Participant 6
+Há. São coisas como, por exemplo, a segurança, não é? Eu
+não. Não sou uma expert em segurança, então para mim,
+acho que seria um pouco mais complicado conseguir
+perceber uma falha que possa causar realmente uma
+vulnerabilidade.
+00:08:04 Participant 6
+Um que possa permitir.
+00:08:06 Participant 6
+Um, sei lá, um Stack Overflow, alguma coisa do tipo
+00:08:12 Participant 6
+Ou coisas como, tipo a Acessibilidade. Se eu acabar tendo
+que revisar algum, algum código de front end, eu não sou
+uma pessoa de front end, eu não tenho expertise em front
+end, então verificat acessibilidade, por exemplo, é uma
+coisa que eu já não conseguiria fazer tão facilmente.
+00:08:31 Participant 6
+O que eu consigo perceber, há em questão de problemas,
+são problemas de de runtime de execução de código, é
+como...
+00:08:39 Participant 6
+Eu te falei antes.
+00:08:42 Interviewer
+Tá, e como que você decide o que é que você vai revisar
+numa
+00:08:45 Interviewer
+Revisão de código.
+00:08:48 Interviewer
+O que você vai analisar durante a revisão?
+00:08:55 Participant 6
+Eu não sei se entendi direito. A pergunta é.
+00:08:58 Interviewer 
+143
+144
+145
+146
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+163
+164
+165
+166
+167
+168
+169 
+maybe misses some issues because lacks expertise
+not security expert
+it can be hard to identify more complex security issues
+backend dev not able to detect vulnerabilities in the frontend
+looks for runtime issues 
+=== PAGE 8 ===
+8/25
+O que você, como que você decide, o que você vai analisar
+na revisão de código?
+00:09:04 Participant 6
+A entendi, hã? Então, como eu falei antes, eu não tenho
+exatamente um check list de coisas que que eu estou
+procurando em relação a defeitos, né? É um. Meu processo
+é bastante.
+00:09:20 Participant 6
+Orgânico
+00:09:21 Participant 6
+Eu leio o código e.
+00:09:23 Participant 6
+É eu. Eu uso da experiências que eu tive para tentar
+identificar algum padrão de coisa que pode dar errado
+00:09:30 Participant 6
+A as únicas coisas que que eu fico que eu tenho em mente
+ativamente enquanto eu estou vendo o código, é realmente
+o fato de eu ter que entender tudo.
+00:09:40 Participant 6
+Está acontecendo ali.
+00:09:41 Participant 6
+Independentemente de quanto contexto, eu tenho a
+respeito do do que está sendo feito.
+00:09:46 Participant 6
+E também a.
+00:09:49 Participant 6
+É ter certeza que o que está sendo feito ali está de acordo
+com os guidelines
+00:09:56 Participant 6
+De de estilo, da daquela linguagem de programação, não é
+Na Na Na empresa que eu trabalho, a gente tem é gente até
+um conceito de certificação de linguagem. Então se você
+consegue provar que você está constantemente
+00:10:09 Participant 6
+seguindo o guideline daquela daquela linguagem de
+programação dentro da empresa, eles meio que te dão
+certificado e você pode revisar para aquela linguagem 
+167
+168
+169
+170
+171
+172
+173
+174
+175
+176
+177
+178
+179
+180
+181
+182
+183
+184
+185
+186
+187
+188
+189
+190
+191 
+no checklist
+bases cr in previous experiences
+priority during cr: undestand the code
+looks if code follows company guidelines/standards
+reviewers with prog. lang. cert. can review code in that lang. 
+=== PAGE 9 ===
+9/25
+certificado e você pode revisar para aquela linguagem
+outras pessoas.
+00:10:19 Participant 6
+Então, é.
+00:10:22 Participant 6
+Então, parte do processo de revisão é ter certeza que que
+aqueles guidelines estão sendo seguido para manter a
+padronização. Mas eu não tenho. Eu não tenho um.. Como
+disse, não tenho nenhum tipo de check list, de de coisas
+que eu tenho que ativamente procurar.
+00:10:40 Participant 6
+Assim é, depende muito também.
+00:10:42 Participant 6
+Do tipo de código, não é?
+00:10:44 Participant 6
+A quando se eu estou revisando uma query SQL eu tento
+tento ver se existe uma maneira um pouco mais
+performática de de fazer aquela query... claro,
+00:10:57 Participant 6
+Eu não estou tentando ser mais esperto que que a
+otimização do banco de
+00:11:01 Participant 6
+Dados, mas às.
+00:11:01 Participant 6
+Vezes dá para fazer.
+00:11:02 Participant 6
+Uma utilizaçãozinha, aqui e ali.
+00:11:05 Participant 6
+A, se eu sei que é um módulo que está sendo analisado é,
+vai ser, pode ser potencialmente um gargalo em questão de
+performance. Então eu presto um pouco mais atenção nas
+estruturas de dados, algoritmos que estão sendo usados, se
+está sendo feito um bom uso do cache do processador a
+naquele caso.
+00:11:24 Participant 6
+A, obviamente, não é coisa que eu perco.
+00:11:26 Participant 6 
+190
+191
+192
+193
+194
+195
+196
+197
+198
+199
+200
+201
+202
+203
+204
+205
+206
+207
+208
+209
+210
+211
+212
+213
+214
+215 
+no checklist
+looks for performance improvements 
+=== PAGE 10 ===
+10/25
+Muito tempo se.
+00:11:26 Participant 6
+Eu sei que eu estou revisando uma coisa que não não é um
+gargalo do sistema, geralmente é
+00:11:31 Participant 6
+Uma perda de tempo, fazer isso.
+00:11:32 Participant 6
+Mas é, depende muito do contexto, não é? Mas eu não
+tenho um checklist geral.
+00:11:39 Interviewer
+E acontece de algumas vezes, você receber uma sugestão,
+por exemplo, seja de uma ferramenta ou do próprio autor
+do commit do que você deveria prestar mais atenção e
+revisar durante a revisão de código?
+00:11:53 Participant 6
+Eu não me lembro de ter recebido nenhum tipo de sugestão
+desse tipo.
+00:11:58 Interviewer
+Tá, e você já falou alguns alguns vezes sobre segurança..
+00:12:03 Interviewer
+Você é familiar? Com o termo vulnerabilidade de software?
+00:12:08 Participant 6
+Eu sou familiar com o conceito geral, não é? Eu conheço
+algumas.
+00:12:11 Interviewer
+O que é uma vulnerabilidade para você?
+00:12:15 Participant 6
+Uma vulnerabilidade é um.
+00:12:21 Participant 6
+uma possibilidade de de fluxo de execução que permita a
+um acesso não planejado, não é? Algum tipo de...
+00:12:33 Participant 6
+Algum tipo... você o usuário que está que está usando
+aquilo, ele consegue causar um.
+00:12:39 Participant 6 
+213
+214
+215
+216
+217
+218
+219
+220
+221
+222
+223
+224
+225
+226
+227
+228
+229
+230
+231
+232
+233
+234
+235
+236
+237
+238
+239
+240
+241 
+no checklist
+no suggestion on what to review
+familiar with software vulnerabilities term
+correct vulnerability definition 
+=== PAGE 11 ===
+11/25
+Um fluxo de execução que dá a ele algum tipo de privilégio
+que não foi, não era a intenção de quem fez o software.
+00:12:49 Interviewer
+Certo, é. E aí você comentou quando estava conversando
+sobre as coisas que evita ou que não estão, ou que você
+não procura durante o code review... poderia ser segurança
+por questão de conhecimento, expertise.
+00:13:04 Interviewer
+Isso significa que você não considera segurança durante
+code review?
+00:13:09 Participant 6
+Eu considero segurança, é, mas até onde eu estou
+familiarizado, não é? Quando eu disse que eu não tenho
+expertise, é porque eu nunca, não sei se eu consigo
+identificar um padrão de execução, padrão de código, que
+vai permitir um exploit mais sofisticado e que exige um
+conhecimento mais aprofundado.
+00:13:37 Participant 6
+de como são feitos esses ataques.
+00:13:42 Participant 6
+mas existem coisas clássicas, existem coisas óbvias que se
+eu ver em um código, eu vou conseguir apontar para aquilo
+e falar, olha, isso aqui não está certo.
+00:13:52 Participant 6
+Um exemplo que eu até já acho que já dei parcialmente
+aqui é um exemplo de você escrever uma string mais SQL,
+não é?
+00:14:00 Participant 6
+A gente tem o banco de dados e tem que prestar atenção
+para ver se todos os inputs que estão sendo usados ali
+estão sendo limpos né? Não estão sendo sanitized.
+00:14:11 Participant 6
+Há então, esse é um exemplo clássico de segurança. Outros
+exemplos clássicos são
+00:14:17 Participant 6
+algum tipo de dado que a gente está expondo para o
+usuário e que, de repente, precisa de criptografia
+00:14:24 Participant 6
+Ou então, se a gente está usando criptografia, se a gente 
+239
+240
+241
+242
+243
+244
+245
+246
+247
+248
+249
+250
+251
+252
+253
+254
+255
+256
+257
+258
+259
+260 
+considers security during cr
+not security expert
+it can be hard to identify more complex security issues
+can detect classic/simple security issues 
+=== PAGE 12 ===
+12/25
+Ou então, se a gente está usando criptografia, se a gente
+está fazendo, se a gente está usando, é bibliotecas padrões,
+ao invés, tem que estar, é criar o nosso próprio protocolo
+de de criptografia, que na grande maioria das vezes é uma
+péssima ideia.
+00:14:40 Participant 6
+um outro tipo de coisa, quando eu também, quando a gente
+está usando criptografia, é mesmo que a gente esteja
+usando a criptografia padrão. Se a gente está usando um
+mecanismo confiável e validado de gerenciamento de
+chaves, por exemplo, né? Então, são coisas clássicas que eu
+diria que a.
+00:15:02 Participant 6
+Engenheiros de software generalistas tem um
+conhecimento, ainda que superficial, mas tem o
+conhecimento é assim, básico. Mas o que o que eu não
+consigo
+00:15:15 Participant 6
+É percebendo essa minha busca orgânica enquanto estou
+analisando o código são talvez a padrões que permitam
+ataques mais sofisticados.
+00:15:26 Interviewer
+E você acha que é importante considerar a segurança
+durante a revisão de código?
+00:15:34 Participant 6
+Eu acho importante. Certamente era sendo ...segurança não
+só na revisão de código, não é?Durante todo o processo de
+desenvolvimento de software, desde o design, quando.
+00:15:41 Participant 6
+A gente.
+00:15:42 Participant 6
+Quando eu tô escrevendo uma proposta de design de
+sistemas, um, alguma arquitetura à questão de segurança e
+privacidade sempre são coisas que, que..
+00:15:54 Participant 6
+A gente tem.
+00:15:54 Participant 6
+Que é gastar um tempo extra para ter certeza que está
+sendo tudo feito.
+00:15:59 Participant 6 
+260
+261
+262
+263
+264
+265
+266
+267
+268
+269
+270
+271
+272
+273
+274
+275
+276
+277
+278
+279
+280
+281 
+can detect classic/simple security issues
+security during cr is important
+security during the whole development cycle is important
+security during design is important 
+=== PAGE 13 ===
+13/25
+De acordo com.
+00:16:00 Participant 6
+Com as boas práticas
+00:16:02 Participant 6
+Ah e claro, quando a gente tá escrevendo um código, a
+gente tem que se preocupar com isso E na revisão do
+código, sem dúvida nenhuma, isso tem que ser uma coisa
+que tem que.
+00:16:10 Participant 6
+Ser levado em consideração
+00:16:12 Participant 6
+Mas infelizmente, eu não acho que a gente tenha uma
+quantidade suficiente de pessoas que são realmente
+experts em segurança para conseguir fazer um escrutínio
+de segurança em todas as modificações de código que a
+gente tem.
+00:16:35 Participant 6
+Mas é importante a ter essa.
+00:16:39 Participant 6
+pelo menos esse planejamento antes de antes e também
+depois do do do desenvolvimento. Então você tem a revisão
+da questão de segurança durante o processo de design,
+mas você também tem que ter essa revisão.
+00:16:53 Participant 6
+É depois que você tem um protótipo pronto, né? Aí
+geralmente já já é um pouco mais escalável você passar um
+protótipo pronto para uma, para uma equipe de segurança
+que vai tentar.
+00:17:03 Participant 6
+Que vai fazer uma análise a prática para ver se a se alguns
+padrões de ataque estão presentes ali.
+00:17:11 Participant 6
+Mas eu diria que a fazer uma análise especialista de
+segurança é em toda a revisão de código é assim com a
+minha, da minha experiência, trabalhando em empresas
+desse porte é, eu diria que.
+00:17:27 Participant 6
+Seria um pouco... 
+279
+280
+281
+282
+283
+284
+285
+286
+287
+288
+289
+290
+291
+292
+293
+294
+295
+296
+297
+298
+299
+300
+301
+302 
+security during coding is important
+lacks security staff to review all changes
+security after finished propotype is important
+security team review propotype is more viable than crs 
+=== PAGE 14 ===
+14/25
+00:17:28 Participant 6
+Não tão facilmente escalável. Isso talvez esteja errado, né?
+Isso é baseado na minha experiência.
+00:17:35 Interviewer
+Certo. É, mas você acha que é desafiador? Por exemplo,
+para engenheiros de software? Garantir segurança durante
+code reviews?
+00:17:46 Participant 6
+Eu acho que é difícil até para quem é especialista em
+segurança garantir a segurança em code reviews, então
+assim, é, quando a gente fala de de engenheiros
+generalistas, que nem eu, eu acho
+00:17:57 Participant 6
+Que sim, certamente é uma coisa bastante difícil.
+00:18:01 Participant 6
+É uma coisa que a gente tenta
+00:18:05 Participant 6
+A gente gostaria.
+00:18:05 Participant 6
+o máximo possível que fosse feita de maneira automatizada
+não é, então é sistemas que consigam identificar, é padrões
+de.
+00:18:15 Participant 6
+De vulnerabilidades?
+00:18:17 Participant 6
+Hã, que eu sei que existem alguns. Eu já tive a
+oportunidade de ter alguns códigos revisados por
+ferramentas assim.
+00:18:24 Participant 6
+A, mas eu acho que ainda dá para fazer muito mais coisas
+com relação a isso, mas.
+00:18:27 Participant 6
+Sim, certamente é uma é.
+00:18:29 Participant 6
+uma, uma... quando se fala de segurança, existe uma
+infinidade de possibilidades, né? De de vulnerabilidade, de
+ataques em cima deles. 
+300
+301
+302
+303
+304
+305
+306
+307
+308
+309
+310
+311
+312
+313
+314
+315
+316
+317
+318
+319
+320
+321
+322
+323
+324
+325
+326 
+it is challenging for devs to ensure security during cr
+it is challenging for sec. experts to ensure security during cr
+desire for better automatic id. of sec. issues during cr
+inifinit vulnerabilities possibilities 
+=== PAGE 15 ===
+15/25
+00:18:38 Participant 6
+E assim é certamente muito complicado.
+00:18:42 Interviewer
+Quando que você começou a ficar consciente sobre
+segurança durante code reviews?
+00:18:51 Participant 6
+Comecei a ficar consciente.
+00:18:55 Participant 6
+De segurança?
+00:18:58 Participant 6
+Eu. Eu não acho que eu consigo apontar para você uma
+época específica. Acho que tá ao longo da carreira. É. Eu fui
+amadurecendo de pouco um pouco.
+00:19:10 Participant 6
+Até pelo alguns projetos pessoais que eu, já que eu já tinha
+feito a eu sempre procurei saber qual era a melhor maneira
+de fazer.
+00:19:18 Participant 6
+A aquilo EE, invariavelmente, eu acabava lendo e
+aprendendo a respeito de de questões de segurança, não é?
+Então, todo esse conhecimento generalista que eu te falei
+que hoje eu presto atenção, é durante as minhas análises é
+e eram daí. Mas foi uma coisa bastante orgânica, não teve
+00:19:37 Participant 6
+Nenhuma época que eu parei e falei não, agora eu vou, vou
+ficar bom em em segurança para tentar fazer softwares
+mais a com para conseguir minimizar a vulnerabilidade no
+software. Isso nunca, nunca fui pró ativo suficiente para
+fazer.
+00:19:52 Interviewer
+Certo, qual é a possibilidade do tempo que você passa
+pensando em segurança durante uma sessão de code
+review?
+00:20:04 Participant 6
+De novo, depende muito do contexto, não é, Hum?
+00:20:07 Participant 6
+Como te falei assim, se é uma coisa que. 
+324
+325
+326
+327
+328
+329
+330
+331
+332
+333
+334
+335
+336
+337
+338
+339
+340
+341
+342
+343
+344
+345
+346
+347
+348 
+became concious about security by experience
+never dedicated specific time to learn security
+time dedicated to security in cr depends on context 
+=== PAGE 16 ===
+16/25
+00:20:10 Participant 6
+Está usando inputs diretos de usuário.
+00:20:15 Participant 6
+A então eu tento prestar um pouco mais de atenção nisso,
+então há. Eu diria que.
+00:20:24 Participant 6
+30, 40 por cento do tempo de review daquela tarefa é, eu
+vou estar com com segurança ativamente em mente.
+00:20:35 Participant 6
+A mas se eu estou trabalhando com, na revisão de uma,
+uma
+00:20:41 Participant 6
+Um processo offline que não usa nenhum tipo de.
+00:20:47 Participant 6
+De input do usuário direto, ah então aí eu acho que é o.
+00:20:52 Participant 6
+O esforço que eu faço ativamente para prestar atenção em
+segurança.
+00:20:56 Participant 6
+É, é mínimo.
+00:21:00 Interviewer
+Certo. E você acha que você struggle para incluir segurança
+em uma sessão de code review?
+00:21:12 Participant 6
+Eu não sei se eu struggle, porque assim eu.
+00:21:17 Participant 6
+ah, o que você está perguntando é se durante uma sessão
+de code review
+00:21:21 Participant 6
+Eu paro e Reserve um tempo.
+00:21:22 Interviewer
+Durante a quadrilha.
+00:21:23 Participant 6 
+346
+347
+348
+349
+350
+351
+352
+353
+354
+355
+356
+357
+358
+359
+360
+361
+362
+363
+364
+365
+366
+367
+368
+369
+370
+371
+372
+373
+374
+375 
+=== PAGE 17 ===
+17/25
+Para, só para prestar atenção em.
+00:21:25 Participant 6
+Segurança, é isso?
+00:21:26 Interviewer
+A, não, não sobre o tempo, mas.
+00:21:31 Interviewer
+No sentido de que você acha que você deve olhar para algo
+de segurança, mas você sente que você passa por
+dificuldades de identificar se aquilo é seguro ou não, por
+exemplo.
+00:21:42 Interviewer
+Se você tem esse sentimento de que.
+00:21:44 Interviewer
+Você struggle para adotar a segurança.
+00:21:51 Participant 6
+Eu. Eu não, eu nunca, eu.
+00:21:53 Participant 6
+Nunca me senti struggling.
+00:21:56 Participant 6
+Acho que é o máximo que que que, já que já aconteceu,
+que às vezes acontece, é eu ter assim, pelo fato de eu não
+ter eu de eu não ser especialista, eu acaba tendo dúvidas a
+respeito da da segurança de alguma coisa que eu tô vendo
+e sugerir que aquilo passe por uma revisão um pouco mais
+a um pouco mais ...
+00:22:22 Participant 6
+Especialista com com uma equipe de segurança, não é a
+mas eu não... como eu te falei
+00:22:31 Participant 6
+O ponto até onde eu chego tentando fazer um review de
+pontos de segurança são são coisas bastante genéricas.
+Então, se eu encontro alguma coisa que eu acho que que
+exige uma opinião mais especialista, geralmente eu
+simplesmente encaminho aquilo. Eu não fico tentando
+resolver aquele problema eu mesmo.
+00:22:51 Interviewer
+Uh, uh, então você já reportou algum problema de 
+373
+374
+375
+376
+377
+378
+379
+380
+381
+382
+383
+384
+385
+386
+387
+388
+389
+390
+391
+392
+393
+394
+395
+396
+397 
+doesn't struggle to ensure security during cr
+not security expert
+might forward unsure changes regarding security to experts 
+=== PAGE 18 ===
+18/25
+Uh, uh, então você já reportou algum problema de
+segurança durante uma revisão de código?
+00:22:57 Participant 6
+Não, não há. Não cheguei a reportar um problema de
+segurança. O que eu fiz foi sugerir uma revisão especialista.
+00:23:05 Participant 6
+Não foi que eu achei isso aqui tem, é isso aqui é uma
+vulnerabilidade, esse tem que arrumar isso aqui, isso.
+00:23:11 Participant 6
+Eu acho que eu nunca cheguei a fazer.
+00:23:13 Participant 6
+É assim com relação à segurança. Novamente o que eu já
+fiz, foi, é, sugeriu uma...
+00:23:21 Participant 6
+um escrutínio maior de especialistas da área.
+00:23:26 Interviewer
+E quando você está fazendo a revisão de código, é agora, de
+maneira geral, não só sobre segurança, que você sugere
+uma modificação...
+00:23:36 Interviewer
+É você pensa no impacto que essa modificação pode ter na
+segurança do código?
+00:23:46 Participant 6
+Não. Mas para, para te dar um contexto.
+00:23:48 Participant 6
+Um pouco maior
+00:23:49 Participant 6
+Um é como eu te falei, não é? Eu sempre é. Depende muito
+do, do tipo.
+00:23:55 Participant 6
+De de código que eu
+00:23:56 Participant 6
+estou vendo
+00:23:58 Participant 6
+E eu presto mais atenção em segurança quando de novo, 
+396
+397
+398
+399
+400
+401
+402
+403
+404
+405
+406
+407
+408
+409
+410
+411
+412
+413
+414
+415
+416
+417
+418
+419
+420
+421
+422
+423 
+never reported a security issue in a cr
+might forward unsure changes regarding security to experts
+doens't think about security implications of suggestions
+time dedicated to security in cr depends on context 
+=== PAGE 19 ===
+19/25
+E eu presto mais atenção em segurança quando de novo,
+não é? Quando quando estou vendo um código que está
+ativamente usando, narrow inputs do
+00:24:10 Participant 6
+Do usuário. Mas o fato é que a esse tipo de de de revisão é
+uma coisa que eu não faço. Já fazem alguns anos, né? Eu
+sou um, eu sou um
+00:24:21 Participant 6
+Engenheiro back end.
+00:24:23 Participant 6
+Então eu trabalho, é eu.
+00:24:24 Participant 6
+Trabalho em camadas de de sistema.
+00:24:28 Participant 6
+Onde. Quando eu chega uma requisição, aquela requisição
+já passou por uma série de camadas de de autenticação e
+de autorização de criptografia. A então essa. Essa é uma
+preocupação que é, eu não tenho tido, já fazem alguns
+anos.
+00:24:44 Participant 6
+Só para dar um contexto do meu não.
+00:24:46 Participant 6
+Não, não é.
+00:24:48 Interviewer
+Não é totalmente ok. Acho que é o que acontece na maioria
+das pessoas que eu estou conversando mesmo. É isso que
+eles sentem que estão num.
+00:25:00 Interviewer
+O trabalhando em uma parte do código que já está bem
+protegida e aí acaba não pensando tanto Na Na segurança
+por causa disso.
+00:25:09 Participant 6
+É o que...
+00:25:09 Participant 6
+A gente... o máximo que eu cheguei a fazer é assim mesmo,
+nessa nessa camada.
+00:25:15 
+422
+423
+424
+425
+426
+427
+428
+429
+430
+431
+432
+433
+434
+435
+436
+437
+438
+439
+440
+441
+442
+443
+444
+445
+446
+447 
+assumes other sw components will ensure security 
+=== PAGE 20 ===
+20/25
+Que eu trabalho
+00:25:16 Participant 6
+A ainda existe muita coisa que necessita do de uso de
+criptografia, né?
+00:25:23 Participant 6
+E aí?
+00:25:25 Participant 6
+Aí é quando chega nessa, nesse tipo de de tarefa, aí, aí sim,
+é uma, é um ponto onde a gente a gasta um pouco mais de
+de esforço, a pensando e revisando.
+00:25:37 Participant 6
+A, mas eu acho que meio
+00:25:39 Participant 6
+que para por aí
+00:25:41 Interviewer
+Certo, então essas foram as minhas perguntas
+00:25:45 Interviewer
+Obrigado. Só isso. Você tem alguma coisa para compartilhar
+comigo sobre code review e segurança que você acha que a
+gente não conversou que eu poderia ter perguntado, mas
+não, não perguntei?
+00:25:45 Participant 6
+Só....
+00:25:57 Participant 6
+Tá, tem uma coisa na.
+00:25:57 Participant 6
+Tenho, entendeu, Ham? Uma coisa que eu acho a
+interessante a respeito de code reviews
+00:25:58 Interviewer
+Na sua cabeça, hã?
+00:26:05 Participant 6
+É uma coisa que eu acho interessante, a respeito do...
+00:26:10 Participant 6
+do lado ruim 
+445
+446
+447
+448
+449
+450
+451
+452
+453
+454
+455
+456
+457
+458
+459
+460
+461
+462
+463
+464
+465
+466
+467
+468
+469
+470
+471
+472
+473
+474 
+=== PAGE 21 ===
+21/25
+00:26:12 Participant 6
+Disso não é? Que é
+00:26:13 Participant 6
+É, se não.
+00:26:14 Participant 6
+Não é um lado ruim, não é?
+00:26:15 Participant 6
+A quando ele é?
+00:26:16 Participant 6
+Necessário, você tem é para para mim, é.
+00:26:18 Participant 6
+Uma coisa bastante clara que tem que ter.
+00:26:21 Participant 6
+Mas se você tem qualquer qualquer projeto com mais de 3
+pessoas, você.
+00:26:24 Participant 6
+Precisa ter um code review.
+00:26:26 Participant 6
+Mas o fato é que ele tem alguns side effects que precisam
+ser discutidos.
+00:26:34 Participant 6
+Hã, e eu acho que o maior deles é obviamente a um
+impacto na velocidade.
+00:26:41 Participant 6
+Desenvolvimento da empresa.
+00:26:43 Participant 6
+Não é?
+00:26:44 Participant 6
+Mas assumindo que a gente tem que ter um code review...
+uma discussão que eu vejo muito pouco, é como estruturar
+eesse code review... que políticas faziam esses code reviews
+para tentar minimizar esse impacto, né? Há uma coisa que
+me vem.
+00:26:59 Participant 6 
+472
+473
+474
+475
+476
+477
+478
+479
+480
+481
+482
+483
+484
+485
+486
+487
+488
+489
+490
+491
+492
+493
+494
+495
+496
+497
+498
+499
+500
+501 
+=== PAGE 22 ===
+22/25
+Muito a mente é.
+00:27:02 Participant 6
+Que eu vejo?
+00:27:05 Participant 6
+code reviewers.
+00:27:08 Participant 6
+A fazendo um muitas, muitos comentários que são.
+00:27:14 Participant 6
+A que são?
+00:27:17 Participant 6
+Como, como escreve em português, é detalhes
+detalhezinhos.
+00:27:21 Participant 6
+A de mudança que muitas vezes refletem uma opinião
+pessoal apenas, não é. Não é um detalhezinho que vai
+tornar um código que não está compreensível em um
+código compreensível.
+00:27:33 Participant 6
+É um, é um, é um. É uma su gestam que vai tornar o que vai
+fazer uma pequena mudança ali que vai tornar o código um
+pouco mais com como que.
+00:27:42 Participant 6
+O reviewer gosta, né?
+00:27:44 Participant 6
+Uma e muita, e assim muitas.
+00:27:46 Participant 6
+Vezes o próprio reviver.
+00:27:47 Participant 6
+Fala isso, fala isso que está bom.
+00:27:50 Participant 6
+Mas por que que a gente não?
+00:27:51 Participant 6
+Faz desse jeito aqui? 
+499
+500
+501
+502
+503
+504
+505
+506
+507
+508
+509
+510
+511
+512
+513
+514
+515
+516
+517
+518
+519
+520
+521
+522
+523
+524
+525
+526
+527 
+=== PAGE 23 ===
+23/25
+00:27:54 Participant 6
+Claro que muitas vezes eu diria que a maioria das vezes
+essas sugestões realmente tornariam com o código, talvez
+um pouquinho mais é fácil, entendeu? Um pouquinho mais
+performático.
+00:28:07 Participant 6
+Há, mas muitas vezes esses essas sugestões que os reviews
+dizem que são Pequenos Detalhes a, geralmente eles, eles é
+você nesse pra você fazer aquela mudança que ele está
+propondo, você precisa é de repente fazer uma mudança de
+framework, uma mudança, usar uma outra biblioteca.
+00:28:26 Participant 6
+Você precisa escrever
+00:28:27 Participant 6
+Uma outra bateria de testes, então, são. É são sugestões
+que que causam um impacto maior do que do que se
+parece.
+00:28:37 Participant 6
+Não é maior do que.
+00:28:39 Participant 6
+Se espera No No, Na Na questão de.
+00:28:43 Participant 6
+de velocidade de desenvolvimento
+00:28:47 Participant 6
+ah e essa é uma coisa que eu acho interessante. Eu acho
+que é uma, é uma.
+00:28:50 Participant 6
+Coisa que precisa de um pouco mais de discussão.
+00:28:53 Participant 6
+De até até onde uma.
+00:28:57 Participant 6
+Uma sugestão é é aceitável ou não? Que tipos de sugestão
+que a gente tem que você perguntou muito a respeito do
+que que.
+00:29:03 Participant 6
+A gente tem que analisar. 
+526
+527
+528
+529
+530
+531
+532
+533
+534
+535
+536
+537
+538
+539
+540
+541
+542
+543
+544
+545
+546
+547
+548
+549
+550
+551
+552 
+=== PAGE 24 ===
+24/25
+00:29:06 Participant 6
+É uma outra pergunta, seria o que? Que será que a gente
+não precisa analisar o que que não?
+00:29:09 Participant 6
+É tão importante assim, não é?
+00:29:11 Participant 6
+Hã? É coisa desse tipo, né? Acho que essa é uma discussão
+que que eu nunca vi que, que eu acho que precisa começar
+a acontecer com relação ao.
+00:29:20 Participant 6
+aos code reviews
+00:29:22 Participant 6
+Que a gente precisa, a gente precisa encontrar um Balanço
+nesse nessa necessidade de code reviews e velocidade.
+00:29:22 Interviewer
+É com certeza.
+00:29:28 Interviewer
+Aí com certeza eu vejo alguns estudos sobre como ajudar o
+code review a ser mais
+00:29:35 Interviewer
+Useful, como melhorar? Para o revisor de código e também
+para o autor.
+00:29:41 Interviewer
+Para facilitar para acelerar, mas aí eu também vejo as
+discussões de porque que esses estudos não são tão bons,
+porque que essa ferramenta, por exemplo, na verdade
+atrapalha o desenvolvedor, em vez de ajudar?
+00:29:52 Interviewer
+Mas é não sobre esses comentários assim específicos de.
+00:29:58 Interviewer
+Que que é mais para poder, como é que chama? É, tem um
+nomezinho, não é perfume, o nomezinho, mas é, é só. É
+coisas pontuais. Assim que o código já fica bom como você
+falou, né? Mesmo sem, sem ele, que se torna mais um
+pouco de.
+00:30:14 Interviewer
+Sugestões subjetivas em vez de ser algo que o código 
+550
+551
+552
+553
+554
+555
+556
+557
+558
+559
+560
+561
+562
+563
+564
+565
+566
+567
+568
+569
+570
+571
+572
+573
+574
+575 
+=== PAGE 25 ===
+25/25
+Sugestões subjetivas em vez de ser algo que o código
+realmente precisa, é sobre isso.
+00:30:19 Participant 6
+Olha, por exemplo, para para me policiar, não fazer isso,
+porque imagino que seja uma coisa que pode acontecer
+naturalmente, sem a pessoa querer, não é?
+00:30:29 Participant 6
+Então, em todo, em toda a sua gestam que eu faço, eu
+coloco uma explicação em contexto do por que que eu acho
+que aquela mudança tem que ser feita, não é? Para ter
+certeza que eu não estou, não estou pedindo nenhuma
+nenhuma besteirinha desse tipo, que só vai atrasar o
+desenvolvimento da pessoa.
+00:30:45 Participant 6
+Mas de desculpa eu te interrompi, mas.
+00:30:47 Participant 6
+Só para dar um exemplo.
+00:30:47 Interviewer
+Não, não, eu totalmente concordo contigo. Eu acho que
+seria bem interessante de ver e de talvez é empresas de
+adotarem, por exemplo, guidelines.
+00:31:00 Interviewer
+Ou até um treinamento com os desenvolvedores para poder
+ver e saber de ter distinguir qual o tipo de comentário que
+deve ser feito.
+00:31:08 Interviewer
+Acho que é bem interessante.
+00:31:11 Interviewer
+Você tem uma pergunta para mim?
+00:31:14 Participant 6
+Não, está tudo bem.
+00:31:15 Interviewer
+Então está tudo bem.
+00:31:16 Participant 6
+Tá, beleza.
+00:31:17 Interviewer
+Deixa eu parar aqui, OA gravação. 
+574
+575
+576
+577
+578
+579
+580
+581
+582
+583
+584
+585
+586
+587
+588
+589
+590
+591
+592
+593
+594
+595
+596
+597 

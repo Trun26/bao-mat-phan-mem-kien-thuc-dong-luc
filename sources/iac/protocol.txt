@@ -1,0 +1,680 @@
+
+=== PDF PAGE 1 ===
+Runtime   IaC   Compliance Management Framework (IACMF) 
+-   Interview   - 
+=== PDF PAGE 2 ===
+Data Protection 
+If you agree to conduct the review, you also agree to the following terms: 
+1.   Your voice will be recorded during the interview and then transcribed. 
+2.   Your answers will be anonymized, i.e., all references to your identity and the identity of 
+the company you work for will be removed from your transcribed answers. 
+3.   Your answers will be analyzed for the purpose of evaluating the IACMF framework. 
+4.   The anonymized answers and/or the analysis results will only be used in scientific 
+communication. 
+16.08.2023   2 
+=== PDF PAGE 3 ===
+Questionnaire   –   Tutorial Follow Up 
+16.08.2023   3 
+▪   Do you have any questions regarding the tutorial or the overview document? 
+=== PDF PAGE 4 ===
+Questionnaire   –   Demographic Questions 
+1.   What is your current role in the company? 
+2.   What kind of tasks do you usually do in your work? 
+3.   Given enough time, can you understand the architecture of an application system that is 
+described using an   IaC   script of an   IaC   technology you are familiar with? 
+4.   For how many years have you worked on tasks associated with   IaC   tools? 
+5.   How large is the company you currently work for? 
+16.08.2023   4 
+a. < 50   b. < 250   c. < 2,000   d. < 100,000   e. > 100,000 
+=== PDF PAGE 5 ===
+Questionnaire   –   Compliance Rule Modeling and Checking (1) 
+6.   How do you check the compliance of the software applications of your company? 
+7.   Do you use well - defined models for the compliance rules applicable to the software 
+applications of your company? 
+a)   If so, how do you define them? 
+8.   Do you think having a well - defined and machine - readable format for compliance rules 
+reduces the   complexity   associated with checking them? 
+9.   Do you think having a well - defined and machine - readable format for compliance rules 
+reduces the   uncertainty   associated with interpreting them? 
+10.   How often do you have to deal with new compliance rules? 
+16.08.2023   5 
+=== PDF PAGE 6 ===
+Questionnaire   –   Compliance Rule Modeling and Checking (2) 
+11.   How much do you agree with the following statement:   using IACMF reduces the   effort 
+associated with defining and checking compliance rules? 
+12.   How much do you agree with the following statement:   using IACMF reduces the   complexity 
+associated with defining and checking compliance rules? 
+13.   How much do you agree with the following statement:   using well - defined models for 
+compliance rules reduces the   uncertainty   associated with interpreting them? 
+16.08.2023   6 
+totally disagree   totally agree 
+1   2   3   4   5 
+totally disagree   totally agree 
+1   2   3   4   5 
+totally disagree   totally agree 
+1   2   3   4   5 
+=== PDF PAGE 7 ===
+Questionnaire   –   Architectural Reconstruction 
+14.   How do you reconstruct the architecture of running application instances you need to 
+understand? 
+15.   Do you use any (semi - )automated tools for this purpose? 
+16.   How much do you agree with the following statement:   using IACMF reduces the   effort 
+associated with reconstructing the architecture of running application instances? 
+16.08.2023   7 
+totally disagree   totally agree 
+1   2   3   4   5 
+=== PDF PAGE 8 ===
+Questionnaire   –   Compliance Violation Fixing 
+17.   What do you do if you find out that a running application instance violates a compliance 
+rule? 
+18.   Do you use any (semi - )automated tools for this purpose? 
+19.   How much do you agree with the following statement:   using IACMF reduces the   effort 
+associated with fixing compliance violations? 
+20.   How much do you agree with the following statement:   having well defined models for 
+compliance jobs reduces the   uncertainty   associated with handling detected compliance 
+violations? 
+16.08.2023   8 
+totally disagree   totally agree 
+1   2   3   4   5 
+totally disagree   totally agree 
+1   2   3   4   5 
+=== PDF PAGE 9 ===
+Questionnaire   –   General Questions 
+21.   How do you evaluate the novelty of the framework? 
+22.   How do you evaluate the extensibility of the framework? 
+23.   Would you use the framework in your work? 
+a)   If so, in which areas? 
+24.   What is your general impression? 
+16.08.2023   9 
+=== PDF PAGE 10 ===
+Backup Slides 
+16.08.2023 
+=== PDF PAGE 11 ===
+16.08.2023   11 
+(Docker Engine) 
+(EC2)   (Ubuntu VM) 
+VM1 
+(Docker Container) 
+Container 1 
+(Docker Container) 
+Container X   (MySQL DBMS) 
+(Docker Container) 
+Container 2 
+(MySQL DB) 
+(NGINX) 
+(Angular App) 
+Frontend 
+(Java Runtime) 
+( SpringBoot   App) 
+Backend 
+Users 
+UserX 
+▪   … 
+▪   nullok 
+▪   … 
+/ etc / pam.d /common - password 
+User 1 
+=== PDF PAGE 12 ===
+16.08.2023   12 
+Compliance Rule Modeling Process 
+IaC Tool 
+provision / configure / manage 
+Application Instance 
+Production Environment 
+retrieve info   apply fixes   validate 
+✓ 
+Instance Model 
+(EDMM) 
+Fixing Reports 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+✓ 
+! ! ! 
+Violation Reports   Validation Report 
+Fix Violations   Validate Application 
+Instance 
+Report 
+Execution 
+Reconstruct 
+Instance Model 
+Compliance Checking & Enforcement Process 
+Model 
+Technical Rules 
+Analyze Rules 
+Compliance Rule Expert 
+Compliance 
+Rules Repo 
+Regulations
+& Policies 
+§ § § 
+Check 
+Compliance 
+Compliance 
+Rule 
+Compliance 
+Rule 
+Compliance 
+Rule 
+Technical 
+Compliance Rule 
+Modeling Tool 
+use 
+=== PDF PAGE 13 ===
+Plugin Configs App Instance Configs Compliance Rule Configs 
+Identifier   Checker 
+(Docker Engine) 
+(Docker Container) 
+(Ubuntu   VM) 
+-   ip : value ==   #VM_IP 
+(Docker Container) 
+-   structuralState : 
+value == “EXPECTED” 
+CR3: No unexpected Docker containers. 
+Identifier   Checker 
+(MySQL DB) 
+(MySQL DBMS) 
+-   name: 
+value ==   #NAME 
+(MySQL DB) 
+-   users:   #ALLOWED 
+. containsAll (value) 
+CR1: No unauthorized DB users. 
+Identifier   Checker 
+(Ubuntu VM) 
+-   nullok : 
+value == false 
+CR2: Null passwords not allowed. 
+(Ubuntu VM) 
+CR1: 
+ComplianceRule 
+-   name: “CR1” 
+-   location: 
+“http://winery/cr1” 
+CR1Param1: 
+CRParameter 
+-   name: “NAME” 
+-   type: String 
+CR1Param2: 
+CRParameter 
+-   name: “ALLOWED” 
+-   type:   StringList 
+http://wnry/cr1   http://wnry/cr2   http://wnry/cr3 
+CR1Param2As: 
+CRParaAssignment 
+-   value: “user 1” 
+CR1Param1As: 
+CRParaAssignment 
+-   value: “finance1” CR1C: 
+CRConfiguration 
+-   violationType : 
+“UNAUTHORIZED” 
+CJ1: 
+ComplianceJob 
+-   name: “DB Checks” 
+sys1: 
+ProductionSystem 
+-   name: “ RealWApp ” 
+-   iacTool : “OpenTOSCA” 
+p1:   PSConfigEntry 
+-   name: “ EngineIP ” 
+-   value: “192.168.1.61” 
+p2:   PSConfigEntry 
+-   name: “ AppInstanceId ” 
+-   value: “155” 
+…   modelCreationPlugin : 
+PluginUsage 
+-   plugin: “ opentosca - 
+container - model - 
+creation - plugin” 
+refinementPlugin : 
+PluginUsage 
+-   plugin: “ mysql - db - 
+model - refinement - 
+plugin” 
+checkingPlugin : 
+PluginUsage 
+-   plugin: “subgraph - 
+matching - checking - 
+plugin” 
+fixingPlugin : 
+PluginUsage 
+-   plugin: “remove - 
+mysql - db - users - 
+fixing - plugin” 
+fixingStrategy : 
+FixingStrategy 
+refinementStrategy : 
+RefinementStrategy 
+fixingConfig : 
+ViolationFixingConfig 
+-   violationType : 
+“UNAUTHORIZED” 
+Eclipse Winery 
+IACMF 
+=== PDF PAGE 14 ===
+Use Cases 
+•   We present three use cases that demonstrate the usage of IACMF. 
+•   Use cases 1 &2 are also part of a video demonstration you will watch 
+before the interview. 
+14 
+=== PDF PAGE 15 ===
+Use Case 1   –   operating system STIGs 
+•   STIGs:   security technical implementation guides. 
+•   Cybersecurity requirements for certain products (e.g., operating 
+systems). 
+•   Published by the US department of defence (DoD). 
+•   Basis for many security guidelines/baselines. 
+15 
+=== PDF PAGE 16 ===
+Use Case 1   –   operating system STIGs 
+•   Example: 
+•   Canonical Ubuntu 20.04 LTS STIGs   ( 169 rules) 
+•   STIG ID:   UBTU - 20 - 010463 
+•   The Ubuntu operating system must not allow accounts configured with blank 
+or null passwords. 
+•   How can we implement and check this rule using IACMF? 
+16 
+=== PDF PAGE 17 ===
+Use Case 1   –   operating system STIGs 
+•   Technical compliance rule design 
+•   Plugin:   subgraph-matching-checking-plugin 
+•   Rule Modeling Tool:   Eclipse Winery 
+<Compute> 
+-   os_family:   value.equals („ linux “) 
+-   Image:   value.equals („ ubuntu “) 
+Selector   Checker 
+<Compute> 
+-   nullok:   value.equals („ false “) 
+Match all components 
+that represent ubuntu 
+virtual machines in the 
+instance model. 
+Every matched 
+component must have a 
+property “ nullok ” with a 
+value “false”. 
+Compliance Rule 
+But where do we get this 
+information from? 
+-   Architectural 
+reconstruction! 
+A pair of EDMM - 
+models 
+17 
+=== PDF PAGE 18 ===
+Use Case 1   –   operating system STIGs 
+•   Architectural reconstruction 
+Create Instance
+Model 
+Refine Instance
+Model 
+Initial Instance Model   Refined Instance Model 
+manual - model - 
+creation - plugin 
+bash - refinement - 
+plugin 
+Imports an existing 
+instance model that 
+describes the production 
+system. 
+Retrieves information 
+about running OS 
+components by running 
+a   bash   script over   ssh . 
+18 
+=== PDF PAGE 19 ===
+Use Case 1   –   operating system STIGs 
+•   Architectural reconstruction   –   initial instance model creation 
+manual - model - 
+creation - plugin 
+winery   use   configure 
+<Compute> 
+-   os_family:   linux 
+-   Image:   ubuntu 
+-   PKPath: ~/. ssh/vm1.key 
+-   Host: 69.96.69.1 
+-   … 
+<Compute> 
+-   os_family:   windows 
+-   Image:   w11home 
+-   PKPath: ~/. ssh/vm2.key 
+-   Host: 69.96.69.2 
+-   … 
+Winery Repo   store 
+in 
+Location : http://localhost:8080/#/instance-models/instance-model-1 
+Compliance
+Manager 
+Represents the 
+architecture of a running 
+system. 
+retrieves 
+19 
+=== PDF PAGE 20 ===
+Use Case 1   –   operating system STIGs 
+•   Architectural reconstruction   –   instance model refinement 
+bash - refinement - 
+plugin 
+<Compute> 
+-   os_family:   linux 
+-   Image:   ubuntu 
+-   PKPath: ~/. ssh/vm1.key 
+-   Host: 69.96.69.1 
+-   … 
+<Compute> 
+-   os_family:   windows 
+-   Image:   w11home 
+-   PKPath: ~/. ssh/vm2.key 
+-   Host: 69.96.69.2 
+-   … 
+Initial instance model 
+find ubuntu VMs 
+Running Application 
+Instance 
+execute command
+via   ssh   on ubuntu
+VMs 
+configure 
+Compliance
+Manager 
+Refined instance model 
+<Compute> 
+-   os_family:   linux 
+-   Image:   ubuntu 
+-   PKPath: ~/. ssh/vm1.key 
+-   Host: 69.96.69.1 
+-   nullok: true 
+-   … 
+<Compute> 
+-   os_family:   windows 
+-   Image:   w11home 
+-   PKPath: ~/. ssh/vm2.key 
+-   Host: 69.96.69.2 
+-   … 
+generate 
+[[ ! -z $(sudo grep nullok /etc/pam.d/common-password) 
+]] && echo 'true' || echo 'false' 
+20 
+Finds out if the 
+option   „ nullok “ 
+is used in the
+config file:
+/etc/pam.d/com 
+mon-password 
+=== PDF PAGE 21 ===
+Use Case 1   –   operating system STIGs 
+•   Compliance Rule Checking 
+•   subgraph-matching-checking-plugin 
+<Compute> 
+-   os_family:   value.equals („ linux “) 
+-   Image:   value.equals („ ubuntu “) 
+Selector   Checker 
+<Compute> 
+-   nullok:   value.equals („ false “) 
+Compliance Rule 
+21 
+Refined instance model 
+<Compute> 
+-   os_family:   linux 
+-   Image:   ubuntu 
+-   PKPath: ~/. ssh/vm1.key 
+-   Host: 69.96.69.1 
+-   nullok: true 
+-   … 
+<Compute> 
+-   os_family:   windows 
+-   Image:   w11home 
+-   PKPath: ~/. ssh/vm2.key 
+-   Host: 69.96.69.2 
+-   … 
+1 matching subgraph found! 
+1 compliance violation found! 
+=== PDF PAGE 22 ===
+Use Case 1   –   operating system STIGs 
+•   Compliance violation fixing: 
+bash - fixing - 
+plugin 
+configure 
+Compliance
+Manager 
+Instance Model 
+(EDMM) 
+read 
+Executes a bash command via ssh on
+the Ubuntu VMs indicated in the 
+compliance issue. 
+! 
+Compliance Issue 
+read 
+Fixing Report 
+✓ 
+✓ 
+✓ 
+generate 
+Running Application 
+Instance 
+execute command
+via   ssh   on non- 
+compliant ubuntu 
+VMs 
+sudo sed -i -e 's/\s*nullok\s*/ /g' /etc/pam.d/common- 
+password 
+Ensures all occurrences of   „ nullok “ 
+within the configuration file 
+„ common- passwords“   are removed. 
+22 
+=== PDF PAGE 23 ===
+Use Case 2   –   unauthorized DB users 
+•   Production system: 
+•   Sample cloud application 
+•   Modeled using TOSCA 
+•   Provisioned using the OpenTOSCA Container 
+•   Three stacks using the same docker engine. 
+23 
+=== PDF PAGE 24 ===
+Use Case 2   –   unauthorized DB users 
+•   Architectural reconstruction   –   initial instance model creation: 
+opentosca - 
+container - model - 
+creation - plugin 
+configure 
+application-id : RealWorld-Application 
+_Angular-Spring-MySQL-w2-wip1.csar   Compliance
+Manager 
+retrieve information 
+Running Application 
+Instance 
+Port : 1337 
+Hostname : localhost 
+provision &
+manage 
+instance-id : 193 
+OpenTOSCA 
+Container 
+Instance Model 
+(EDMM) 
+generate 
+24 
+=== PDF PAGE 25 ===
+Use Case 2   –   unauthorized DB users 
+•   Architectural reconstruction   –   instance model refinement: 
+mysql - db - model - 
+refinement - plugin 
+configure 
+Compliance
+Manager 
+retrieve information 
+provision &
+manage 
+OpenTOSCA 
+Container 
+Instance Model 
+(EDMM) 
+refine 
+R etrieves   information about the users of databases 
+hosted on MySQL DBMS’s. 
+Augments DB components in the instance model 
+with the list of identified users. 
+25 
+Running Application 
+Instance 
+=== PDF PAGE 26 ===
+Use Case 2   –   unauthorized DB users 
+•   Compliance rule checking 
+<MysqlDB> 
+Selector   Checker 
+Compliance Rule 
+<MysqlDBMS> 
+-   componentName: 
+value.equals(#DBMS_NAME) 
+<MysqlDB> 
+-   users : #ALLOWED_USERS 
+.containsAll(value) 
+Find all MySQL databases 
+that are hosted on the 
+MySQL DBMS that has a 
+given name. 
+DBMS_NAME   is a 
+compliance rule 
+parameter that gets a 
+value assigned to it 
+when creating the 
+compliance job. 
+ALLOWED_USERS   is a 
+compliance rule 
+parameter that gets a 
+value assigned to it 
+when creating the 
+compliance job. 
+For each match, the
+database must only have
+allowed users. 
+26 
+=== PDF PAGE 27 ===
+Use Case 2   –   unauthorized DB users 
+•   Compliance violation fixing: 
+remove - mysql - db - 
+users - fixing - 
+plugin 
+configure 
+Compliance
+Manager 
+Running Application 
+Instance 
+provision &
+manage 
+OpenTOSCA 
+Container 
+Instance Model 
+(EDMM) 
+is input to 
+Based on the issue details, introduces changes to
+the corresponding MySQL DBMSs such that
+unauthorized users are removed. 
+! 
+Compliance Issue 
+is input to 
+Fixing Report 
+✓ 
+✓ 
+✓ 
+generate 
+27 
+apply changes 
+=== PDF PAGE 28 ===
+Use Case 3   –   unexpected Docker containers 
+•   Same production system as use case 2. 
+•   Same initial instance model creation plugin ( opentosca - container - 
+model - creation - plugin ). 
+•   Different model refinement plugin. 
+28 
+=== PDF PAGE 29 ===
+Use Case 3   –   unexpected Docker containers 
+docker - 
+refinement - plugin 
+configure 
+Compliance
+Manager 
+retrieve information 
+Running Application 
+Instance 
+provision &
+manage 
+OpenTOSCA 
+Container 
+Instance Model 
+(EDMM) 
+refine 
+R etrieves   information about the docker containers hosted 
+on docker engines. 
+Compares this information to the input instance model 
+and determines if unexpected containers exist 
+29 
+=== PDF PAGE 30 ===
+Use Case 3   –   unexpected Docker containers 
+•   Compliance rule checking 
+<DockerContainer> 
+Selector   Checker 
+Compliance Rule 
+<DockerEngine> 
+-   url:   value.equals(#ENGINE_URL) 
+Find all Docker 
+containers that are 
+hosted on the Docker 
+engine that has a given 
+hostname. 
+ENGINE_URL   is a 
+compliance rule 
+parameter that gets a 
+value assigned to it 
+when creating the 
+compliance job. 
+structuralState   is a 
+custom property that will 
+be populated using the 
+docker - refinement - plugin 
+For each match, the 
+Docker container must be
+expected (i.e., present in 
+the initial instance 
+model) 
+<DockerContainer> 
+-   structuralState: 
+value.equals (“EXPECTED“) 
+30 
+=== PDF PAGE 31 ===
+Use Case 3   –   unexpected Docker containers 
+•   Compliance violation fixing: 
+docker - container - 
+issue - fixing - 
+plugin 
+configure 
+Compliance
+Manager 
+provision &
+manage 
+OpenTOSCA 
+Container 
+Instance Model 
+(EDMM) Based on the issue details, introduces changes
+to the corresponding Docker engines such that 
+unexpected Docker containers are removed. 
+! 
+Compliance Issue 
+Fixing Report 
+✓ 
+✓ 
+✓ 
+generate 
+Running Application 
+Instance 
+apply changes 
+31 
+is input to 
+is input to 

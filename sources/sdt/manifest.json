@@ -1,0 +1,444 @@
+{
+  "checked_on": "2026-12-14",
+  "original_paper": "10.1093/cybsec/tyaf005",
+  "files": [
+    {
+      "path": "data/sdt/russo2024_items.csv",
+      "sha256": "e0764d15e940cdf7d3ad4d6392395f0c5d9916610f41e66c6da956fbaaef18fe",
+      "original_sha256": "7156f04ecabda05e0b4eec60e47746c048605830c2ec3518e9095b8021b72852",
+      "source": "https://zenodo.org/records/10778925"
+    },
+    {
+      "path": "data/sdt/keller2026_items.csv",
+      "sha256": "6f0d4264860348afefc87be1a931591dd55bc82a2a2a97e0b3ec95f9edc0bf1b",
+      "original_sha256": "fa3cdfda8f461c2b8c425917819478ffb1802ea3d2d2314f0eb4d51fdbc9362d",
+      "source": "https://osf.io/84xdr/"
+    },
+    {
+      "path": "data/sdt/russo2023_confirmatory_items.csv",
+      "sha256": "a9c96e981c50dac47049a5d990f5ee2afd179d36f84fc279aab30fa9f4217165",
+      "original_sha256": "30cd6797a28b7f82cc16bc73239283825fd945f06b68d6212571c41c6a12ef73",
+      "source": "https://zenodo.org/records/7298506"
+    }
+  ],
+  "privacy": "Only numeric scale items and Keller quality-screen variables retained. Original respondent IDs, recruitment IDs, timestamps, demographics, free text, mental-health and productivity responses are not copied into these extracts.",
+  "russo": {
+    "paper_doi": "10.1145/3638244",
+    "data_doi": "10.5281/zenodo.10778925",
+    "original_rows": 192,
+    "original_columns": 903,
+    "original_selected_columns": 108,
+    "source_R_sha256": "d2dacec54fb23327ef2911223bdf3a98419d9ef18327c09c1f906e8f6e5ee1f0",
+    "license": "CC BY 4.0 stated in the paper, Data Availability section.",
+    "groups": {
+      "relatedness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "competence": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "autonomy": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "reverse_items": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "range": [
+      1,
+      5
+    ],
+    "reverse_formula": "6 - raw",
+    "field_maps": [
+      [
+        "psychological_needs_1",
+        "psychological_needs_2",
+        "psychological_needs_3",
+        "psychological_needs_4",
+        "psychological_needs_5",
+        "psychological_needs_6",
+        "psychological_needs_7",
+        "psychological_needs_8",
+        "psychological_needs_9",
+        "psychological_needs_10",
+        "psychological_needs_11",
+        "psychological_needs_12",
+        "psychological_needs_13",
+        "psychological_needs_14",
+        "psychological_needs_15",
+        "psychological_needs_16",
+        "psychological_needs_17",
+        "psychological_needs_18"
+      ],
+      [
+        "psychological_needs_1_2",
+        "psychological_needs_22",
+        "psychological_needs_32",
+        "psychological_needs_42",
+        "psychological_needs_52",
+        "psychological_needs_62",
+        "psychological_needs_72",
+        "psychological_needs_82",
+        "psychological_needs_92",
+        "psychological_needs_102",
+        "psychological_needs_112",
+        "psychological_needs_122",
+        "psychological_needs_132",
+        "psychological_needs_142",
+        "psychological_needs_152",
+        "psychological_needs_162",
+        "psychological_needs_172",
+        "psychological_needs_182"
+      ],
+      [
+        "psychological_needs3_1",
+        "psychological_needs3_2",
+        "psychological_needs3_3",
+        "psychological_needs3_4",
+        "psychological_needs3_5",
+        "psychological_needs3_6",
+        "psychological_needs3_7",
+        "psychological_needs3_8",
+        "psychological_needs3_9",
+        "psychological_needs3_10",
+        "psychological_needs3_11",
+        "psychological_needs3_12",
+        "psychological_needs3_13",
+        "psychological_needs3_14",
+        "psychological_needs3_15",
+        "psychological_needs3_16",
+        "psychological_needs3_17",
+        "psychological_needs3_18"
+      ],
+      [
+        "psychological_needs4_1",
+        "psychological_needs4_2",
+        "psychological_needs4_3",
+        "psychological_needs4_4",
+        "psychological_needs4_5",
+        "psychological_needs4_6",
+        "psychological_needs4_7",
+        "psychological_needs4_8",
+        "psychological_needs4_9",
+        "psychological_needs4_10",
+        "psychological_needs4_11",
+        "psychological_needs4_12",
+        "psychological_needs4_13",
+        "psychological_needs4_14",
+        "psychological_needs4_15",
+        "psychological_needs4_16",
+        "psychological_needs4_17",
+        "psychological_needs4_18"
+      ],
+      [
+        "psychological_needs5_1",
+        "psychological_needs5_2",
+        "psychological_needs5_3",
+        "psychological_needs5_4",
+        "psychological_needs5_5",
+        "psychological_needs5_6",
+        "psychological_needs5_7",
+        "psychological_needs5_8",
+        "psychological_needs5_9",
+        "psychological_needs5_10",
+        "psychological_needs5_11",
+        "psychological_needs5_12",
+        "psychological_needs5_13",
+        "psychological_needs5_14",
+        "psychological_needs5_15",
+        "psychological_needs5_16",
+        "psychological_needs5_17",
+        "psychological_needs5_18"
+      ],
+      [
+        "psychological_needs6_1",
+        "psychological_needs6_2",
+        "psychological_needs6_3",
+        "psychological_needs6_4",
+        "psychological_needs6_5",
+        "psychological_needs6_6",
+        "psychological_needs6_7",
+        "psychological_needs6_8",
+        "psychological_needs6_9",
+        "psychological_needs6_10",
+        "psychological_needs6_11",
+        "psychological_needs6_12",
+        "psychological_needs6_13",
+        "psychological_needs6_14",
+        "psychological_needs6_15",
+        "psychological_needs6_16",
+        "psychological_needs6_17",
+        "psychological_needs6_18"
+      ]
+    ],
+    "author_scoring": "rowMeans with na.rm=TRUE (at least one valid item).",
+    "analysis_scoring": "Strict complete six-item scales for primary associations; author-style available-item score counts also reported.",
+    "independence": "Six waves are repeated observations of the same cohort, not six independent datasets.",
+    "coverage": "General psychological needs in software engineers; no security-specific behavior, learning or motivation outcome."
+  },
+  "keller": {
+    "paper_doi": "10.1016/j.cose.2026.104952",
+    "source": "https://osf.io/84xdr/",
+    "source_R_sha256": "fe8ee789a1c99affa8d198cd0f373d8036c18a108d5990cf94437dd16d542f89",
+    "original_rows": 268,
+    "reported_final_n": 218,
+    "groups": {
+      "amotivation": [
+        "AMO_1",
+        "AMO_2",
+        "AMO_3"
+      ],
+      "external_regulation": [
+        "EXT_4",
+        "EXT_5",
+        "EXT_6",
+        "EXT_7",
+        "EXT_8",
+        "EXT_9"
+      ],
+      "introjected_regulation": [
+        "INT_10",
+        "INT_11",
+        "INT_12",
+        "INT_13"
+      ],
+      "identified_regulation": [
+        "IDN_14",
+        "IDN_15",
+        "IDN_16"
+      ],
+      "intrinsic_regulation": [
+        "INTRI_17",
+        "INTRI_18",
+        "INTRI_19"
+      ],
+      "security_intention": [
+        "Intention__2",
+        "Intention__3",
+        "Intention__4",
+        "Intention__5"
+      ]
+    },
+    "quality_fields": [
+      "Attention_1",
+      "Attention_2",
+      "Attention_3",
+      "Attention_4",
+      "Duration__in_seconds_"
+    ],
+    "range": [
+      1,
+      6
+    ],
+    "reverse_items": [],
+    "variables": [
+      {
+        "field": "AMO_1",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn ich habe das Gefühl, bei solchen Tätigkeiten meine Zeit zu verschwenden.",
+        "missing": null
+      },
+      {
+        "field": "AMO_2",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn diese Tätigkeiten sind die Anstrengung nicht wert.",
+        "missing": null
+      },
+      {
+        "field": "AMO_3",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn ich weiss nicht, warum ich diese Arbeit mache; sie ist sinnlos.",
+        "missing": null
+      },
+      {
+        "field": "EXT_4",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, um von meinen Vorgesetzten und Kollegen Anerkennung zu erhalten.",
+        "missing": null
+      },
+      {
+        "field": "EXT_5",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil meine Vorgesetzten und Kollegen mich dann stärker respektieren.",
+        "missing": null
+      },
+      {
+        "field": "EXT_6",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, um zu vermeiden, dass ich von meinen Vorgesetzten und Kollegen kritisiert werde.",
+        "missing": null
+      },
+      {
+        "field": "EXT_7",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich stregene mich an, weil mein Arbeitgeber oder meine Vorgesetzten mich nur dann finanziell belohnen.",
+        "missing": null
+      },
+      {
+        "field": "EXT_8",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil mein Arbeitgeber oder meine Vorgesetzten mir größere Job-Sicherheit bieten.",
+        "missing": null
+      },
+      {
+        "field": "EXT_9",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich sonst riskiere, meinen Job zu verlieren.",
+        "missing": null
+      },
+      {
+        "field": "INT_10",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mir beweisen muss, dass ich dazu in der Lage bin.",
+        "missing": null
+      },
+      {
+        "field": "INT_11",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich dann stolz auf mich bin.",
+        "missing": null
+      },
+      {
+        "field": "INT_12",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mich sonst dafür schämen würde.",
+        "missing": null
+      },
+      {
+        "field": "INT_13",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mich sonst schlecht fühlen würde.",
+        "missing": null
+      },
+      {
+        "field": "IDN_14",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es mir persönlich wichtig ist.",
+        "missing": null
+      },
+      {
+        "field": "IDN_15",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es meinen Wertvorstellungen entspricht.",
+        "missing": null
+      },
+      {
+        "field": "IDN_16",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es mir persönlich etwas bedeutet.",
+        "missing": null
+      },
+      {
+        "field": "INTRI_17",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich Spaß daran habe.",
+        "missing": null
+      },
+      {
+        "field": "INTRI_18",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil die Ausübung für mich spannend ist.",
+        "missing": null
+      },
+      {
+        "field": "INTRI_19",
+        "label_de": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil die Ausübung für mich interessant ist.",
+        "missing": null
+      },
+      {
+        "field": "Intention__2",
+        "label_de": "Inwieweit stimmen Sie den folgenden Aussagen zu? - Ich beabsichtige, die Informationssicherheitsrichtlinien meiner Organisation weiterhin einzuhalten.",
+        "missing": null
+      },
+      {
+        "field": "Intention__3",
+        "label_de": "Inwieweit stimmen Sie den folgenden Aussagen zu? - Ich bin mir sicher, dass ich den Informationssicherheitsrichtlinien meiner Organisation Folge leisten werde.",
+        "missing": null
+      },
+      {
+        "field": "Intention__4",
+        "label_de": "Inwieweit stimmen Sie den folgenden Aussagen zu? - Ich werde den Informationssicherheitsrichtlinien der Organisation wahrscheinlich auch in Zukunft folgen.",
+        "missing": null
+      },
+      {
+        "field": "Intention__5",
+        "label_de": "Inwieweit stimmen Sie den folgenden Aussagen zu? - Wann immer es möglich ist, werde ich die Informationssicherheitsrichtlinien der Organisation befolgen.",
+        "missing": null
+      }
+    ],
+    "screen": "Attention_1=1, Attention_2=6, Attention_3=1, Attention_4=1, Duration__in_seconds_>390, matching the first filter in the authors R script.",
+    "analysis_scope": "Availability and first-stage quality-screen audit only. Later IRV and multivariate exclusions, CFA, latent profiles and final n=218 analysis have not been reproduced here.",
+    "coverage": "Security motivational regulation and intention; no direct autonomy-need, competence-need or relatedness-need scale. Office employees, not a software-developer-only sample.",
+    "license": "No explicit reuse license found in inspected OSF metadata; retain locally for study, seek permission before redistribution."
+  },
+  "russo_confirmatory": {
+    "paper_doi": "10.1007/s10664-023-10293-z",
+    "data_doi": "10.5281/zenodo.7298506",
+    "source_R_sha256": "8703804864d9f137fe6c9302337a2e2cb8b877225d41314f89bc9da408848f80",
+    "original_rows": 300,
+    "reported_screened_n": 290,
+    "tasks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+    ],
+    "task_names": [
+      "Coding",
+      "Bugfixing",
+      "Testing",
+      "Specification",
+      "Reviewing",
+      "Documenting",
+      "Meetings",
+      "Emails",
+      "Helping",
+      "Networking",
+      "Learning",
+      "Administration"
+    ],
+    "groups": {
+      "autonomy": [
+        1,
+        2
+      ],
+      "relatedness": [
+        4,
+        5
+      ],
+      "competence": [
+        7,
+        8,
+        9
+      ]
+    },
+    "reverse_items": [
+      9
+    ],
+    "range": [
+      1,
+      7
+    ],
+    "primary_task": 1,
+    "screen": "Test_item=3; observed activity attention items=7 (missing activity items ignored, matching rowSums na.rm); duration >=240 seconds.",
+    "independence": {
+      "exact_recruitment_id_matches_with_russo2024": 0,
+      "explanation": "Only the 300-person confirmatory sample is used. The 192-person exploratory file in this ZIP is excluded because it overlaps the Russo longitudinal study. Zero exact matches in inspected recruitment ID fields is supporting evidence, not proof against all possible undisclosed overlap."
+    },
+    "coverage": "Task-specific needs in software developers, not security-specific behavior. Uses adapted two/two/three-item scales, unlike the six-item general scales in the longitudinal study.",
+    "license": "No explicit reuse license located in the ZIP README or inspected landing page; local study only pending reuse clarification."
+  }
+}

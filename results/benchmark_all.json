@@ -1,0 +1,671 @@
+{
+  "createdUtc": "2026-12-15T06:39:59.500Z",
+  "scope": "Same learning algorithms separately evaluated on 3 independent sources with different outcomes. Not CA transfer; not SOTA reproduction.",
+  "datasets": [
+    {
+      "id": "osf",
+      "title": "OSF / Ryan",
+      "max": 12,
+      "target": "CA: 12 hoạt động được xác nhận",
+      "features": [
+        "Kiến thức tự đánh giá",
+        "Quan tâm đến bảo mật",
+        "Hỗ trợ để viết code an toàn",
+        "Nhóm ưu tiên bảo mật",
+        "Trao đổi về bảo mật",
+        "Được đào tạo bảo mật/quyền riêng tư"
+      ],
+      "n": 775,
+      "seeds": [
+        42,
+        2026,
+        2027
+      ],
+      "folds": 5,
+      "summary": [
+        {
+          "model": "mean",
+          "mae": 2.39190565383281,
+          "rmse": 2.90158356106186
+        },
+        {
+          "model": "ridge",
+          "mae": 1.8871070257954579,
+          "rmse": 2.373941946782149
+        },
+        {
+          "model": "knn",
+          "mae": 2.04283870967742,
+          "rmse": 2.5453218212411834
+        }
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "model": "mean",
+          "n": 775,
+          "mae": 2.3937398543184165,
+          "rmse": 2.9026178574932833
+        },
+        {
+          "seed": 42,
+          "model": "ridge",
+          "n": 775,
+          "mae": 1.888630640967099,
+          "rmse": 2.3770331494897783
+        },
+        {
+          "seed": 42,
+          "model": "knn",
+          "n": 775,
+          "mae": 2.042580645161291,
+          "rmse": 2.540073659079276
+        },
+        {
+          "seed": 2026,
+          "model": "mean",
+          "n": 775,
+          "mae": 2.388661810613939,
+          "rmse": 2.8981037253545043
+        },
+        {
+          "seed": 2026,
+          "model": "ridge",
+          "n": 775,
+          "mae": 1.8798821553041365,
+          "rmse": 2.3685955724478696
+        },
+        {
+          "seed": 2026,
+          "model": "knn",
+          "n": 775,
+          "mae": 2.031741935483871,
+          "rmse": 2.5431197503295295
+        },
+        {
+          "seed": 2027,
+          "model": "mean",
+          "n": 775,
+          "mae": 2.3933152965660747,
+          "rmse": 2.9040291003377923
+        },
+        {
+          "seed": 2027,
+          "model": "ridge",
+          "n": 775,
+          "mae": 1.8928082811151379,
+          "rmse": 2.3761971184087995
+        },
+        {
+          "seed": 2027,
+          "model": "knn",
+          "n": 775,
+          "mae": 2.054193548387098,
+          "rmse": 2.5527720543147456
+        }
+      ],
+      "paired": [
+        {
+          "model": "ridge",
+          "difference": -0.5047986280373542,
+          "low": -0.6055376289951455,
+          "high": -0.4060363291329656,
+          "repeats": 1000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "knn",
+          "difference": -0.3490669441553938,
+          "low": -0.44902637877211227,
+          "high": -0.2475055671175857,
+          "repeats": 1000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        }
+      ],
+      "permutationImportance": [
+        {
+          "feature": "Kiến thức tự đánh giá",
+          "maeIncrease": 0.0200801820262607
+        },
+        {
+          "feature": "Quan tâm đến bảo mật",
+          "maeIncrease": -0.002435672572026595
+        },
+        {
+          "feature": "Hỗ trợ để viết code an toàn",
+          "maeIncrease": 0.09271385744163502
+        },
+        {
+          "feature": "Nhóm ưu tiên bảo mật",
+          "maeIncrease": 0.1967134584551963
+        },
+        {
+          "feature": "Trao đổi về bảo mật",
+          "maeIncrease": 0.0670349460183702
+        },
+        {
+          "feature": "Được đào tạo bảo mật/quyền riêng tư",
+          "maeIncrease": 0.12821660696498632
+        }
+      ],
+      "hardest": [
+        {
+          "seed": 42,
+          "fold": 4,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 7.5339053859689304,
+          "error": 7.5339053859689304
+        },
+        {
+          "seed": 2026,
+          "fold": 3,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 7.455383954965572,
+          "error": 7.455383954965572
+        },
+        {
+          "seed": 2026,
+          "fold": 1,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 7.360680304513741,
+          "error": 7.360680304513741
+        },
+        {
+          "seed": 2027,
+          "fold": 1,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 7.2404836707094375,
+          "error": 7.2404836707094375
+        },
+        {
+          "seed": 42,
+          "fold": 0,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 7.00084027841302,
+          "error": 7.00084027841302
+        },
+        {
+          "seed": 2027,
+          "fold": 3,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 6.978853381004105,
+          "error": 6.978853381004105
+        },
+        {
+          "seed": 2026,
+          "fold": 2,
+          "model": "ridge",
+          "actual": 11,
+          "prediction": 4.521142557792648,
+          "error": 6.478857442207352
+        },
+        {
+          "seed": 42,
+          "fold": 4,
+          "model": "ridge",
+          "actual": 1,
+          "prediction": 7.445184785743418,
+          "error": 6.445184785743418
+        },
+        {
+          "seed": 2027,
+          "fold": 1,
+          "model": "ridge",
+          "actual": 11,
+          "prediction": 4.581276248029254,
+          "error": 6.418723751970746
+        },
+        {
+          "seed": 2027,
+          "fold": 2,
+          "model": "ridge",
+          "actual": 12,
+          "prediction": 5.6160554554960065,
+          "error": 6.3839445445039935
+        }
+      ],
+      "method": "Within-source evaluation, identical folds and samples for mean/Ridge/kNN; train-only scaling. Ridge lambda=1, kNN k=5 fixed. OOF permutation importance is exploratory and not causal. Paired bootstrap resamples participants after averaging loss over seeds; overlapping training sets and population selection are not modeled."
+    },
+    {
+      "id": "mobile2024",
+      "title": "Thực hành bảo mật ứng dụng di động",
+      "max": 3,
+      "target": "Số trong 3 biện pháp Q12 được chọn (0–3); chỉ số do đề tài xác định, không phải CA score tác giả OSF.",
+      "features": [
+        "How many years of general programming experience do you have?",
+        "How many years of mobile app development experience do you have?",
+        "How important is mobile app security to you when developing a mobile app?",
+        "To what extent is building mobile apps part of your job/employment duties?"
+      ],
+      "n": 137,
+      "seeds": [
+        42,
+        2026,
+        2027
+      ],
+      "folds": 5,
+      "summary": [
+        {
+          "model": "mean",
+          "mae": 0.743137935302939,
+          "rmse": 0.8403168942468847
+        },
+        {
+          "model": "ridge",
+          "mae": 0.6418767017771638,
+          "rmse": 0.7860299191445881
+        },
+        {
+          "model": "knn",
+          "mae": 0.7017031630170316,
+          "rmse": 0.8944633389975937
+        }
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "model": "mean",
+          "n": 137,
+          "mae": 0.7428666224286663,
+          "rmse": 0.8364047396779349
+        },
+        {
+          "seed": 42,
+          "model": "ridge",
+          "n": 137,
+          "mae": 0.6329165100962857,
+          "rmse": 0.7773792999467402
+        },
+        {
+          "seed": 42,
+          "model": "knn",
+          "n": 137,
+          "mae": 0.6978102189781025,
+          "rmse": 0.8752893160900076
+        },
+        {
+          "seed": 2026,
+          "model": "mean",
+          "n": 137,
+          "mae": 0.7443203886450386,
+          "rmse": 0.8445069585310244
+        },
+        {
+          "seed": 2026,
+          "model": "ridge",
+          "n": 137,
+          "mae": 0.6471812731937631,
+          "rmse": 0.7966421674799558
+        },
+        {
+          "seed": 2026,
+          "model": "knn",
+          "n": 137,
+          "mae": 0.7182481751824819,
+          "rmse": 0.9185834858291085
+        },
+        {
+          "seed": 2027,
+          "model": "mean",
+          "n": 137,
+          "mae": 0.7422267948351123,
+          "rmse": 0.8400389845316947
+        },
+        {
+          "seed": 2027,
+          "model": "ridge",
+          "n": 137,
+          "mae": 0.6455323220414425,
+          "rmse": 0.7840682900070685
+        },
+        {
+          "seed": 2027,
+          "model": "knn",
+          "n": 137,
+          "mae": 0.6890510948905108,
+          "rmse": 0.8895172150736649
+        }
+      ],
+      "paired": [
+        {
+          "model": "ridge",
+          "difference": -0.10126123352577507,
+          "low": -0.15125771845224942,
+          "high": -0.05406084087409598,
+          "repeats": 1000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "knn",
+          "difference": -0.04143477228590737,
+          "low": -0.09966747938772982,
+          "high": 0.017877448563178133,
+          "repeats": 1000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        }
+      ],
+      "permutationImportance": [
+        {
+          "feature": "How many years of general programming experience do you have?",
+          "maeIncrease": 0.00215635021884686
+        },
+        {
+          "feature": "How many years of mobile app development experience do you have?",
+          "maeIncrease": -0.006223401471364641
+        },
+        {
+          "feature": "How important is mobile app security to you when developing a mobile app?",
+          "maeIncrease": 0.11780640258273589
+        },
+        {
+          "feature": "To what extent is building mobile apps part of your job/employment duties?",
+          "maeIncrease": -0.005531904066310904
+        }
+      ],
+      "hardest": [
+        {
+          "seed": 2026,
+          "fold": 4,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 2.0006232801022863,
+          "error": 2.0006232801022863
+        },
+        {
+          "seed": 42,
+          "fold": 3,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 1.8497599786840615,
+          "error": 1.8497599786840615
+        },
+        {
+          "seed": 2026,
+          "fold": 1,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.1624606570677791,
+          "error": 1.8375393429322209
+        },
+        {
+          "seed": 2027,
+          "fold": 0,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 1.8218187246361617,
+          "error": 1.8218187246361617
+        },
+        {
+          "seed": 2026,
+          "fold": 2,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.2031540586442029,
+          "error": 1.7968459413557971
+        },
+        {
+          "seed": 2026,
+          "fold": 1,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.2222169988915557,
+          "error": 1.7777830011084443
+        },
+        {
+          "seed": 42,
+          "fold": 2,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.2284672620862125,
+          "error": 1.7715327379137875
+        },
+        {
+          "seed": 42,
+          "fold": 3,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.2402149929905257,
+          "error": 1.7597850070094743
+        },
+        {
+          "seed": 2027,
+          "fold": 2,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.2423259771061588,
+          "error": 1.7576740228938412
+        },
+        {
+          "seed": 2027,
+          "fold": 1,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.2477675454924373,
+          "error": 1.7522324545075627
+        }
+      ],
+      "method": "Within-source evaluation, identical folds and samples for mean/Ridge/kNN; train-only scaling. Ridge lambda=1, kNN k=5 fixed. OOF permutation importance is exploratory and not causal. Paired bootstrap resamples participants after averaging loss over seeds; overlapping training sets and population selection are not modeled."
+    },
+    {
+      "id": "attack2023",
+      "title": "Nhận thức bảo mật và thực hành kiểm tra đầu vào web",
+      "max": 3,
+      "target": "Q2: tần suất phát triển kiểm tra đầu vào, mã hóa Never=0 … Frequently=3; không phải điểm đúng/sai.",
+      "features": [
+        "Trung bình mức quen thuộc 6 kiểm soát Q1 (0–2)",
+        "Kinh nghiệm web Q14 (0–3)",
+        "Quy mô nhóm Q15 (0–3)"
+      ],
+      "n": 32,
+      "seeds": [
+        42,
+        2026,
+        2027
+      ],
+      "folds": 5,
+      "summary": [
+        {
+          "model": "mean",
+          "mae": 0.7316346153846154,
+          "rmse": 0.9084357320626809
+        },
+        {
+          "model": "ridge",
+          "mae": 0.6388294957895279,
+          "rmse": 0.781216147516874
+        },
+        {
+          "model": "knn",
+          "mae": 0.6458333333333334,
+          "rmse": 0.8124773335982783
+        }
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "model": "mean",
+          "n": 32,
+          "mae": 0.7200961538461539,
+          "rmse": 0.8860473360136042
+        },
+        {
+          "seed": 42,
+          "model": "ridge",
+          "n": 32,
+          "mae": 0.5907766441848697,
+          "rmse": 0.7263141758067144
+        },
+        {
+          "seed": 42,
+          "model": "knn",
+          "n": 32,
+          "mae": 0.6500000000000001,
+          "rmse": 0.8015609770940699
+        },
+        {
+          "seed": 2026,
+          "model": "mean",
+          "n": 32,
+          "mae": 0.7354807692307691,
+          "rmse": 0.9206218955446439
+        },
+        {
+          "seed": 2026,
+          "model": "ridge",
+          "n": 32,
+          "mae": 0.665936633345922,
+          "rmse": 0.8002964596395469
+        },
+        {
+          "seed": 2026,
+          "model": "knn",
+          "n": 32,
+          "mae": 0.6437499999999999,
+          "rmse": 0.7866066361276137
+        },
+        {
+          "seed": 2027,
+          "model": "mean",
+          "n": 32,
+          "mae": 0.739326923076923,
+          "rmse": 0.9186379646297946
+        },
+        {
+          "seed": 2027,
+          "model": "ridge",
+          "n": 32,
+          "mae": 0.6597752098377918,
+          "rmse": 0.8170378071043609
+        },
+        {
+          "seed": 2027,
+          "model": "knn",
+          "n": 32,
+          "mae": 0.6437499999999999,
+          "rmse": 0.8492643875731516
+        }
+      ],
+      "paired": [
+        {
+          "model": "ridge",
+          "difference": -0.0928051195950876,
+          "low": -0.2534516186054638,
+          "high": 0.08339035080888338,
+          "repeats": 1000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "knn",
+          "difference": -0.08580128205128205,
+          "low": -0.2260809294871795,
+          "high": 0.05019511217948715,
+          "repeats": 1000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        }
+      ],
+      "permutationImportance": [
+        {
+          "feature": "Trung bình mức quen thuộc 6 kiểm soát Q1 (0–2)",
+          "maeIncrease": 0.012964449877272579
+        },
+        {
+          "feature": "Kinh nghiệm web Q14 (0–3)",
+          "maeIncrease": 0.09424068058425049
+        },
+        {
+          "feature": "Quy mô nhóm Q15 (0–3)",
+          "maeIncrease": 0.027022481447979068
+        }
+      ],
+      "hardest": [
+        {
+          "seed": 2027,
+          "fold": 4,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 1.6005659893756092,
+          "error": 1.6005659893756092
+        },
+        {
+          "seed": 2027,
+          "fold": 1,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.4016761732781806,
+          "error": 1.5983238267218194
+        },
+        {
+          "seed": 2026,
+          "fold": 2,
+          "model": "ridge",
+          "actual": 0,
+          "prediction": 1.5958139685960515,
+          "error": 1.5958139685960515
+        },
+        {
+          "seed": 2027,
+          "fold": 1,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.4107256274058426,
+          "error": 1.5892743725941574
+        },
+        {
+          "seed": 2026,
+          "fold": 3,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.4479321063570725,
+          "error": 1.5520678936429275
+        },
+        {
+          "seed": 2026,
+          "fold": 1,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.4874313961778443,
+          "error": 1.5125686038221557
+        },
+        {
+          "seed": 2027,
+          "fold": 4,
+          "model": "ridge",
+          "actual": 1,
+          "prediction": 2.490965529335595,
+          "error": 1.490965529335595
+        },
+        {
+          "seed": 42,
+          "fold": 4,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.5550178592217907,
+          "error": 1.4449821407782093
+        },
+        {
+          "seed": 42,
+          "fold": 2,
+          "model": "ridge",
+          "actual": 1,
+          "prediction": 2.4006337969369254,
+          "error": 1.4006337969369254
+        },
+        {
+          "seed": 42,
+          "fold": 0,
+          "model": "ridge",
+          "actual": 3,
+          "prediction": 1.6653756479027213,
+          "error": 1.3346243520972787
+        }
+      ],
+      "method": "Within-source evaluation, identical folds and samples for mean/Ridge/kNN; train-only scaling. Ridge lambda=1, kNN k=5 fixed. OOF permutation importance is exploratory and not causal. Paired bootstrap resamples participants after averaging loss over seeds; overlapping training sets and population selection are not modeled."
+    }
+  ]
+}

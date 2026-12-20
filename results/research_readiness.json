@@ -1,0 +1,34 @@
+{
+  "checked_on": "2026-12-15",
+  "base_paper": "10.1093/cybsec/tyaf005",
+  "technical_verification_passed": true,
+  "program_tests_passed": 57,
+  "declared_secondary_study_completed": true,
+  "declared_included_units": 448,
+  "reviewed_units": 448,
+  "source_anchored_evidence_records": 247,
+  "three_corpus_framework_application_completed": true,
+  "relationship_assessments_completed": 12,
+  "causal_relationships_confirmed": 0,
+  "teacher_acceptance_assessed": false,
+  "complete_teacher_requirements": false,
+  "completion_interpretation": "Declared secondary qualitative analysis is completed; this does not assert satisfaction of every literal ML/checkpoint requirement, teacher acceptance, original interview recoding or causal confirmation.",
+  "public_paper_tables_reconstructed": 4,
+  "related_doi_papers": 10,
+  "original_ml_checkpoint_available": false,
+  "original_full_transcripts_obtained": false,
+  "independent_human_coding_completed": false,
+  "source_compatibility_audit": {
+    "reviewed_sources": 14,
+    "full_scope_measured_validations": 0
+  },
+  "selected_excerpt_evaluation": {
+    "calculation_completed": true,
+    "selected_draft_examples": 21,
+    "strict_examples": 11,
+    "deprecated_as_main_result": true,
+    "replacement": "results/full_corpus_review.json"
+  },
+  "primary_result": "results/full_corpus_review.json",
+  "report": "docs/Ket_qua_nghien_cuu_hoan_chinh.md"
+}

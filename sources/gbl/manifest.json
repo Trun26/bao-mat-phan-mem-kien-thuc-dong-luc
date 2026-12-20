@@ -1,0 +1,147 @@
+{
+  "checked_on": "2026-12-15",
+  "base_paper_doi": "10.1093/cybsec/tyaf005",
+  "source": {
+    "title": "Game-Based Learning for Large-Scale Online Education: Replication Dataset and Materials",
+    "dataset_doi": "10.5281/zenodo.17405933",
+    "paper_doi": "10.1177/00472395261452397",
+    "url": "https://zenodo.org/records/17405933"
+  },
+  "archive": {
+    "path": "sources/gbl/replication.zip",
+    "bytes": 901736,
+    "sha256": "5eb10da2d885da78a15718cc8fd2b3e79406cd40c7672cbb7e1e34fd894b194e",
+    "md5": "0e8bc8b11cc0e3f1ec88ea29f7bbb0af"
+  },
+  "entries": [
+    {
+      "name": "GBL_Study_Working_Parsed_1071.csv",
+      "bytes": 491171,
+      "sha256": "d7b8e91b891584e0c324a2cb88d1669b9626acfbdc23f87b6c227e61ac073ebe"
+    },
+    {
+      "name": "GBL_Control_Study_Logs.csv",
+      "bytes": 162689,
+      "sha256": "2be4c00a8bc7a66c1b4ff50c609ff2d5bdbc1de8da626cfcc609e0232dbf9b77"
+    },
+    {
+      "name": "GBL_Study_Group_Descriptives_1071.csv",
+      "bytes": 126,
+      "sha256": "760313138fa886f7e59cbf7eb0f611934a93ac6114739b92bd0273935f7c8f66"
+    },
+    {
+      "name": "GBL_Study_Results_Summary_1071.csv",
+      "bytes": 471,
+      "sha256": "04767fea31898eb303f182c35600af1210ed24ec2aacb8a16075601ed51389d8"
+    },
+    {
+      "name": "Cybersecurity_Study_Survey.xlsx",
+      "bytes": 132696,
+      "sha256": "64e71e226a14714f71492cec7b2f23ffb0598e7e2db2441a77999e86d79dc8a1"
+    },
+    {
+      "name": "README.txt",
+      "bytes": 1325,
+      "sha256": "3cf3d81eca1107f6ec7bae4cec03c8af6fac164478978a9ed72846065ddbf056"
+    }
+  ],
+  "workbook_sheet": "Cybersecurity_Study_Survey_ (2)",
+  "license": "CC BY 4.0 stated in repository metadata and README.txt inside the verified archive.",
+  "execution_policy": "Only six allowlisted data/reference entries are read. Randomizer_Web_App.json and requirements.txt are never executed or installed.",
+  "paper_abstract": {
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/00472395261452397",
+    "metrics": {
+      "mean_gbl": 9.1,
+      "sd_gbl": 1.13,
+      "mean_control": 8.12,
+      "sd_control": 2.68,
+      "welch_t": 7.6,
+      "welch_df": 834,
+      "cohen_d": 0.48,
+      "activity_post_r": 0.29
+    },
+    "reliability_claim": "Abstract describes good reliability and a single-factor motivation scale, without providing a numeric alpha in the abstract."
+  },
+  "item_coverage": [
+    {
+      "id": "M1",
+      "source_column": "Please respond to the following: [I enjoyed participating in this activity.]",
+      "item": "I enjoyed participating in this activity.",
+      "label_vi": "Hứng thú tham gia",
+      "scope_vi": "Trải nghiệm thích thú; không phải thang gắn kết hay tự chủ.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M2",
+      "source_column": "Please respond to the following: [The activity kept me interested from start to finish.]",
+      "item": "The activity kept me interested from start to finish.",
+      "label_vi": "Duy trì chú ý",
+      "scope_vi": "Hứng thú/chú ý trong hoạt động.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M3",
+      "source_column": "Please respond to the following: [I felt confident while answering the questions.]",
+      "item": "I felt confident while answering the questions.",
+      "label_vi": "Tự tin trả lời",
+      "scope_vi": "Một câu tự tin theo tình huống; không đủ làm thang cảm nhận năng lực.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M4",
+      "source_column": "Please respond to the following: [I tried my best to perform well.]",
+      "item": "I tried my best to perform well.",
+      "label_vi": "Nỗ lực thực hiện",
+      "scope_vi": "Mức nỗ lực không cho biết làm tự nguyện hay do áp lực.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M5",
+      "source_column": "Please respond to the following: [I was so involved that I lost track of time.]",
+      "item": "I was so involved that I lost track of time.",
+      "label_vi": "Cuốn vào hoạt động",
+      "scope_vi": "Trải nghiệm tập trung/flow, không phải quyền tự chủ.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M6",
+      "source_column": "Please respond to the following: [The activity was challenging but manageable.]",
+      "item": "The activity was challenging but manageable.",
+      "label_vi": "Thử thách vừa sức",
+      "scope_vi": "Cảm nhận thử thách; chỉ liên quan một phần đến năng lực.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M7",
+      "source_column": "Please respond to the following: [I learned useful things from this activity.]",
+      "item": "I learned useful things from this activity.",
+      "label_vi": "Học được điều hữu ích",
+      "scope_vi": "Lợi ích học tập tự khai, không phải hành vi viết mã an toàn.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M8",
+      "source_column": "Please respond to the following: [Overall, I am satisfied with this learning experience.]",
+      "item": "Overall, I am satisfied with this learning experience.",
+      "label_vi": "Hài lòng",
+      "scope_vi": "Hài lòng với trải nghiệm học tập.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    }
+  ]
+}

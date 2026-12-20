@@ -1,0 +1,4 @@
+study,doi,available_people,selected_cases,competence_support,competence_barrier,relatedness_support,autonomy_support,full_model_validated
+"codereview","10.1145/3540250.3549135","6","6","0","3","0","1","false"
+"dependencies","10.5281/zenodo.20576332","21","6","1","1","1","1","false"
+"iac","10.5281/zenodo.8252990","9","9","0","2","1","0","false"

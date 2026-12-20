@@ -1,0 +1,374 @@
+{
+  "doi": "10.1093/cybsec/tyaf005",
+  "source_pdf_sha256": "053af85cfecd6cd70221d3c1a14c7df93cf096dea961be2a71a943025d1453fd",
+  "scope": "Structured transcription and Vietnamese paraphrases of published Tables 2/C1; not an independently recovered codebook, transcript re-analysis or participant-level raw dataset.",
+  "taxonomy": {
+    "table": "2",
+    "pdf_page": 7,
+    "rows": [
+      {
+        "activity_id": "A01",
+        "source_label": "Attending mandatory training",
+        "label_vi": "Đào tạo bắt buộc",
+        "initiator": "Employer",
+        "learning_type": "Formal",
+        "relative_cost": "$$",
+        "learning_goal": "E",
+        "source_expertise": "high",
+        "within_sdlc": false,
+        "external_source": false,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A02",
+        "source_label": "Receiving in-context support",
+        "label_vi": "Hỗ trợ ngay trong công việc",
+        "initiator": "Employer",
+        "learning_type": "Semi-formal",
+        "relative_cost": "$",
+        "learning_goal": "B",
+        "source_expertise": "high",
+        "within_sdlc": true,
+        "external_source": false,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A03",
+        "source_label": "Using CR as a learning tool",
+        "label_vi": "Học qua review code",
+        "initiator": "Employer",
+        "learning_type": "Semi-formal",
+        "relative_cost": "$",
+        "learning_goal": "B",
+        "source_expertise": "variable",
+        "within_sdlc": true,
+        "external_source": false,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A04",
+        "source_label": "Participating in mediated social contact opportunities",
+        "label_vi": "Trao đổi trong môi trường do công ty tạo điều kiện",
+        "initiator": "Employer",
+        "learning_type": "Informal",
+        "relative_cost": "$",
+        "learning_goal": "B",
+        "source_expertise": "variable",
+        "within_sdlc": true,
+        "external_source": false,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A05",
+        "source_label": "Attending employer-sponsored talks",
+        "label_vi": "Buổi chia sẻ do công ty tổ chức",
+        "initiator": "Both",
+        "learning_type": "Formal",
+        "relative_cost": "$",
+        "learning_goal": "E",
+        "source_expertise": "high",
+        "within_sdlc": false,
+        "external_source": false,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A06",
+        "source_label": "Referring to optional material",
+        "label_vi": "Tài liệu học tự chọn",
+        "initiator": "Both",
+        "learning_type": "Formal",
+        "relative_cost": "$",
+        "learning_goal": "E",
+        "source_expertise": "high",
+        "within_sdlc": false,
+        "external_source": false,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A07",
+        "source_label": "Attending conferences",
+        "label_vi": "Tham dự hội nghị",
+        "initiator": "Both",
+        "learning_type": "Semi-formal",
+        "relative_cost": "$–$$",
+        "learning_goal": "E",
+        "source_expertise": "high",
+        "within_sdlc": false,
+        "external_source": true,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A08",
+        "source_label": "Collaborating in the workplace",
+        "label_vi": "Hợp tác tại nơi làm việc",
+        "initiator": "Both",
+        "learning_type": "Informal",
+        "relative_cost": "$",
+        "learning_goal": "B",
+        "source_expertise": "variable",
+        "within_sdlc": true,
+        "external_source": false,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A09",
+        "source_label": "Taking courses",
+        "label_vi": "Tham gia khóa học",
+        "initiator": "Developer",
+        "learning_type": "Formal",
+        "relative_cost": "$–$$",
+        "learning_goal": "E",
+        "source_expertise": "high",
+        "within_sdlc": false,
+        "external_source": true,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A10",
+        "source_label": "Searching online",
+        "label_vi": "Tra cứu trực tuyến để xử lý công việc",
+        "initiator": "Developer",
+        "learning_type": "Semi-formal",
+        "relative_cost": "$",
+        "learning_goal": "B",
+        "source_expertise": "variable",
+        "within_sdlc": true,
+        "external_source": true,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A11",
+        "source_label": "Reading information and discussion websites",
+        "label_vi": "Đọc trang thông tin và thảo luận",
+        "initiator": "Developer",
+        "learning_type": "Semi-formal",
+        "relative_cost": "$",
+        "learning_goal": "E",
+        "source_expertise": "variable",
+        "within_sdlc": false,
+        "external_source": true,
+        "pdf_page": 7
+      },
+      {
+        "activity_id": "A12",
+        "source_label": "Seeking help",
+        "label_vi": "Chủ động nhờ hỗ trợ",
+        "initiator": "Developer",
+        "learning_type": "Informal",
+        "relative_cost": "$",
+        "learning_goal": "B",
+        "source_expertise": "variable",
+        "within_sdlc": true,
+        "external_source": false,
+        "pdf_page": 7
+      }
+    ],
+    "legend": {
+      "relative_cost": "Chi phí tương đối, không phải số tiền.",
+      "learning_goal": "E: học là mục tiêu rõ ràng; B: học phát sinh từ hoạt động khác.",
+      "source_expertise": "high: ký hiệu đậm; variable: ký hiệu xám, mức chuyên môn thay đổi theo nguồn.",
+      "within_sdlc": "Ký hiệu bánh răng đậm: thuộc công việc phát triển.",
+      "external_source": "Ký hiệu mũi tên đậm: nguồn ngoài công ty."
+    },
+    "verification": "Compared against the rendered original page 7, including dark/gray icons. One assistant visual review, not an independent double transcription."
+  },
+  "motivations": {
+    "table": "C1",
+    "pdf_pages": [
+      18,
+      19
+    ],
+    "rows": [
+      {
+        "id": "C01",
+        "group": "Amotivation: felt lack of competence",
+        "source_label": "Lack of resources",
+        "label_vi": "Thiếu nguồn lực",
+        "description_vi": "Không đủ ngân sách, nhân lực hoặc điều kiện cần để xử lý bảo mật.",
+        "pdf_page": 18,
+        "participant_frequency": null
+      },
+      {
+        "id": "C02",
+        "group": "Amotivation: felt lack of competence",
+        "source_label": "Lack of support",
+        "label_vi": "Thiếu hỗ trợ",
+        "description_vi": "Công cụ hoặc quy trình bảo mật thiếu hay không đáp ứng nhu cầu.",
+        "pdf_page": 18,
+        "participant_frequency": null
+      },
+      {
+        "id": "C03",
+        "group": "Amotivation: lack of interest/relevance/value",
+        "source_label": "Not my responsibility",
+        "label_vi": "Không xem là trách nhiệm của mình",
+        "description_vi": "Người phát triển không xem bảo mật là phần việc của bản thân.",
+        "pdf_page": 18,
+        "participant_frequency": null
+      },
+      {
+        "id": "C04",
+        "group": "Amotivation: lack of interest/relevance/value",
+        "source_label": "Security is handled elsewhere",
+        "label_vi": "Cho rằng nơi khác đã phụ trách",
+        "description_vi": "Trách nhiệm bảo mật được đẩy sang cá nhân hoặc nhóm khác.",
+        "pdf_page": 18,
+        "participant_frequency": null
+      },
+      {
+        "id": "C05",
+        "group": "Amotivation: lack of interest/relevance/value",
+        "source_label": "Induced passiveness",
+        "label_vi": "Bị môi trường làm cho thụ động",
+        "description_vi": "Thái độ của những người xung quanh làm giảm chủ động với bảo mật.",
+        "pdf_page": 18,
+        "participant_frequency": null
+      },
+      {
+        "id": "C06",
+        "group": "Amotivation: lack of interest/relevance/value",
+        "source_label": "No perceived loss",
+        "label_vi": "Không thấy tổn thất có thể xảy ra",
+        "description_vi": "Không cảm nhận rõ hậu quả hoặc thiệt hại khi bỏ qua bảo mật.",
+        "pdf_page": 18,
+        "participant_frequency": null
+      },
+      {
+        "id": "C07",
+        "group": "Amotivation: lack of interest/relevance/value",
+        "source_label": "No perceived risk",
+        "label_vi": "Không thấy rủi ro",
+        "description_vi": "Cho rằng loại sản phẩm hay quy mô công ty ít có khả năng bị nhắm tới.",
+        "pdf_page": 18,
+        "participant_frequency": null
+      },
+      {
+        "id": "C08",
+        "group": "Amotivation: lack of interest/relevance/value",
+        "source_label": "Competing priorities",
+        "label_vi": "Ưu tiên công việc khác",
+        "description_vi": "Các nhiệm vụ khác giành thời gian và nguồn lực trước bảo mật.",
+        "pdf_page": 18,
+        "participant_frequency": null
+      },
+      {
+        "id": "C09",
+        "group": "Amotivation: defiance/resistance",
+        "source_label": "Inflexibility",
+        "label_vi": "Không muốn thay đổi cách làm",
+        "description_vi": "Chống lại thay đổi công nghệ hoặc quy trình dù có rủi ro bảo mật.",
+        "pdf_page": 18,
+        "participant_frequency": null
+      },
+      {
+        "id": "C10",
+        "group": "External regulation",
+        "source_label": "Audit fear",
+        "label_vi": "Lo ngại kiểm tra và kiểm toán",
+        "description_vi": "Thực hiện bảo mật vì có giám sát và kiểm tra từ bên ngoài.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C11",
+        "group": "External regulation",
+        "source_label": "Business loss",
+        "label_vi": "Tránh thiệt hại kinh doanh",
+        "description_vi": "Quan tâm bảo mật nhằm tránh mất khách hàng hoặc lợi ích kinh doanh.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C12",
+        "group": "External regulation",
+        "source_label": "Pressure",
+        "label_vi": "Áp lực từ cấp trên",
+        "description_vi": "Thực hiện công việc do thúc ép từ người quản lý.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C13",
+        "group": "External regulation",
+        "source_label": "Career advancement",
+        "label_vi": "Cơ hội thăng tiến",
+        "description_vi": "Nỗ lực và kiến thức bảo mật gắn với lợi ích nghề nghiệp.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C14",
+        "group": "Introjected regulation",
+        "source_label": "Prestige",
+        "label_vi": "Uy tín và hình ảnh cá nhân",
+        "description_vi": "Mong được công nhận hoặc cảm thấy tốt về hình ảnh của mình.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C15",
+        "group": "Identified regulation",
+        "source_label": "Understanding the implications",
+        "label_vi": "Hiểu hậu quả của việc bỏ qua bảo mật",
+        "description_vi": "Chủ động coi trọng bảo mật sau khi nhận ra tác động có thể xảy ra.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C16",
+        "group": "Identified regulation",
+        "source_label": "Company reputation",
+        "label_vi": "Danh tiếng công ty",
+        "description_vi": "Quan tâm cách người dùng đánh giá sản phẩm và tổ chức.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C17",
+        "group": "Identified regulation",
+        "source_label": "Shared responsibility",
+        "label_vi": "Trách nhiệm chung",
+        "description_vi": "Nhìn bảo mật như mục tiêu và trách nhiệm của cả nhóm.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C18",
+        "group": "Identified regulation",
+        "source_label": "Induced initiative",
+        "label_vi": "Được môi trường khuyến khích chủ động",
+        "description_vi": "Việc đồng nghiệp dành thời gian cho bảo mật khơi gợi sự quan tâm.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C19",
+        "group": "Integrated regulation",
+        "source_label": "Professional responsibility",
+        "label_vi": "Trách nhiệm nghề nghiệp",
+        "description_vi": "Xem việc làm phần mềm an toàn như một phần chuẩn mực nghề nghiệp.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C20",
+        "group": "Integrated regulation",
+        "source_label": "Concern for users",
+        "label_vi": "Quan tâm người dùng",
+        "description_vi": "Coi trọng việc bảo vệ an toàn và riêng tư của người sử dụng.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      },
+      {
+        "id": "C21",
+        "group": "Intrinsic motivation",
+        "source_label": "Self-improvement",
+        "label_vi": "Hứng thú tự cải thiện",
+        "description_vi": "Tìm sự hài lòng và thử thách trong việc cải thiện cách thực hiện.",
+        "pdf_page": 19,
+        "participant_frequency": null
+      }
+    ],
+    "frequency_warning": "Table C1 gives categories, descriptions and example quotes, not the number of participants in each category. Null counts must not be converted to zero or fabricated."
+  }
+}

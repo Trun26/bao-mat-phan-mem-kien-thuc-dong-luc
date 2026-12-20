@@ -1,0 +1,174 @@
+﻿Card,Frequency
+it is challenging to ensure security during cr,7
+reviews code often,11
+no checklist,11
+ensuring security depends on context,10
+not security expert,10
+familiar with software vulnerabilities term,8
+assumes security is of responsibility of other sw components,8
+bases cr in previous experiences,7
+looks for code quality/design,7
+security during cr is important,7
+does cr to keep code standards,7
+uses tools to automatically detect some issues,7
+learns during cr,6
+looks for bugs/errors,6
+company policy,6
+looks for performance improvements,6
+looks for code correctness,5
+looks if code follows company/project guidelines/standards,5
+does cr to share knowledge,5
+looks if the code is tested,5
+desire for better automatic id. of sec. issues during cr,5
+avoid regressions,5
+looks for code reuse/duplication,5
+looks if code does what author says it does,4
+doesn't struggle to ensure security during cr,4
+can detect classic/simple security issues,4
+correct vulnerability definition,4
+doesn't skip looking for any type of issues,4
+no suggestion on what to review,3
+front end,3
+considers security during cr,3
+mental/personal checklist/guideline,3
+it can be hard to identify more complex security issues,3
+priority during cr: undestand the code,3
+security during design is important,3
+ensuring security depends on change's size,3
+reviewer is based on knowledge/exp in topic/area,3
+security after finished prototype is important,3
+does not consider the security impact of their suggestions,3
+looks for code documentation,3
+company has security teams,3
+already reported a vulnerability during a cr,3
+assumes security is not an issues for internal software,3
+became concious about security by experience,3
+it's important to educate devs about security,3
+time dedicated to security in cr depends on context,3
+standards to increase code understandability,3
+assumes security is an issue when sw is exposed to the world,3
+never reported a security issue in a cr,3
+does not consider much security during cr,3
+can learn security during cr,3
+tech lead,3
+struggle to ensure security during cr,3
+considers security impact when making changes,3
+does cr to increase awareness about the changes,2
+looks for code improvements,2
+might forward unsure changes regarding security to experts,2
+quickly reflects if change is security-sensitive or not,2
+not biased by change's author,2
+infinit vulnerabilities possibilities,2
+looks for design patterns,2
+looks if opensource changes are in accordance with bugtracker,2
+code knowledge influences on the detection of vulnerabilities,2
+company became more security-aware,2
+looks if code can be more concise,2
+receives suggestion on what to review when author is unsure,2
+incomplete vulnerability definition,2
+it can be hard to identify security issues,2
+does cr to keep manutenability,2
+looks if code is extensible,2
+uses tools to automatically detect security issues,2
+struggles to ensure security in other dev activites,2
+considers the security impact of suggestions,2
+wrong security assumption during cr,2
+backend dev,2
+looks for security issues,2
+looks if code can be optimized,2
+not familiar with software vulnerabilities term,2
+can propose solution when reports security issue during cr,2
+devs are not concerned about security,2
+reuse existing libraries to avoid introducing vulnerabilities,1
+security is expensive not an investment,1
+security in the cr makes it complex,1
+it is hard to explain certain security concepts to devs,1
+they struggle as they need knowledge about other comp./struct.,1
+security recommendation are not common,1
+people are becoming more security-aware,1
+doesn't know if devs consider security,1
+security is more an upper level decision,1
+developer should create a secure system,1
+devs do not have security knowledge,1
+security is a blocker,1
+does not accept security technical debt,1
+security in first place always,1
+security during cr depends on team/company culture,1
+"reported security issue was never solved, only workaround",1
+everything is about security during cr,1
+explained process to confirm CVE,1
+does cr to keep accountability,1
+tool that automatically suggests changes to review,1
+does cr to increase productivity,1
+looks for configuration issues,1
+looks for implementation issues,1
+type of issues they focus on during cr depends on context,1
+chooses the changes to review acc. to previous knowl. /interest,1
+authors use tool generated templates when creating a change,1
+biased by change's author,1
+security experience,1
+looks if commit is too large,1
+security during cr is company policy,1
+looks if specs are correctly implemented,1
+looks for clear commit messages,1
+correctness over time,1
+suggests reviewer to check the security of a change when unsure,1
+remove author's bias,1
+software developer,1
+opensource culture,1
+uses cr as a mean of documentation,1
+years of experience with cr,1
+company has a policy on how comments should be made,1
+company/team has a checklist,1
+focus cr where the logic is,1
+doens't think about security implications of suggestions,1
+never dedicated specific time to learn security,1
+YELLOW,1
+it is challenging for sec. experts to ensure security during cr,1
+security knowledge influences on the detection of vuln.,1
+hates security,1
+security team review prototype is more viable than crs,1
+lacks security staff to review all changes,1
+cannot learn from high-level comments (without knowledge),1
+security during coding is important,1
+security during the whole development cycle is important,1
+reviewers with prog.  lang. cert. can review code in that lang.,1
+security during testing is important,1
+security during all development phases is important,1
+security should be included during cr,1
+looks for runtime issues,1
+backend dev not able to detect vulnerabilities in the frontend,1
+accepts temporary tech debt,1
+assumes security is of responsibility of other (security) teams,1
+security during cr is limited by time constraint,1
+company has security trainings,1
+maybe misses some issues because lacks expertise,1
+ensuring security depends on change's complexity,1
+ensuring security depends on human factors,1
+don't trust client,1
+The adopted programming languages have security apparatus,1
+desire for security knowledge sharing during cr from experts,1
+does cr to ask for clarifications,1
+looks if code is testable,1
+looks if code is in accordance with external libraries,1
+looks if code handles exceptions,1
+company should have security teams to look for vulnerabilities,1
+does cr because it's an industry standard,1
+it is hard to learn business logic during cr,1
+looks for typos,1
+skips suggestions of just another way of doing the same thing,1
+previous security incidents,1
+too many changes makes security hard to ensure,1
+hires external security team to assess sec.  of system,1
+security is limited by time constraints (other dev activities),1
+without standards the project takes more time,1
+values code review,1
+senior developer,1
+skips lint issues,1
+does cr following files order,1
+it is hard to ensure security in legacy code,1
+does cr to increase readability,1
+cannot learn not explicit info during cr (e.g. latency),1
+receives suggestion on what to review from tool,1
+doesn't do cr that often,0
+past experience influences security detection during cr,0

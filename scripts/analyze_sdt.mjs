@@ -1,0 +1,13 @@
+import fs from 'node:fs/promises';
+import {analyzeSDT} from '../lib/sdt.mjs';
+const root=new URL('../',import.meta.url),r=await analyzeSDT();
+await fs.mkdir(new URL('results/',root),{recursive:true});
+await fs.writeFile(new URL('results/sdt_partial_checks.json',root),JSON.stringify(r,null,2)+'\n');
+const rows=r.russo.waves.flatMap(w=>w.scales.map(s=>[w.wave,s.construct,s.available_n,s.complete_n,s.complete_mean,s.alpha]));
+await fs.writeFile(new URL('results/russo_sdt_scales.csv',root),'wave,construct,available_n,complete_n,complete_mean,alpha\n'+rows.map(r=>r.join(',')).join('\n')+'\n');
+console.log('Giữ bài gốc Assal: '+r.original_paper);
+console.log('Russo dọc: 192 người; 6 đợt của cùng mẫu. Đợt 1 đủ ba thang: '+r.russo.waves[0].three_scales_complete_n);
+console.log('Russo xác nhận: '+r.russo_confirmatory.raw_n+' -> '+r.russo_confirmatory.screened_n+' người sau lọc. Coding đủ ba thang: '+r.russo_confirmatory.tasks.find(t=>t.task===1).three_scales_complete_n);
+console.log('Keller: '+r.keller.raw_n+' -> '+r.keller.after_attention_and_duration_n+' sau lọc đầu; chưa tái lập mẫu cuối 218 người.');
+console.log('Đã có 3 mẫu ứng viên; số bộ đủ kiểm chứng toàn bộ Assal: '+r.fully_eligible_independent_assal_security_datasets+'/3.');
+console.log('Đã ghi kết quả chi tiết vào results/sdt_partial_checks.json.');

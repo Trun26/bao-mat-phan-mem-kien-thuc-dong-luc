@@ -1,0 +1,4 @@
+"corpus","domain","participant_ids","available_units","unit_kind","draft_cases","full_security_validation"
+"codereview","software_security","6","6","Selected excerpts from readable interview PDFs","6","false"
+"dependencies","software_security","21","296","Nonempty security-question response cells Q8–Q24","6","false"
+"psychsafety","general_software_team_psychological_safety","12","202","Published coded interview excerpt rows; overlapping selections","4","false"

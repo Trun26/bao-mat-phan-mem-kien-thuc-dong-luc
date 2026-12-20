@@ -1,0 +1,37 @@
+{
+  "checked_on": "2026-12-14",
+  "receipts": [
+    {
+      "source": "https://zenodo.org/records/10778925",
+      "algorithm": "md5",
+      "expected": "f447e4e0d615e083c0b9405b19b6f97f",
+      "actual": "f447e4e0d615e083c0b9405b19b6f97f",
+      "verified": true,
+      "bytes": 8239674
+    },
+    {
+      "source": "https://zenodo.org/records/7298506",
+      "algorithm": "md5",
+      "expected": "cb50ee5bbf7d604e186d3077f6e62290",
+      "actual": "cb50ee5bbf7d604e186d3077f6e62290",
+      "verified": true,
+      "bytes": 243056
+    },
+    {
+      "source": "https://osf.io/download/8x7rj/",
+      "algorithm": "sha256",
+      "expected": "fa3cdfda8f461c2b8c425917819478ffb1802ea3d2d2314f0eb4d51fdbc9362d",
+      "actual": "fa3cdfda8f461c2b8c425917819478ffb1802ea3d2d2314f0eb4d51fdbc9362d",
+      "verified": true,
+      "bytes": 238258
+    },
+    {
+      "source": "https://osf.io/download/grmqu/",
+      "algorithm": "sha256",
+      "expected": "fe8ee789a1c99affa8d198cd0f373d8036c18a108d5990cf94437dd16d542f89",
+      "actual": "fe8ee789a1c99affa8d198cd0f373d8036c18a108d5990cf94437dd16d542f89",
+      "verified": true,
+      "bytes": 32961
+    }
+  ]
+}

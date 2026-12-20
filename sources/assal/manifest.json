@@ -1,0 +1,21 @@
+{
+  "title": "Software security in practice: knowledge and motivation",
+  "doi": "10.1093/cybsec/tyaf005",
+  "authors": [
+    "Hala Assal",
+    "Srivathsan G Morkonda",
+    "Muhammad Zaid Arif",
+    "Sonia Chiasson"
+  ],
+  "published": "2025-03-12",
+  "publisher_url": "https://academic.oup.com/cybersecurity/article/11/1/tyaf005/8071721",
+  "pdf_url": "https://perl.sce.carleton.ca/assets/pdfs/Assal2025JCyberSec.pdf",
+  "retrieved_utc": "2026-10-19T15:57:06.1037053Z",
+  "pdf_sha256": "053af85cfecd6cd70221d3c1a14c7df93cf096dea961be2a71a943025d1453fd",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "table1_source": "PDF page 5, Table 1. Manually transcribed and visually checked.",
+  "b1_source": "PDF page 18, Table B1. Manually transcribed and visually checked. Repeated P11 in A04 is preserved.",
+  "raw_interview_transcripts": "Not obtained. No transcript download link located in the checked article and author PDF.",
+  "transformations": "English activity labels shortened; participant IDs and displayed values preserved. Derived statistics and critique are student analysis."
+}

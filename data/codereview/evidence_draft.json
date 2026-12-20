@@ -1,0 +1,88 @@
+{
+  "source_doi": "10.1145/3540250.3549135",
+  "framework_doi": "10.1093/cybsec/tyaf005",
+  "coded_by": "assistant_draft_not_independent_rater",
+  "selection": "One purposefully selected excerpt for each of the six text-readable transcripts (5–10), after targeted contextual reading. Not exhaustive transcript coding. Four encoding-damaged text extractions excluded.",
+  "cases": [
+    {
+      "id": "CR-E01",
+      "participant": "CR5",
+      "page": 12,
+      "timestamp": "00:12:47",
+      "anchor": "I think this will put me in some sort of difficult position",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "Khi được yêu cầu tìm vấn đề bảo mật trong PR, người tham gia không biết bắt đầu ở đâu hoặc cần tìm loại lỗi nào.",
+      "rationale_vi": "Khó khăn tự báo cáo về kiến thức nhận diện lỗi; không suy ra năng lực thực tế từ một phát biểu.",
+      "context": "experienced_barrier"
+    },
+    {
+      "id": "CR-E02",
+      "participant": "CR6",
+      "page": 7,
+      "timestamp": "00:07:47",
+      "anchor": "Não sou uma expert em segurança",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "Người tham gia nói thiếu chuyên môn bảo mật nên khó nhận ra lỗi có thể gây lỗ hổng.",
+      "rationale_vi": "Bằng chứng về cảm nhận thiếu chuyên môn trong ngữ cảnh bảo mật.",
+      "context": "experienced_barrier"
+    },
+    {
+      "id": "CR-E03",
+      "participant": "CR7",
+      "page": 12,
+      "timestamp": "00:16:01",
+      "anchor": "Tudo pode ser aprendido, inclusive segurança",
+      "codes": [
+        "LEARNING_KNOWLEDGE",
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "Người tham gia cho rằng phản hồi chỉ ra lỗi bảo mật trong review có thể giúp học để tránh lặp lại.",
+      "rationale_vi": "Đây là khả năng học được người nói nêu ra, chưa chứng minh năng lực tăng hoặc nhu cầu gắn kết đã được đáp ứng.",
+      "context": "proposed_learning_mechanism"
+    },
+    {
+      "id": "CR-E04",
+      "participant": "CR8",
+      "page": 9,
+      "timestamp": "00:09:27–00:09:36",
+      "anchor": "porque eu entendo que realmente é uma boa prática",
+      "codes": [
+        "AUTONOMY_VALUE"
+      ],
+      "paraphrase_vi": "Người tham gia mô tả áp dụng kiến thức hạn chế về làm sạch dữ liệu biểu mẫu vì coi đó là thực hành tốt giúp giảm vấn đề tấn công.",
+      "rationale_vi": "Có lý do cá nhân coi trọng bảo mật. Chưa mô tả rõ nhận thức đã thay đổi nên không gán COMPETENCE_AWARENESS; nhãn tự chủ vẫn là dự thảo, không phải điểm thang đo.",
+      "context": "self_reported_practice_and_value"
+    },
+    {
+      "id": "CR-E05",
+      "participant": "CR9",
+      "page": 9,
+      "timestamp": "00:09:43–00:09:47",
+      "anchor": "Porque eu não tenho muita expertise",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "Người tham gia liên hệ khó khăn khi review bảo mật với việc bản thân thiếu chuyên môn trong lĩnh vực này.",
+      "rationale_vi": "Phát biểu trực tiếp về cảm nhận thiếu chuyên môn; không tự suy ra thiếu động lực.",
+      "context": "experienced_barrier"
+    },
+    {
+      "id": "CR-E06",
+      "participant": "CR10",
+      "page": 23,
+      "timestamp": "00:28:25–00:28:45",
+      "anchor": "fazerem para fazerem uso deste knowledge sharing para",
+      "codes": [
+        "LEARNING_KNOWLEDGE",
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "Người tham gia đề xuất chuyên gia chia sẻ kiến thức và hướng dẫn người mới, cùng công cụ nhắc chú ý đến lỗi bảo mật.",
+      "rationale_vi": "Đề xuất hỗ trợ học từ chuyên gia; chưa phải quan sát cho thấy cảm giác gắn kết đã tăng. Không gán RELATEDNESS_SUPPORT chỉ vì có từ chia sẻ.",
+      "context": "proposed_support"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "checked_on": "2026-12-15",
+  "base_paper": "10.1093/cybsec/tyaf005",
+  "source_selection": "Security-related public studies already obtained, selected for available participant response text. Not a representative or exhaustive literature sample. The analysis covers all units of the included representations, not all original materials of every study.",
+  "studies": [
+    {
+      "id": "codereview",
+      "cohort": "braz2022_interviews",
+      "title": "Review code và bảo mật",
+      "url": "https://zenodo.org/records/6969369",
+      "paper_doi": "10.1145/3540250.3549135",
+      "included_ids": [
+        "CR5",
+        "CR6",
+        "CR7",
+        "CR8",
+        "CR9",
+        "CR10"
+      ],
+      "included_units": 114,
+      "unit": "Trang transcript",
+      "representation": "All pages of six readable interview text extractions; source PDFs retained.",
+      "exclusions": [
+        "CR1–CR4: extraction font encoding unusable; the PDFs are retained but not coded."
+      ],
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "dependencies",
+      "cohort": "makarudze2026_structured_responses",
+      "title": "Thư viện nguồn mở",
+      "url": "https://zenodo.org/records/20576332",
+      "dataset_doi": "10.5281/zenodo.20576332",
+      "included_ids": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20",
+        "R21"
+      ],
+      "included_units": 296,
+      "unit": "Ô phản hồi Q8–Q24",
+      "representation": "Every nonempty security-question response cell in the author-prepared thematic-analysis workbook; not treated as a verbatim full transcript.",
+      "exclusions": [
+        "Q1–Q7 are background/technical context outside this security-response scope.",
+        "61 empty/unavailable Q8–Q24 cells are retained as missing in the source audit, not converted to negative statements.",
+        "Profile P identifiers are not joined to response R identifiers."
+      ],
+      "license": "Copyright BTH; local scholarly analysis. Do not assume a general open redistribution license."
+    },
+    {
+      "id": "iac",
+      "cohort": "falazi2023_industry_interviews",
+      "title": "Tuân thủ bảo mật IaC",
+      "url": "https://zenodo.org/records/8252990",
+      "dataset_doi": "10.5281/zenodo.8252990",
+      "included_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "included_units": 38,
+      "unit": "Trang tài liệu trả lời",
+      "representation": "All pages of nine canonical author-prepared answer documents. Original transcript texts retained, but these are not claimed exhaustively recoded.",
+      "exclusions": [
+        "Duplicate P2 PDF version does not create another person.",
+        "Interviewer prompts/comments, demographics, architecture-only knowledge and tool approval are not security-autonomy evidence.",
+        "P9 is a source-provided translation; translation equivalence has not been independently checked."
+      ],
+      "license": "CC BY-NC 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "sources/codereview/interviews/participant5.txt",
+      "bytes": 22068,
+      "sha256": "b070aabd28cf6c705d94e1928df880e069da9eb315d9c7dec0fd59c6f740762e",
+      "kind": "source"
+    },
+    {
+      "path": "sources/codereview/interviews/participant6.txt",
+      "bytes": 38705,
+      "sha256": "64e5be7911f8d075e920f9ec8504b024493faf819a4a2de30089cce0d02029d7",
+      "kind": "source"
+    },
+    {
+      "path": "sources/codereview/interviews/participant7.txt",
+      "bytes": 24516,
+      "sha256": "1a7f6f079e10a615773d8ba9a03a9c8cf32b81fcbee821e48899f6d8046dafb6",
+      "kind": "source"
+    },
+    {
+      "path": "sources/codereview/interviews/participant8.txt",
+      "bytes": 19225,
+      "sha256": "20a712d896b735923ef26d1796c3d2f7255e75a03a890bc530fe8920cb23d6f8",
+      "kind": "source"
+    },
+    {
+      "path": "sources/codereview/interviews/participant9.txt",
+      "bytes": 15643,
+      "sha256": "7449c5290c89753ff8dc486aaa824ba40ea4ddffd006b69311bb678751b3df89",
+      "kind": "source"
+    },
+    {
+      "path": "sources/codereview/interviews/participant10.txt",
+      "bytes": 45366,
+      "sha256": "94e6eb33e3fe04e79851e3010b8e56c422dce5de2ea5d4f180b1d67c84624e63",
+      "kind": "source"
+    },
+    {
+      "path": "sources/framework/dependencies/thematic_analysis.xlsx",
+      "bytes": 212067,
+      "sha256": "6d6867fb855ddf4b65e47c372d7b8f5ab2f7fbfd5dbf6ee630878afc3717e9a7",
+      "kind": "source"
+    },
+    {
+      "path": "sources/iac/P1_answers.txt",
+      "bytes": 11927,
+      "sha256": "45b173bb25352e5b2843ec783c4226c6f7f4c39860c35bbe8cc743d375afa0b4",
+      "kind": "source"
+    },
+    {
+      "path": "sources/iac/P2_answers.txt",
+      "bytes": 14512,
+      "sha256": "e0e04f138ccbe81659d3d4747819c1b877566a5a2e2f3e11a371fcdfd5e41623",
+      "kind": "source"
+    },
+    {
+      "path": "sources/iac/P3_answers.txt",
+      "bytes": 6342,
+      "sha256": "0121a8af2aeb729bf2154f96c7858b00bd11e8051af9688d2b665bfa4d10e596",
+      "kind": "source"
+    },
+    {
+      "path": "sources/iac/P4_answers.txt",
+      "bytes": 9485,
+      "sha256": "3548b8646c3eec2d3bad8de926421bdd31199ed840d08868b683e8a2db55f3b3",
+      "kind": "source"
+    },
+    {
+      "path": "sources/iac/P5_answers.txt",
+      "bytes": 9415,
+      "sha256": "f69b3c9395ea2fe17fb636617524412a85d1d27402febd6c16830f35eb2fbad2",
+      "kind": "source"
+    },
+    {
+      "path": "sources/iac/P6_answers.txt",
+      "bytes": 7363,
+      "sha256": "681e0e22dccfd01b880af3e857f871973b41e2adebd685f386b320a8406e934d",
+      "kind": "source"
+    },
+    {
+      "path": "sources/iac/P7_answers.txt",
+      "bytes": 11632,
+      "sha256": "b3f70a5752e4082c1886f898b5f0456aaf1e99ebdc7c811af14f3b63202da242",
+      "kind": "source"
+    },
+    {
+      "path": "sources/iac/P8_answers.txt",
+      "bytes": 6104,
+      "sha256": "77e10e7f4aa764b2d7df1ee088f56e1437e7efa2c45f5165054f96f79f4bbdab",
+      "kind": "source"
+    },
+    {
+      "path": "sources/iac/P9_answers.txt",
+      "bytes": 6839,
+      "sha256": "dbdd6e3b87ca370f716a4a4310af190c055da4effebdafc9ce57036f94280b13",
+      "kind": "source"
+    },
+    {
+      "path": "data/framework/workbook_corpora.json",
+      "bytes": 487886,
+      "sha256": "f683c3a3f596fa685995d674017fb28d04dcaee17e70cf2e8e465a1396e2fc6f",
+      "kind": "source"
+    },
+    {
+      "path": "data/full_review/units.json",
+      "bytes": 601011,
+      "sha256": "dcbe55d7158b04f2e6a5ceed4c5cc645d4950bc5489bce5ea1fc33652a827e18",
+      "kind": "analysis_input"
+    },
+    {
+      "path": "data/full_review/reviews.json",
+      "bytes": 108236,
+      "sha256": "1a1e4db09c47bba00f7b1dccfede72941531e719aac0c0c1166aeb30c1d810a3",
+      "kind": "analysis_input"
+    },
+    {
+      "path": "data/full_review/model.json",
+      "bytes": 8838,
+      "sha256": "f781eeb74ff53ec9f5599ed3eaf73d3c3adf00b1d7416788010c22ec26b7952b",
+      "kind": "analysis_input"
+    }
+  ],
+  "reviewer": "assistant_single_coder",
+  "coding_is_author_gold": false,
+  "independent_coder_count": 0,
+  "source_integrity_is_not_semantic_validation": true
+}

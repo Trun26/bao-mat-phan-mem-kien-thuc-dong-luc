@@ -1,0 +1,106 @@
+{
+  "kind": "zenodo-pilot",
+  "rows": 59,
+  "columns": 59,
+  "sha256": "3786e83600958ca5c8dba30e65c60ad91abb27f0f8eb459f8b8c5b6f1fa41999",
+  "profile": [
+    {
+      "field": "PersonalOpinion_knowledge",
+      "blank": 5,
+      "n": 59,
+      "distinct": 4,
+      "categories": {
+        "Agree": 25,
+        "Disagree": 7,
+        "Neutral": 18,
+        "StronglyAgree": 4
+      }
+    },
+    {
+      "field": "PersonalOpinion_skills",
+      "blank": 6,
+      "n": 59,
+      "distinct": 4,
+      "categories": {
+        "Agree": 27,
+        "Neutral": 17,
+        "StronglyAgree": 5,
+        "Disagree": 4
+      }
+    },
+    {
+      "field": "PersonalOpinion_competencies",
+      "blank": 7,
+      "n": 59,
+      "distinct": 4,
+      "categories": {
+        "Neutral": 21,
+        "Agree": 23,
+        "StronglyAgree": 4,
+        "Disagree": 4
+      }
+    },
+    {
+      "field": "PersonalOpinion_time",
+      "blank": 5,
+      "n": 59,
+      "distinct": 4,
+      "categories": {
+        "Agree": 27,
+        "StronglyAgree": 4,
+        "Neutral": 13,
+        "Disagree": 10
+      }
+    },
+    {
+      "field": "PersonalOpinion_resources",
+      "blank": 6,
+      "n": 59,
+      "distinct": 4,
+      "categories": {
+        "Neutral": 17,
+        "Agree": 28,
+        "Disagree": 7,
+        "StronglyAgree": 1
+      }
+    },
+    {
+      "field": "PersonalAgree_comply_SCG",
+      "blank": 3,
+      "n": 59,
+      "distinct": 4,
+      "categories": {
+        "StronglyAgree": 11,
+        "Agree": 32,
+        "Neutral": 12,
+        "Disagree": 1
+      }
+    },
+    {
+      "field": "PersonalAgree_happy_to_comply_SCG",
+      "blank": 5,
+      "n": 59,
+      "distinct": 4,
+      "categories": {
+        "Agree": 33,
+        "StronglyAgree": 12,
+        "Neutral": 8,
+        "Disagree": 1
+      }
+    },
+    {
+      "field": "WorkingInTeams_better_than_individual",
+      "blank": 6,
+      "n": 59,
+      "distinct": 4,
+      "categories": {
+        "StronglyAgree": 18,
+        "Agree": 30,
+        "StronglyDisagree": 1,
+        "Neutral": 4
+      }
+    }
+  ],
+  "osfCompatible": false,
+  "reason": "Không có cùng 12 hoạt động để tính CA score. Chỉ xem mô tả; chưa dùng kiểm thử chuyển mô hình OSF."
+}

@@ -1,0 +1,43 @@
+{
+  "doi": "10.1145/3313831.3376754",
+  "title": "Building and Validating a Scale for Secure Software Development Self-Efficacy",
+  "publisher": "ACM",
+  "venue": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+  "type": "proceedings-article",
+  "authors": [
+    {
+      "given": "Daniel",
+      "family": "Votipka"
+    },
+    {
+      "given": "Desiree",
+      "family": "Abrokwa"
+    },
+    {
+      "given": "Michelle L.",
+      "family": "Mazurek"
+    }
+  ],
+  "published": [
+    [
+      2020,
+      4,
+      21
+    ]
+  ],
+  "url": "https://doi.org/10.1145/3313831.3376754",
+  "links": [
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3313831.3376754",
+      "content_type": "unspecified"
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3313831.3376754",
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3313831.3376754",
+      "content_type": "unspecified"
+    }
+  ]
+}

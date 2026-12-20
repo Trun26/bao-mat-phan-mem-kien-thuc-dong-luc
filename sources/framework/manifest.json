@@ -1,0 +1,77 @@
+{
+  "checked_on": "2026-12-15",
+  "framework_doi": "10.1093/cybsec/tyaf005",
+  "files": [
+    {
+      "download_name": "Thesis Thematic Analysis.xlsx",
+      "path": "sources/framework/dependencies/thematic_analysis.xlsx",
+      "sha256": "6d6867fb855ddf4b65e47c372d7b8f5ab2f7fbfd5dbf6ee630878afc3717e9a7",
+      "md5": "0680781db990359a93ffa2906ffeef58",
+      "bytes": 212067
+    },
+    {
+      "download_name": "Interview Participants Profiles and Schedule.xlsx",
+      "path": "sources/framework/dependencies/participant_profiles.xlsx",
+      "sha256": "501f4fb9323c340da3cbb7314d19cf27a29faadc4867001b3a100eab7c109e97",
+      "md5": "21be6ea52aef50c6530fe16f11de4de8",
+      "bytes": 26871
+    },
+    {
+      "download_name": "Interview Questions Draft.pdf",
+      "path": "sources/framework/dependencies/interview_guide.pdf",
+      "sha256": "c6bd5f15652c6ec2ce941809616674142cb4085044b18af404bc866056d3a2f5",
+      "md5": "c79ef424d226ca0a2f932684a3638f95",
+      "bytes": 102036
+    },
+    {
+      "download_name": "Interview 1.pdf",
+      "path": "sources/framework/dependencies/interview1.pdf",
+      "sha256": "6f3f2cebf92cf79d7edbc56f9794c36544c849bf55181fedfa70016f375a6b11",
+      "md5": "571fb1f0ccef70158f490f7dacf0f4d0",
+      "bytes": 83634
+    },
+    {
+      "download_name": "DataAndCodebook-TESEPS.xlsx",
+      "path": "sources/framework/psychsafety/data_codebook.xlsx",
+      "sha256": "e333369fafe88ac0f669401e11aa4cabe95bc8832f10928a942b8c41f9ab3d13",
+      "md5": "f04114859713f53eed27f9633ca70d04",
+      "bytes": 309486
+    },
+    {
+      "path": "data/framework/workbook_corpora.json",
+      "sha256": "f683c3a3f596fa685995d674017fb28d04dcaee17e70cf2e8e465a1396e2fc6f"
+    }
+  ],
+  "sources": [
+    {
+      "id": "dependencies",
+      "doi": "10.5281/zenodo.20576332",
+      "url": "https://zenodo.org/records/20576332",
+      "title": "Vulnerabilities in Open-Source Dependencies: A Developer's Perspective",
+      "author": "Anna Makarudze",
+      "kind": "Masters thesis research artifacts",
+      "license": "Copyright Blekinge Institute of Technology; local scholarly analysis, no open redistribution license inferred",
+      "domain": "software_security",
+      "data_kind": "Published structured interview responses and author coding tables; not all original transcript PDFs obtained",
+      "full_assal_validation": false
+    },
+    {
+      "id": "psychsafety",
+      "doi": "10.5281/zenodo.18483236",
+      "url": "https://zenodo.org/records/18483236",
+      "title": "Psychological Safety in Software Development: Interview Transcripts, Coding Schema, and Empirical Dataset",
+      "author": "Beatriz Silva de Santana",
+      "kind": "Doctoral thesis research artifacts",
+      "license": "CC-BY-4.0",
+      "domain": "general_software_team_psychological_safety",
+      "data_kind": "Published selected translated interview excerpts with author categories; not assumed complete interview transcripts",
+      "full_assal_validation": false
+    }
+  ],
+  "coding": {
+    "status": "assistant_draft_not_independent_rater",
+    "sampling": "Purposeful, source-anchored examples; no exhaustive coding or population prevalence estimate",
+    "interrater_agreement": null,
+    "author_categories_are_not_assal_gold": true
+  }
+}

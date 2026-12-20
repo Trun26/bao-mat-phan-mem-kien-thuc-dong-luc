@@ -1,0 +1,1966 @@
+
+=== PAGE 1 ===
+1/30 
+Audio file 
+audio1911150145.m4a 
+Transcript 
+00:00:00 Interviewer
+E aí você pode me falar um pouco sobre o seu trabalho
+atual?
+00:00:07 Participant 10
+É, eu sou Tech Leader
+00:00:09 Participant 10
+De um time
+00:00:11 Participant 10
+É mais ou menos 8 e entre 8 e 9 pessoas, onde nós
+trabalhamos com algoritmos de personalização para
+recomendação de vídeos e produtos na Company 10.
+00:00:25 Interviewer
+Certo, e a quanto tempo você está no seu trabalho atual?
+00:00:29 Participant 10
+Nesse time, especificamente, um ano e 2 meses, mais ou
+menos.
+00:00:33 Interviewer
+Quanto tempo você tem de experiência como
+desenvolvedor de software?
+00:00:37 Participant 10
+Um nossa, deixa eu contar aqui, são no Company 10, são
+em torno de.
+00:00:45 Participant 10
+Está depois 2014 para cá, quer dizer, 8 anos de um
+pouquinho à antes disso não, não desenvolvimento de
+software profissional, mas parte de um ambiente de
+pesquisa, vamos dizer assim, mas sei lá se a gente contar
+mais 4.
+00:01:04 Participant 10
+Quase tão entre entre 10 e 12.
+00:01:06 Participant 10 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27 
+tech lead 
+=== PAGE 2 ===
+2/30
+Anos de experiência.
+00:01:07 Interviewer
+Certo. E o quanto de code review tá envolvido no seu
+trabalho?
+00:01:14 Participant 10
+É essa, isso é interessante. Code view é, é o que a gente faz
+diariamente. É, principalmente quando eu comecei a
+trabalhar, desde que eu comecei a trabalhar.
+00:01:23 Participant 10
+É com desenvolvimento de software, mais vamos dizer.
+00:01:25 Participant 10
+Assim, para a indústria.
+00:01:27 Participant 10
+code review é algo que faz parte do.
+00:01:30 Participant 10
+Do dia a dia, basicamente, então todo.
+00:01:32 Participant 10
+Dia vai ter uma <change> para para.
+00:01:34 Participant 10
+Para revisar
+00:01:35 Interviewer
+E por que você faz?
+00:01:36 Participant 10
+Ou enviar uma <change> para realizarem a revisão
+00:01:39 Participant 10
+Bom, existem várias, várias.
+00:01:41 Participant 10
+razões e uma das razões. É das mais, digamos assim, é fine
+grain, que é o que eu queria ou a gente garantir que é o
+código segue guidelines, que o código segue, segue.
+00:01:58 Participant 10
+code style, essas coisas, assim, as coisas que a gente não
+consegue. 
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54 
+reviews code often
+looks if code follows company/project guidelines/standards 
+=== PAGE 3 ===
+3/30
+00:02:03 Participant 10
+Capturar automaticamente em termos de de verificação
+automática de de style
+00:02:08 Participant 10
+Mas existe também a questão de.
+00:02:12 Participant 10
+Verificar de alguma forma o garantir que aquela
+implementação reflete designs que já foram discutidos
+antes.
+00:02:22 Participant 10
+Então, por exemplo, a gente faz um design de um
+determinado componente de backend, ou design de um
+determinado componente do front end, ou os 2 e a
+comunicação entre eles.
+00:02:33 Participant 10
+E um review, ele serve para garantir que, por exemplo, se
+eu estou usando um.
+00:02:37 Participant 10
+Serviço, se eu estou implementando um código que é
+cliente de um determinado serviço, eu quero dar a
+oportunidade do dono daquele serviço verificar ou revisar
+que eu estou acessando a as APIEIO. Serviço desde forma
+desejada ou concordou ou em acordo em acordo.
+00:02:55 Participant 10
+Com o que a gente
+00:02:56 Participant 10
+Discutiu antes, não existia esse aspecto, né? E de verificar
+que a implementação reflete o acordo que.
+00:03:03 Participant 10
+Foi feito durante o design, é.
+00:03:05 Participant 10
+Tem o code style que eu falei já
+00:03:09 Participant 10
+É, eu diria que essas são as 2 grandes razões assim, não é?
+E outra razão, eu acho que uma terceira seria a é.
+00:03:18 Participant 10
+Compartilhamento de de do, do conhecimento da da, de um 
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76 
+uses tools to automatically detect some issues
+looks if code does what author says it does
+does cr to increase awareness about the changes
+does cr to share knowledge 
+=== PAGE 4 ===
+4/30
+Compartilhamento de de do, do conhecimento da da, de um
+entendimento sobre o sobre o código. Então, não
+necessariamente eu preciso como TL, inclusive é
+importante.
+00:03:27 Participant 10
+É eu estar No No, no loop, não é dessas dessas
+implementações e discussões, porque eu construo essa
+ideia ou essa visão de alto nível de dos componentes que a
+gente implementa um dos.
+00:03:39 Participant 10
+Componentes que a gente tem no.
+00:03:41 Participant 10
+Sistema é sem necessariamente precisar implementar um,
+então é uma forma, vamos dizer assim, das pessoas que
+estão implementando, me mantém informado de qual é a
+direção de que determinadas... qual é o status de
+determinadas implementações? A então acho que tem esse
+knowledge sharing
+00:03:59 Participant 10
+Aspecto também então, para para isso.
+00:04:02 Interviewer
+Como você está citando esse knowledge sharing, você acha
+que você já aprendeu alguma coisa através de comentários
+feitos em revisão de código?
+00:04:13 Participant 10
+Hã, sim, absolutamente, eu. Eu entendo que em várias
+instâncias é. É eu. Eu criei um modelo mental, por exemplo,
+como uma pessoa implementando algo. Eu criei um modelo
+mental de.
+00:04:27 Participant 10
+De como
+00:04:29 Participant 10
+Uma determinada implementação iria se comportar quando
+uma vez é deployed, não é uma vez implantada, vamos
+dizer assim.
+00:04:38 Participant 10
+E através de um de uma troca.
+00:04:42 Participant 10
+É, e de uma de uma revisão eu recebi novas informações
+que me fez calibrar ou melhorar o meu entendimento de 
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97 
+learns during cr 
+=== PAGE 5 ===
+5/30
+que me fez calibrar ou melhorar o meu entendimento de
+como o sistema funciona.
+00:04:52 Participant 10
+É, desde aspectos como.
+00:04:57 Participant 10
+Sei lá. Eu imaginava que determinadas RPCs seriam.. ou
+requisições para determinados backends seriam baratas?
+Elas seriam simples, não é? Ou que elas seriam.
+00:05:10 Participant 10
+cashed by default.
+00:05:13 Participant 10
+E em conversas durante o review, a gente descobriu que
+bom é melhor fazer de uma outra forma do que aquela
+versão inicial da mudança, porque a gente se beneficiaria de
+caching, por exemplo.
+00:05:26 Participant 10
+Ou há?
+00:05:29 Participant 10
+Aspectos de de é readability do código... Às vezes eu
+recebo <changes>
+00:05:37 Participant 10
+Para que está tentando alcançar, é implementar um
+determinada coisa, mas um código um tanto quanto é
+complexo, escrito de uma forma muito complexa desse
+entender.
+00:05:48 Participant 10
+E aí, dada a minha experiência, dada a minha, é prática,
+com C++. por exemplo, que é a linguagem que eu uso mais
+diariamente eu consigo guiar, vamos dizer assim, alguns
+engenheiros a implementar um código mais sucinto, mais.
+00:06:01 Participant 10
+Simples de entender
+00:06:02 Participant 10
+É, então acho que tem esses esses aspectos de mudança e
+as pessoas acabam aprendendo esses padrões, vamos dizer
+assim, de como melhor usar os constructs da linguagem.
+00:06:12 Participant 10
+A bem como entender que existem é bibliotecas, já que 
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117 
+does cr to increase readability
+bases cr in previous experiences
+looks if code can be more concise
+looks for code reuse/duplication 
+=== PAGE 6 ===
+6/30
+A bem como entender que existem é bibliotecas, já que
+fornecem determinados primitivos que você não precisa re-
+implementar. Vamos dizer que você reusa mais código,
+então tem vários vários benefícios e eu acho que as pessoas
+é. Eu particularmente aprendi muito, principalmente nesse
+aspecto de realizar codigo.
+00:06:30 Participant 10
+EE.
+00:06:31 Participant 10
+E outras pessoas, eu.
+00:06:31 Participant 10
+Acredito que também.
+00:06:32 Participant 10
+E o entendimento de outros de outros sistemas e.
+00:06:36 Participant 10
+...
+00:06:36 Interviewer
+E como você acha que o fato desses comentários
+acontecerem durante a revisão de código afeta o
+aprendizado?
+00:06:45 Participant 10
+Um, deixa eu pensar.
+00:06:49 Participant 10
+Bom, um deles, um deles, como eu falei.
+00:06:51 Participant 10
+É isso.
+00:06:51 Participant 10
+É dado um se você está trabalhando numa numa base de
+código que é vasta, que é muito grande, que é o caso da.
+00:06:57 Participant 10
+Da empresa que eu trabalho
+00:07:01 Participant 10
+É comum você encontrar é... vou citar um exemplo que não
+é necessariamente ocorre no diariamente, mas é um
+exemplo que cristaliza o que estou tentando dizer.
+00:07:11 Participant 10 
+118
+119
+120
+121
+122
+123
+124
+125
+126
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136
+137
+138
+139
+140
+141
+142
+143
+144
+145 
+=== PAGE 7 ===
+7/30
+Por exemplo, você.
+00:07:11 Participant 10
+Tem que ver todo, e.
+00:07:13 Participant 10
+De números e você quer ordená-lo ou você quer é você
+quer excluir
+00:07:21 Participant 10
+Números que que é casam, que são iguais a uma
+determinada chave.
+00:07:27 Participant 10
+Certo, existem já bibliotecas que fazem isso para mim. Eu
+passo por vetor, eu passo a chave e ele vai remover para
+mim a aqueles, mas eu não preciso implementar um loop,
+eu não preciso.
+00:07:40 Participant 10
+...
+00:07:42 Participant 10
+testar isso que isso já está feita. Então alguém que já tem
+uma experiência e um conhecimento da da base de codigo
+vai olhar para aquele codigo dizer, epa, isso aqui é uma
+duplicação de uma implementação que já existe, então
+porque a gente não usa aquela biblioteca? Vai tornar o
+código mais simples de de ler, que em geral vai ser mais
+sucinto, vai reutilizar código que já existe, que já está
+testado, então a gente se beneficia daquele esforço anterior
+ou de um outro time que já mantém aquelas bibliotecas e a
+mesma coisa pode acontecer em um nível
+00:08:11 Participant 10
+Mais alto, do tipo.
+00:08:12 Participant 10
+Ai eu estou tentando. É.
+00:08:17 Participant 10
+Fornecer um, implementar um serviço que fornece
+determinada é determinado.
+00:08:22 Speaker 3
+Feature, não é?
+00:08:24 Participant 10 
+143
+144
+145
+146
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+163
+164
+165
+166 
+looks for code reuse/duplication 
+=== PAGE 8 ===
+8/30
+É, talvez já exista um serviço que faz isso, então eu posso,
+naquele processo de de implementação e tentar fazer aquilo
+ali.
+00:08:32 Participant 10
+Alguém pode me alertar e dizer olha, já existe no serviço
+porque você não se torna um cliente daquele serviço ao
+invés de você implementar o seu seu próprio serviço? Então,
+acho que existem. Esse é.
+00:08:44 Participant 10
+Esse benefício de de compartilhamento de conhecimento,
+sim, através da esses são 2 exemplos que eu consigo
+pensar.
+00:08:51 Interviewer
+E você, acha que existe alguma coisa que é difícil de ser
+aprendido? Durante uma revisão de código?
+00:09:01 Participant 10
+Deixa eu pensar.
+00:09:04 Participant 10
+O que é que em geral, se aprende que não que.
+00:09:08 Participant 10
+A revisão de código.
+00:09:13 Participant 10
+A é eu. Eu penso que as o os conceitos de mais alto nível eu
+penso que conceitos que precisam.
+00:09:23 Participant 10
+Informações que que que não estão representadas
+estaticamente no código está sendo revisado, é.
+00:09:33 Participant 10
+Por exemplo, entender.
+00:09:37 Participant 10
+Um entender impacto de de latência, por exemplo, quando
+você está fazendo requisições ao backend, tentar entender
+o quanto aquilo vai afetar o seu cliente em.
+00:09:47 Participant 10
+Termos de latência?
+00:09:49 Participant 10 
+165
+166
+167
+168
+169
+170
+171
+172
+173
+174
+175
+176
+177
+178
+179
+180
+181
+182
+183
+184
+185
+186
+187
+188
+189
+190
+191 
+cannot learn not explicit info during cr (e.g. latency) 
+=== PAGE 9 ===
+9/30
+Tentar é entender.
+00:09:53 Participant 10
+Seu custo em termos de recursos daquele código.
+00:09:57 Participant 10
+Não é? É. É mais alto o baixo do.
+00:09:59 Participant 10
+Que o que está?
+00:10:01 Participant 10
+Hoje em produção, às vezes não dá. Às vezes, obviamente
+você consegue fazer um back of development calculation.
+Você consegue entender a run time complexity ali daquele
+algoritmo, mas às vezes os custos são mais inerentes. AA
+infraestrutura mesmo, então tem certas coisas que são mais
+difíceis, não é? E aí, durante OA revisão de código é mais
+difícil você capturar. Então você precisa de um outro
+mecanismo para aprender sobre aquilo. É, é você precisa ou
+testes
+00:10:32 Participant 10
+Que vão verificar, por exemplo, que há uma mudança nesse
+código aqui.
+00:10:36 Participant 10
+E causa uma regressão em termos de latência ou custo.
+00:10:41 Participant 10
+De CPU
+00:10:41 Participant 10
+naquele serviço que aquele aquela <change>, aquela
+<change>, não é afeto, então se você tem um teste
+automático que dada a <change> dada a modificação é, vai
+executar automaticamente vai fornecer essa informação
+para quem está revisando código.
+00:10:44 Interviewer
+...
+00:11:00 Participant 10
+Massa. Mas nem sempre isso é possível, então acho que
+existem esses aspectos, que é code review. Não, não vai
+ser.
+00:11:07 Participant 10 
+189
+190
+191
+192
+193
+194
+195
+196
+197
+198
+199
+200
+201
+202
+203
+204
+205
+206
+207
+208
+209
+210
+211
+212
+213 
+=== PAGE 10 ===
+10/30
+A melhor forma de ir para para compartilhamento de
+conhecimento ou aprendizado.
+00:11:12 Interviewer
+Certa faz sentido. E quais são os tipos de erros, os tipos de
+problema no código que você procura quando você está
+fazendo uma?
+00:11:23 Interviewer
+Revisão de código.
+00:11:25 Participant 10
+Há, bom eu. Eu procuro erros, não seria?
+00:11:29 Participant 10
+Não sei se é, seria erro propriamente dito, mas.
+00:11:32 Interviewer
+problemas
+00:11:32 Participant 10
+Efim falar de.
+00:11:33 Participant 10
+Erro é é problemas em geral, né?
+00:11:36 Participant 10
+Falando, falando, e eu vou procurar alguma violação do do
+style guides, obviamente, várias telas, a grande maioria são
+detectadas automaticamente. Ou seja eu não preciso
+manualmente estar com os guidelines de um lado e o
+código do outro. Algumas delas são é automáticas, não é?
+Na minha cabeça da da, da, da experiência de de uso, da
+linguagem.
+00:11:57 Participant 10
+Então isso é uma das coisas.
+00:11:59 Participant 10
+É outro problema que eu que eu busco.
+00:12:03 Participant 10
+São problemas de performance, vamos dizer assim, se eu
+percebo que aquele código cheira como algo lento ou
+ineficiente, eu vou tentar. É pensar numa alternativa, sugerir
+uma alternativa de otimização... eu vou tentar detectar
+problemas de.
+00:12:23 Participant 10 
+211
+212
+213
+214
+215
+216
+217
+218
+219
+220
+221
+222
+223
+224
+225
+226
+227
+228
+229
+230
+231
+232
+233
+234
+235
+236 
+looks if code follows company/project guidelines/standards
+uses tools to automatically detect some issues
+bases cr in previous experiences
+looks for performance improvements
+looks if code can be optimized 
+=== PAGE 11 ===
+11/30
+E, tipo, qual geral, é aquela implementação, tipo vai ser fácil
+de dar manutenção naquele código da forma como aquelas
+apis são definidas da forma como.
+00:12:34 Participant 10
+É, é as apis, principalmente, não é? A gente tá? Se a gente
+tiver definido um novo serviço já definido, uma biblioteca
+que tem.
+00:12:42 Participant 10
+É uma interface, um contrato com os clientes. Isso vai
+tornar mais fácil ou mais difícil quem está dando
+manutenção naquela biblioteca... então é isso, é isso é
+outra.
+00:12:51 Participant 10
+Coisa há.
+00:12:53 Participant 10
+É performance, extensibilidade. Não sei se essa é a palavra
+correta, mas dá manutenção e estender Oo caso de uso
+mais para frente.
+00:13:04 Participant 10
+É... style guides
+00:13:07 Participant 10
+E corretude não é? As vezes a pessoa implementa e diz à
+isso aqui vai.
+00:13:12 Participant 10
+Dividir por 2 todos os elementos do array, mas às vezes a
+pessoa digita um 3 sem querer. E será que está correto? Se
+está bem testado, não é? Essas coisas.
+00:13:23 Participant 10
+É, às vezes a pessoa implementa um teste, mas algumas
+vezes é trivial. Você chega lá e esse esse corner case aqui e
+tal? Então acho que eu olho para isso.
+00:13:31 Participant 10
+Também, meu outro aspecto.
+00:13:33 Interviewer
+Ai você citou guidelines, tem uma check list que você usa
+para do que você vai analisar de coisas para analisar.
+Durante a revisão de código?
+00:13:44 Participant 10 
+235
+236
+237
+238
+239
+240
+241
+242
+243
+244
+245
+246
+247
+248
+249
+250
+251
+252
+253
+254
+255
+256
+257
+258
+259 
+does cr to keep manutenability
+looks if code is extensible
+looks for code correctness
+looks if the code is tested 
+=== PAGE 12 ===
+12/30
+Hã? Não, não, escrita, vamos dizer assim, mas eu acho que
+essa lista que eu te dei é algo que eu internalizei.
+00:13:52 Participant 10
+Não é nos anos.
+00:13:53 Participant 10
+E aí eu tento segui-la, assim...
+00:13:55 Participant 10
+Toda vez que eu olho uma revisão de.
+00:13:57 Participant 10
+Código, e aí existe algumas coisas que são bem específicas,
+do tipo de de.
+00:14:01 Participant 10
+<change> eu acho que a.
+00:14:03 Participant 10
+se é em C++ e se é uma.
+00:14:06 Participant 10
+Biblioteca que vai rodar num sei lá num job que está
+rodando offline que não, não é um sistema que interage
+com o usuário.
+00:14:15 Participant 10
+Eu tenho um determinado critério para para performance,
+vamos dizer assim, as preocupações, quando você está em
+termos de performance em termos de corretude e quando
+você está implementando um código que vai afetar a
+experiência do usuário, é um pouco mais alta, né? É tem
+que tem que ser muito mais cuidadoso para evitar problema
+00:14:34 Participant 10
+É, mas eu acho que.
+00:14:35 Participant 10
+em linhas gerais são as coisas. Essas 4 coisas é como está,
+style guide, de a performance em vários aspectos, seja
+storage, seja memória, seja é, é...
+00:14:48 Participant 10
+CPU.
+00:14:50 Participant 10
+A corretude, com diferentes níveis de. 
+257
+258
+259
+260
+261
+262
+263
+264
+265
+266
+267
+268
+269
+270
+271
+272
+273
+274
+275
+276
+277
+278
+279
+280
+281
+282
+283
+284 
+mental/personal checklist/guideline 
+=== PAGE 13 ===
+13/30
+00:14:54 Participant 10
+De criticismo, vamos dizer assim ou ou.
+00:14:59 Participant 10
+de ser picking
+00:15:02 Participant 10
+E por fim ou foi outro grupo? Falei, é.
+00:15:07 Participant 10
+Corretude, style guide, performance. E eu falei outra coisa
+que eu esqueci agora é basicamente 3 ou 4 coisa, é
+verdade? Essa é eu. É basicamente eu internalizei isso não
+existe uma checklist formal.
+00:15:16 Interviewer
+Estou bem.
+00:15:22 Participant 10
+Vamos dizer assim.
+00:15:23 Interviewer
+Certo, você recebe alguma....
+00:15:25 Participant 10
+À manutenção, se é fácil, se é fácil de dar.
+00:15:28 Participant 10
+Manutenção essa era a quarta.
+00:15:30 Interviewer
+Verdade, e você recebe alguma sugestão do que analisar no
+código.
+00:15:37 Participant 10
+Um, às vezes, sim, é. É, não, não necessariamente é eu,
+como revisor, mas o autor do código, recebe uma.
+00:15:49 Participant 10
+É um flag, vamos dizer assim, automático de que
+determinados aspectos do código podem ser melhorado.
+Como eu falei do style guide, é um deles. Que são regras.
+Bem, é exatas, vamos dizer assim que um parser consegue
+detectar se você tem um.
+00:16:07 Participant 10
+Um é uma variável que não está sendo usado, depende da 
+282
+283
+284
+285
+286
+287
+288
+289
+290
+291
+292
+293
+294
+295
+296
+297
+298
+299
+300
+301
+302
+303
+304
+305
+306
+307
+308 
+receives suggestion on what to review from tool 
+=== PAGE 14 ===
+14/30
+Um é uma variável que não está sendo usado, depende da
+linguagem. Você provavelmente nem consegue fazer um
+build, você não consegue compilar, não é? Se você tem,
+vamos dizer assim.
+00:16:24 Participant 10
+Outro exemplo, se você.
+00:16:27 Participant 10
+Passam uma variável por por cópia, quando na verdade teria
+deveria ser por referência. Falando em C++
+00:16:34 Participant 10
+As vezes, dependendo do do dos, dos checks, isso vai falar
+para você. É coisas bem simples de style guide... da ordem
+dos includes ou dos imports.
+00:16:44 Participant 10
+No caso de.
+00:16:45 Participant 10
+É isso é automaticamente detectado e ou corrigido,
+dependendo da da ferramenta. Então vão existir essas
+sugestões automáticas.
+00:16:55 Participant 10
+Há, eu acho que testes automáticos são.
+00:17:02 Participant 10
+Sugestões para o revisor, um, porque ele vai conseguir
+olhar para um determinado pedaço de código que não
+necessariamente ele estava atento.
+00:17:11 Participant 10
+Porque um determinado teste falhou, ou um teste de
+performance regrediu.
+00:17:16 Participant 10
+Então acho que   essas são sugestões automáticas que que
+eu já recebi ou que
+00:17:19 Participant 10
+Eu tento usar por exemplo
+00:17:21 Participant 10
+Mas não.
+00:17:23 Participant 10
+De é não, não com. 
+308
+309
+310
+311
+312
+313
+314
+315
+316
+317
+318
+319
+320
+321
+322
+323
+324
+325
+326
+327
+328
+329
+330
+331
+332
+333
+334 
+avoid regressions 
+=== PAGE 15 ===
+15/30
+00:17:25 Interviewer
+Tá. E você é familiar com o termo vulnerabilidade de
+software?
+00:17:32 Participant 10
+Sim, sim.
+00:17:33 Interviewer
+Qual seria a sua definição?
+00:17:38 Participant 10
+Há a é vulnerabilidade, me remete a questões de, é
+violações de acesso, ou seja, se um determinado ator é
+consegue acessar um determinado dado ou executar um
+determinado código, o qual esse ator não deveria ter, é.
+00:18:01 Participant 10
+Permissão para fazer isso. Isso claramente caracteriza uma
+vulnerabilidade daquele daquele ambiente computacional,
+não é? Falando de uma forma, é, bem ampla.
+00:18:12 Participant 10
+E aí a gente pode falar vulnerabilidade de acesso a dados,
+vulnerabilidade de execução de código, certo? Então, isso é
+mais ou menos o que me remete.
+00:18:20 Participant 10
+AAO.
+00:18:21 Participant 10
+Termo, vulnerabilidade de software.
+00:18:23 Interviewer
+Certo? E o quanto que você considera vulnerabilidade
+durante uma revisão de código.
+00:18:30 Participant 10
+Essa. Essa é uma questão bem interessante. É. Eu diria que
+muito pouco eu acho que eu acabo confiando. É, vamos
+dizer assim, confiando em mecanismos que estão alheios à
+implementação para garantir o acesso.
+00:18:49 Participant 10
+É adequado... seja a execução, seja os dados que aquele
+que aquele codigo tá acessando.
+00:18:57 Interviewer
+Você acha que é importante considerar a segurança durante 
+332
+333
+334
+335
+336
+337
+338
+339
+340
+341
+342
+343
+344
+345
+346
+347
+348
+349
+350
+351
+352
+353
+354
+355
+356
+357 
+familiar with software vulnerabilities term
+correct vulnerability definition
+does not consider much security during cr
+assumes security is of responsibility of other sw components 
+=== PAGE 16 ===
+16/30
+Você acha que é importante considerar a segurança durante
+a revisão?
+00:19:03 Participant 10
+Sim, sim, eu acho que é. É.
+00:19:07 Participant 10
+Eu não diria que a gente
+00:19:09 Participant 10
+usa... como é que eu posso dizer...
+00:19:12 Participant 10
+Eu. Eu diria que eu não uso explicitamente a ideia de
+segurança na
+00:19:16 Participant 10
+Hora de revisar
+00:19:16 Participant 10
+código, mas eu acho que a gente acaba se preocupando na
+hora de pensar no
+00:19:21 Participant 10
+Design... na definição de uma api
+00:19:25 Participant 10
+....
+00:19:26 Participant 10
+Não é? A gente se preocupa com.
+00:19:29 Participant 10
+Aquele, aquela ideia de esconder o máximo possível dos
+internals.. não é? De uma classe, ou de uma api
+00:19:35 Participant 10
+de uma biblioteca e tal. Então, acesso ou segurança nesse
+sentido de tipo, você não está expondo aos clientes mais
+informação do que é necessário.
+00:19:44 Participant 10
+E através disso você cai... Você tenta proteger a propagação
+de dados que são internos, vamos dizer assim, determinado
+sistema.
+00:19:54 Participant 10
+Então vamos. Vamos dar um exemplo, é no Company 10, 
+356
+357
+358
+359
+360
+361
+362
+363
+364
+365
+366
+367
+368
+369
+370
+371
+372
+373
+374
+375
+376
+377
+378
+379
+380
+381
+382 
+security during cr is important
+security during design is important 
+=== PAGE 17 ===
+17/30
+Então vamos. Vamos dar um exemplo, é no Company 10,
+você acessa a página principal do Company 10 e vai ter uma
+ordenação dos Product 10 que são recomendados para
+você.
+00:20:06 Participant 10
+Não faz o menor sentido, não é o front end.
+00:20:10 Participant 10
+Saber quais são os dados.
+00:20:13 Participant 10
+Todos os Product 10 que são candidatos a serem mostrados
+na Homepage é que são usados para definir o ordenamento.
+O que o front end precisa é a ordem.
+00:20:25 Participant 10
+Ele vai saber que product um vai aparecer na posição 3 e
+product 10 vai aparecer na posição um.
+00:20:30 Participant 10
+Coisas desse tipo.
+00:20:31 Participant 10
+É então e na no desenho do sistema, você meio que se
+preocupa com com d informações que não são relevantes, a
+mesma coisa para o usuário é, mas na hora de de de
+codificar, você não está muito preocupado se um usuário
+específico vai ter acesso aquela aquela informação.
+00:20:51 Participant 10
+A preocupação se dá na hora de você e configurar o sistema
+na hora de você colocar os backends para rodar.
+00:20:57 Participant 10
+E aí você vai ter usuários que.
+00:20:58 Participant 10
+Vão rodar esses.
+00:20:59 Participant 10
+Esses sistemas e eles podem ter acesso a esse arquivo ou
+não.
+00:21:03 Participant 10
+Eles podem mandar RPCs para um determinado backend ou
+não, então você vai ter esses essas verificações, então
+revisão de código de um sentido amplo eu acho que não
+sei, eu acho que eu não, não aplico isso sempre. 
+382
+383
+384
+385
+386
+387
+388
+389
+390
+391
+392
+393
+394
+395
+396
+397
+398
+399
+400
+401
+402
+403
+404
+405
+406 
+=== PAGE 18 ===
+18/30
+00:21:17 Participant 10
+Mas novamente, dependendo da revisão de código, se eu
+estou revisando um
+00:21:22 Participant 10
+file, um configuration file, que é explicitamente para dar
+acesso a alguém ou algum, é usuário que vai executar um
+job, et cetera.
+00:21:32 Participant 10
+Aí eu me preocupo, aí eu vou tentar entender qual é a
+extensão desse acesso que é dado, que tipo de informação..
+mas asism, C++ na implementação dos backends? Muito
+raramente.
+00:21:44 Participant 10
+Muito raramente eu penso nisso.
+00:21:45 Interviewer
+Certo, você acha que é desafiador garantir segurança
+durante uma revisão de código para desenvolvedores de
+software?
+00:21:55 Participant 10
+Absolutamente, eu acho que cai na mesma na mesma classe
+de.
+00:22:02 Participant 10
+Digamos assim de revisões, que mecanismos externos.
+00:22:08 Participant 10
+snapshot estática do código são necessários.
+00:22:13 Participant 10
+Por exemplo, testes automáticos que como dei o exemplo
+anterior, testes automáticos que.
+00:22:19 Participant 10
+É verificam se o consumo de CPU é maior ou menor antes e
+depois. Não é da daquela mudança de quando você está
+fazendo. Não tem como estaticamente você aferir isso.
+00:22:32 Participant 10
+Não é? Você pode novamente, é olhar o tentar entender
+algoritmicamente se aquele código é mais ou menos
+eficiente, mas é importante você ter uma medida e
+quantificar aquela diferença. Se for importante para você.
+Então esses mecanismos são importantes. Talvez é 
+404
+405
+406
+407
+408
+409
+410
+411
+412
+413
+414
+415
+416
+417
+418
+419
+420
+421
+422
+423
+424
+425
+426
+427 
+ensuring security depends on context
+security during cr is challenging 
+=== PAGE 19 ===
+19/30
+Então esses mecanismos são importantes. Talvez é
+mecanismos que.
+00:22:49 Participant 10
+Similares para a segurança poderiam ser bastante úteis para
+atrair para, tipo, guiar atenção do revisor para dizer eita, ó,
+essa implementação aqui pode gerar um buffer overflow. E
+aí o camarada pode injetar codigo então se liga aí
+00:23:05 Participant 10
+bota esse cheque here ou there e tal, eu acho que essas
+coisas se possível.
+00:23:11 Participant 10
+É de ser feito automaticamente, pode ser um grande, um
+grande place, mas.
+00:23:17 Participant 10
+Estaticamente, olhando o código, às vezes, eu diria que é
+bem difícil, tal qual essas outros exemplos de regressão de
+performance.
+00:23:25 Interviewer
+E aí você disse que tem algumas revisões que você olha no
+com visão no ângulo. Mais de segurança depende muito da
+mudança.
+00:23:34 Interviewer
+Mas quando foi que você começou a ficar consciente de que
+talvez você precisasse olhar para as revisões com um olhar
+de segurança?
+00:23:45 Participant 10
+Bom, uma delas é, é que eu acho que é mais o ambiente do
+dos sistemas, o ecossistema, vamos dizer assim,
+computacional.
+00:23:54 Participant 10
+No qual eu trabalho.
+00:23:58 Participant 10
+Insere, vamos ver assim uma série de.
+00:24:04 Participant 10
+É de verificações de quem tem acesso ao que então, para eu
+poder executar um.
+00:24:10 Participant 10
+job, é preciso ser parte de um determinado grupo que tem 
+426
+427
+428
+429
+430
+431
+432
+433
+434
+435
+436
+437
+438
+439
+440
+441
+442
+443
+444
+445
+446
+447
+448
+449 
+desire for better automatic id. of sec. issues during cr
+it can be hard to identify security issues
+ensuring security depends on context
+became concious about security by experience 
+=== PAGE 20 ===
+20/30
+job, é preciso ser parte de um determinado grupo que tem
+acesso a determinados recursos.
+00:24:15 Participant 10
+É então essa ideia de que o sei se você tem grupos que têm
+acesso a determinados recursos diversos outros já é algo
+muito.
+00:24:23 Participant 10
+Intrínseco na no ecossistema computacional
+00:24:27 Participant 10
+É, e daí às vezes você precisa fazer o setup, configurar todo
+um sistema que vai fornecer serviços para outros clientes e
+nesse processo você já tem em mente que aquele teu
+sistema vai rodar com um determinado grupo que vai ter
+essa determinados recursos e você quer garantir que
+pessoas, grupos que não tem a permissão de acessar
+aquele serviço, não vão ter
+00:24:52 Participant 10
+Então, aí quando chegam a uma revisão de código para
+estender esse acesso, você já vai ter isso em mente. É
+quando chega uma modificação
+00:25:01 Participant 10
+No backend, você vai tentar entender se aquela modificação
+expõe mais dados ou menos dados
+00:25:07 Participant 10
+Isso foi mais dados do que o devido para.
+00:25:10 Participant 10
+Os. Os, os.
+00:25:11 Participant 10
+É grupos que têm acesso àquele àquele serviço.
+00:25:14 Participant 10
+Então, acho que.
+00:25:17 Participant 10
+Não foi um achado, vamos dizer assim, não é? Foi, é um. É
+um processo de.
+00:25:21 Participant 10
+Se tornar familiar com o ecossistema, onde essa ideia de
+grupos têm acesso a determinados recursos e outros não é
+algo muito comum, muito parte do dia a dia. 
+448
+449
+450
+451
+452
+453
+454
+455
+456
+457
+458
+459
+460
+461
+462
+463
+464
+465
+466
+467
+468
+469
+470
+471 
+=== PAGE 21 ===
+21/30
+00:25:31 Participant 10
+Então, determinadas <changes> de mudanças que vão
+modificar esses acessos naturalmente, eu já já pensa,
+espera aí, vamos prestar atenção nisso. Mas isso é
+novamente, é mais tipo privacidade, não é acesso, não é
+tanto.
+00:25:47 Participant 10
+No aspecto de vulnerabilidade, eu acho que vulnerabilidade.
+00:25:53 Interviewer
+Mas se você está expondo, se você está expondo dados
+sensíveis, também pode ser considerado uma
+vulnerabilidade, não é?
+00:25:54 Participant 10
+É mais raro olhar, é.
+00:26:01 Interviewer
+PII se você estava tendo acesso a esses dados também
+considerado uma vulnerabilidade.
+00:26:10 Interviewer
+Você acha que você.
+00:26:14 Interviewer
+Você acha que você tem alguma dificuldade de incluir
+segurança na sua revisão de código? O termo inglês que eu
+tenho aqui é struggle. Eu tô traduzindo para se você tem
+dificuldade.
+00:26:28 Participant 10
+Deixa eu pensar.
+00:26:32 Participant 10
+É, eu não diria
+00:26:33 Participant 10
+Dificuldade, mas eu acho que.
+00:26:36 Participant 10
+Como não, não é considerado a preocupação principal
+naquela naquela lista de coisas que eu falei que eu tendo a
+olhar, é.
+00:26:48 Participant 10
+Eu não. Não diria que eu fui treinado ou nudget, ou
+incentivado a olhar esses aspectos, porque talvez uma 
+470
+471
+472
+473
+474
+475
+476
+477
+478
+479
+480
+481
+482
+483
+484
+485
+486
+487
+488
+489
+490
+491
+492
+493
+494
+495 
+doesn't struggle to ensure security during cr
+not security expert 
+=== PAGE 22 ===
+22/30
+incentivado a olhar esses aspectos, porque talvez uma
+forma bacana de começar a se fosse pensar em como eu
+faria, eu.
+00:27:01 Participant 10
+Seria massa que eu tivesse ferramentas automáticas que me
+fizesse esses nudges e dissese, ei, olha que isso pode ser
+um buffer overflow.
+00:27:09 Participant 10
+Voltando a esse.
+00:27:10 Participant 10
+Exemplo. Ou garanta que esse código só vai ser executados
+por grupos. Tava tipo alguma verificação ou.
+00:27:19 Participant 10
+Sei lá, análise.
+00:27:21 Participant 10
+Histórica da execução daquele binário, vai dizer, olha.
+00:27:25 Participant 10
+É, você está introduzindo um novo campo nesse, nessa,
+nessa classe.
+00:27:32 Participant 10
+Historicamente, nenhum das pessoas que usam essa classe
+tem acesso a esse. Esse dado, por exemplo, não é isso.
+Poderia ser uma verificação automática que não sei o quão
+útil e seria, mas dando exemplos aleatórios aqui.
+00:27:47 Participant 10
+Mas é, eu acho que.
+00:27:50 Participant 10
+Hoje é mais falta de de.
+00:27:53 Participant 10
+Treinar, vamos dizer assim o meu olho a ver essas esses
+aspectos de vulnerabilidade.
+00:27:59 Participant 10
+E aí eu acabo colocando mais baixo na prioridade, não é? E
+quando eu olho?
+00:28:04 Interviewer
+Você acha que segurança pode ser... 
+494
+495
+496
+497
+498
+499
+500
+501
+502
+503
+504
+505
+506
+507
+508
+509
+510
+511
+512
+513
+514
+515
+516
+517
+518
+519
+520 
+desire for better automatic id. of sec. issues during cr 
+=== PAGE 23 ===
+23/30
+00:28:05 Participant 10
+Mais, eu acho que é com ferramentas. Desculpa.
+00:28:07 Interviewer
+Não, não posso falar.
+00:28:09 Participant 10
+Não é? É.
+00:28:10 Participant 10
+O que eu ia dizer é, talvez essas ferramentas poderiam
+ajudar AA criar esse, internalizar esse, esse, esse, esse item.
+Assim, a critério.
+00:28:18 Interviewer
+Então você acha que o segurança pode ser aprendido
+através de code reviews?
+00:28:25 Participant 10
+Sim, sim, principalmente com 2 coisas. Uma onde...
+00:28:31 Participant 10
+É pessoas que são.
+00:28:33 Participant 10
+Experts, em revisar código para verificar a segurança, é é
+fazerem para fazerem uso deste knowledge sharing para
+ensinar outros, para fazer o on-boarding, vamos dizer
+assim.
+00:28:45 Participant 10
+E outro aspecto seriam ferramentas que fariam esse nudge,
+não é... tipo, mesmo que o revisor não seja super mega
+expert.
+00:28:52 Participant 10
+É, em encontrar vulnerabilidades na hora que que está se
+revisando código, as ferramentas poderiam ajudar a trazer a
+atenção para aspectos ou padrões.
+00:29:02 Participant 10
+Vamos dizer assim, de vulnerabilidades que são
+introduzidos, que humanos teriam mais dificuldade em
+ver... seja por falta de experiência, ou seja, porque é difícil
+mesmo porque você precisa de uma execução do código
+para detectar.
+00:29:15 Interviewer 
+518
+519
+520
+521
+522
+523
+524
+525
+526
+527
+528
+529
+530
+531
+532
+533
+534
+535
+536
+537
+538
+539
+540
+541
+542 
+can learn security during cr
+desire for security knowledge sharing during cr from experts
+desire for better automatic id. of sec. issues during cr 
+=== PAGE 24 ===
+24/30
+Ok, já aconteceu alguma vez de você tá revisando um
+código e você encontrar um problema de segurança e
+reportar?
+00:29:27 Participant 10
+Não que me lembre.
+00:29:30 Interviewer
+É, você acha que se estivesse acontecido ou se acontecer no
+futuro, você também consegue propor uma solução para
+esse problema de segurança?
+00:29:41 Participant 10
+É, aí vai depender do problema de segurança, não é? É não
+me considera risada. Eu não me considero uma pessoa
+super super expert em vulnerabilidades para poder saber.
+00:29:54 Participant 10
+As soluções é, eu teria que.
+00:29:56 Participant 10
+Teria que ver qual é a vulnerabilidade.
+00:29:59 Participant 10
+Ah mas sei lá, a coisas óbvias, eu acho que simples é a você
+está é salvando um dado sem estar encriptado.
+00:30:09 Participant 10
+Vamos dizer.
+00:30:10 Participant 10
+Não é?
+00:30:11 Participant 10
+Então essa seria um problema de vulnerabilidade que eu
+que eu poderia sugerir algo.
+00:30:18 Participant 10
+Porque parece ser uma solução que digamos assim, todo
+mundo, todo mundo a vários desenvolvedores, já, já foram
+expostos a.
+00:30:27 Participant 10
+AA casos por aí afora que causaram muitos problemas
+quando essas coisas não foram implementadas, não é?
+Então.
+00:30:34 Interviewer 
+541
+542
+543
+544
+545
+546
+547
+548
+549
+550
+551
+552
+553
+554
+555
+556
+557
+558
+559
+560
+561
+562
+563
+564
+565
+566 
+never reported a security issue in a cr
+not security expert
+can propose solution when reports security issue during cr
+can detect classic/simple security issues 
+=== PAGE 25 ===
+25/30
+É faz sentido, e quando você está fazendo uma revisão
+agora, em geral não só sobre a perspectiva de segurança,
+mais uma revisam normal.
+00:30:44 Interviewer
+Que você se faz uma sugestão... você pensa no impacto que
+essa sugestão pode ter na segurança do código?
+00:30:53 Participant 10
+Muito raramente, na verdade.
+00:30:55 Participant 10
+É como eu disse, eu acho que tem aqueles 4 aspectos que
+eu falei antes, code style, manutenção, performance.
+00:30:59 Interviewer
+humrum
+00:31:03 Participant 10
+E corretude
+00:31:06 Participant 10
+E às vezes é, por exemplo, essas questões mais óbvias de
+se o dado está, está que está sendo salvo ou de onde está
+sendo lido?
+00:31:15 Participant 10
+É, a gente pode estar criando problemas aí, talvez, mas na
+grande maioria dos casos é, tá, digamos assim, é a quinta
+opção e nem sempre aparece.
+00:31:24 Interviewer
+Certa e uma última pergunta sobre a cultura na tua
+empresa, por exemplo, então é o que você observou nas
+empresas em geral?
+00:31:32 Interviewer
+É, você já está, você já trabalhar há 8 anos, por exemplo,
+em engenharia de software, você notou uma diferença em
+como as empresas abordavam segurança no passado, para
+como elas abordam agora?
+00:31:46 Participant 10
+Sim, é, eu acho que existe um cuidado maior com.
+00:31:54 Participant 10
+Quem tem acesso ao quê?
+00:31:57 Participant 10 
+565
+566
+567
+568
+569
+570
+571
+572
+573
+574
+575
+576
+577
+578
+579
+580
+581
+582
+583
+584
+585
+586
+587
+588
+589
+590
+591 
+does not consider the security impact of their suggestions
+company became more security-aware 
+=== PAGE 26 ===
+26/30
+E por quais razões...
+00:31:59 Participant 10
+Internamente e externamente também externamente.
+00:32:02 Participant 10
+Eu acho que sempre existiu.
+00:32:04 Participant 10
+É um cuidado muito real em não permitir acesso a.
+00:32:11 Participant 10
+É dados dos usuários, por exemplo, é algo muito, muito
+importante para a gente EE.
+00:32:18 Participant 10
+E é, e.
+00:32:19 Participant 10
+É, de fato, necessário ter bastante cuidado com isso, mas
+não só isso, não é? É. É dados internos de da empresa e tal.
+00:32:27 Participant 10
+Mas é, eu acho que.
+00:32:30 Participant 10
+Se construiu um entendimento de que é quanto quanto
+mais todo mundo for educado para ser cuidadoso com o
+manuseio de determinados dados, melhor para todo
+mundo.
+00:32:45 Participant 10
+E aí, com antigamente, havia talvez uma visão. Eu não estou
+falando só da empresa ou do time atual para o trabalho.
+00:32:51 Participant 10
+Mas também de outras experiências em outras empresas,
+existia uma visão de que essas esses controles, essas.
+00:32:59 Participant 10
+É esses mecanismos de controle de acesso ou de
+verificações de vulnerabilidades eram burocracia, vamos
+dizer assim, ou estavam lá para criar mais.
+00:33:12 Participant 10
+Mais overhead do que
+00:33:14 Participant 10 
+589
+590
+591
+592
+593
+594
+595
+596
+597
+598
+599
+600
+601
+602
+603
+604
+605
+606
+607
+608
+609
+610
+611
+612
+613
+614
+615
+616
+617 
+=== PAGE 27 ===
+27/30
+É ajudar, só que.
+00:33:17 Participant 10
+É hoje, em.
+00:33:18 Participant 10
+Dia, eu acho que se entende um pouco um pouco melhor de
+que é importante você ter é.
+00:33:23 Participant 10
+A estrutura dos seus, dos seus grupos de acesso dos seus
+access control list, todas essas.
+00:33:29 Participant 10
+Coisas de uma.
+00:33:29 Participant 10
+Forma é saudável, bem como manutenções com é uma
+forma simples de de fazer manutenções, de remover
+acesso.
+00:33:38 Participant 10
+se não está sendo necessário mais... se dá acesso apenas
+para acesso justificados coisas desse tipo.
+00:33:45 Participant 10
+E criar os mecanismos
+00:33:46 Participant 10
+para remover a mão de obra, vamos dizer assim, não é tipo,
+tornar determinadas verificações automáticas.
+00:33:54 Participant 10
+Para que a gente mantenha, é um maior controle no acesso,
+mantenha a sei lá, detecção de vulnerabilidades de forma
+mais automática sem depender de trabalho muito manual.
+00:34:05 Participant 10
+Então, a cultura eu acho que evoluiu para isso. É uma visão
+de ser burocracia. Antes para uma visão onde todo mundo é
+responsável por manter. É.
+00:34:15 Participant 10
+O as vulnerabilidades ao mínimo e quando detectadas.
+00:34:19 Participant 10
+É. Tem um mecanismo fácil de de de de ssolução 
+615
+616
+617
+618
+619
+620
+621
+622
+623
+624
+625
+626
+627
+628
+629
+630
+631
+632
+633
+634
+635
+636
+637
+638
+639
+640
+641
+642 
+YELLOW 
+=== PAGE 28 ===
+28/30
+00:34:23 Participant 10
+Ou um time dedicado a isso
+00:34:28 Interviewer
+Faz sentido bastante, é? Essas foram as minhas perguntas.
+Obrigada. Você acha que tem alguma coisa sobre code
+review, ou sobre segurança que eu não perguntei mas o que
+você acha interessante de de compartilhar?
+00:34:52 Participant 10
+É, não é?
+00:34:55 Participant 10
+Deixa eu pensar aqui.
+00:34:57 Participant 10
+A fazer um retrospecto do que?
+00:35:00 Participant 10
+É que você perguntou?
+00:35:06 Participant 10
+Eu acho que você perguntou algo de uma forma diferente.
+Eu acho que talvez seja essa questão do.
+00:35:12 Participant 10
+Do treinamento não é você. Eu acho que você perguntou
+como, se eu recebo alguma sugestão, não é de de como
+fazer, então eu eu colocaria mais no âmbito assim, sei lá,
+talvez.
+00:35:24 Participant 10
+Mais pro lado educacional, sei lá, da da, da formação de
+cientistas da computação, de engenheiros de software, de
+que ao mesmo tempo que a gente é ensinado boas práticas
+de design de software.
+00:35:36 Participant 10
+Obviamente, nem todo.
+00:35:37 Participant 10
+Mundo é, mas é a várias pessoas são. É.
+00:35:42 Participant 10
+O aspecto de de desenhar softwares com a lente de
+minimizar vulnerabilidades, ela é tida como uma...
+00:35:52 Participant 10 
+640
+641
+642
+643
+644
+645
+646
+647
+648
+649
+650
+651
+652
+653
+654
+655
+656
+657
+658
+659
+660
+661
+662
+663
+664
+665
+666 
+company has security teams
+it's important to educate devs about security 
+=== PAGE 29 ===
+29/30
+Uma coisa meio tangente, não é? Meio meio lateral... nunca
+se fala, mas se fala muito em esses 4 aspectos talvez que
+eu falei, não é? É estilo estilo, corretude, performance e
+manutenção.
+00:36:08 Participant 10
+Não é?
+00:36:09 Participant 10
+É extensibilidade do software e tal, se o seu software
+consegue envelhecer, vamos dizer assim, de uma forma
+boa, sem quebrar.
+00:36:16 Participant 10
+É, mas se fala pouco, não é sobre como introduzir nesse
+desde o começo uma preocupação com problema. Talvez os
+currículos atuais sejam assim.
+00:36:27 Participant 10
+E aí eu acho que nas empresas também não se se pensa
+muito isso como uma coisa central, sempre se coloca.
+00:36:32 Participant 10
+Como AA.
+00:36:33 Participant 10
+Gente, vai ter mecanismos que vai garantir determinados
+aspectos. Proteção contra vulnerabilidades.
+00:36:40 Participant 10
+É, mas não.
+00:36:42 Participant 10
+Incorporar No No dia a dia da revisão.
+00:36:45 Participant 10
+De código e tal?
+00:36:47 Participant 10
+É, então acho que é talvez esse ângulo da educacional,
+vamos dizer assim, seja no ambiente da indústria, seja no
+ambiente, está da academia que eu acho.
+00:36:57 Participant 10
+Que você colocou
+00:36:59 Participant 10
+Como uma pergunta, se eu recebo sugestões, mas talvez 
+665
+666
+667
+668
+669
+670
+671
+672
+673
+674
+675
+676
+677
+678
+679
+680
+681
+682
+683
+684
+685
+686
+687
+688
+689
+690
+691 
+=== PAGE 30 ===
+30/30
+Como uma pergunta, se eu recebo sugestões, mas talvez
+pode ser uma.
+00:37:03 Participant 10
+Tentar entender o background.
+00:37:04 Participant 10
+Não é? Do desenvolvedor?
+00:37:06 Interviewer
+Certo, acho que faz bastante sentido mesmo. Eu vou tentar
+colocar uma pergunta sobre isso nas próximas entrevistas.
+Acho que.
+00:37:13 Interviewer
+Realmente é um ponto que seria interessante de saber qual
+é o background deles em relação a isso antes.
+00:37:20 Interviewer
+Tá bom, obrigada.
+00:37:21 Interviewer
+É obrigado. Você tem uma pergunta para mim?
+00:37:24 Participant 10
+Não especificamente.
+00:37:26 Interviewer
+Tá certo, deixa eu parar de gravar aqui, então. 
+690
+691
+692
+693
+694
+695
+696
+697
+698
+699
+700
+701
+702
+703
+704
+705 

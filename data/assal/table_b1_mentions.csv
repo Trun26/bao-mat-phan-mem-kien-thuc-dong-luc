@@ -1,0 +1,13 @@
+activity_id,activity,initiator,learning_type,participant_ids_raw
+A01,Mandatory training,Employer,Formal,P1;P2;P5
+A02,In-context support,Employer,Semi-formal,P1;P4;P6;P7;P9;P10
+A03,Code review as learning,Employer,Semi-formal,P1;P4;P6;P9
+A04,Mediated social contact,Employer,Informal,P2;P6;P7;P9;P11;P10;P11
+A05,Employer-sponsored talks,Both,Formal,P2;P3
+A06,Optional material,Both,Formal,P1;P3;P9
+A07,Conferences,Both,Semi-formal,P2;P3;P5;P9
+A08,Workplace collaboration,Both,Informal,P1;P2;P3;P5;P6;P7;P9
+A09,Courses,Developer,Formal,P4;P6;P9
+A10,Online search,Developer,Semi-formal,P3;P8;P9
+A11,Information and discussion websites,Developer,Semi-formal,P4;P7;P9;P10
+A12,Seeking help,Developer,Informal,P1;P2;P4;P7;P8;P9;P10

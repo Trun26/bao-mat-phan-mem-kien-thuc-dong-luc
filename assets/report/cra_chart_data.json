@@ -1,0 +1,79 @@
+{
+  "source": "H:\\DT039_BaoMat_QuocTrung_20261214\\results\\full_corpus_components.csv",
+  "sha256": "24EB125AFE544817BA7BE50B4D115FF9B9F6463EE850BAC1288670BEABA91F65",
+  "scenario": "direct_security_self_reports",
+  "rows": [
+    {
+      "study": "codereview",
+      "component": "competence",
+      "n": 6,
+      "support": 3,
+      "barrier": 6,
+      "both": 3
+    },
+    {
+      "study": "codereview",
+      "component": "relatedness",
+      "n": 6,
+      "support": 2,
+      "barrier": 0,
+      "both": 0
+    },
+    {
+      "study": "codereview",
+      "component": "autonomy",
+      "n": 6,
+      "support": 4,
+      "barrier": 0,
+      "both": 0
+    },
+    {
+      "study": "dependencies",
+      "component": "competence",
+      "n": 21,
+      "support": 7,
+      "barrier": 10,
+      "both": 3
+    },
+    {
+      "study": "dependencies",
+      "component": "relatedness",
+      "n": 21,
+      "support": 11,
+      "barrier": 1,
+      "both": 1
+    },
+    {
+      "study": "dependencies",
+      "component": "autonomy",
+      "n": 21,
+      "support": 9,
+      "barrier": 0,
+      "both": 0
+    },
+    {
+      "study": "iac",
+      "component": "competence",
+      "n": 9,
+      "support": 0,
+      "barrier": 2,
+      "both": 0
+    },
+    {
+      "study": "iac",
+      "component": "relatedness",
+      "n": 9,
+      "support": 0,
+      "barrier": 0,
+      "both": 0
+    },
+    {
+      "study": "iac",
+      "component": "autonomy",
+      "n": 9,
+      "support": 0,
+      "barrier": 0,
+      "both": 0
+    }
+  ]
+}

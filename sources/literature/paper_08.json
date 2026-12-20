@@ -1,0 +1,51 @@
+{
+  "doi": "10.1145/2786805.2786816",
+  "title": "Quantifying developers' adoption of security tools",
+  "publisher": "ACM",
+  "venue": "Proceedings of the 2015 10th Joint Meeting on Foundations of Software Engineering",
+  "type": "proceedings-article",
+  "authors": [
+    {
+      "given": "Jim",
+      "family": "Witschey"
+    },
+    {
+      "given": "Olga",
+      "family": "Zielinska"
+    },
+    {
+      "given": "Allaire",
+      "family": "Welk"
+    },
+    {
+      "given": "Emerson",
+      "family": "Murphy-Hill"
+    },
+    {
+      "given": "Chris",
+      "family": "Mayhorn"
+    },
+    {
+      "given": "Thomas",
+      "family": "Zimmermann"
+    }
+  ],
+  "published": [
+    [
+      2015,
+      8,
+      30
+    ]
+  ],
+  "url": "https://doi.org/10.1145/2786805.2786816",
+  "links": [
+    {
+      "url": "https://dl.acm.org/doi/10.1145/2786805.2786816",
+      "content_type": "unspecified"
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/2786805.2786816",
+      "content_type": "unspecified"
+    }
+  ]
+}

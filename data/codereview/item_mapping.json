@@ -1,0 +1,139 @@
+{
+  "items": [
+    {
+      "id": "Q42_1",
+      "source_question": "Please rate the following statements about your code review practices: - I can decide what aspects/issues I want to inspect during code reviews",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Quyền lựa chọn nội dung review"
+    },
+    {
+      "id": "Q42_2",
+      "source_question": "Please rate the following statements about your code review practices: - I always consider security during code reviews",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Luôn cân nhắc bảo mật khi review"
+    },
+    {
+      "id": "Q42_3",
+      "source_question": "Please rate the following statements about your code review practices: - When I suggest something, I think about its security implications",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Cân nhắc tác động bảo mật của đề xuất"
+    },
+    {
+      "id": "Q42_4",
+      "source_question": "Please rate the following statements about your code review practices: - It is my responsibility to look for vulnerabilities during code reviews",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Trách nhiệm tìm lỗ hổng khi review"
+    },
+    {
+      "id": "Q42_5",
+      "source_question": "Please rate the following statements about your code review practices: - I look for specific types of security issues during code reviews",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Tìm loại lỗi bảo mật cụ thể"
+    },
+    {
+      "id": "Q42_6",
+      "source_question": "Please rate the following statements about your code review practices: - The code changes I review might be affected by vulnerabilities",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Thay đổi mã có thể chịu lỗ hổng"
+    },
+    {
+      "id": "Q42_7",
+      "source_question": "Please rate the following statements about your code review practices: - Security experts review my code changes",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Chuyên gia bảo mật review thay đổi mã"
+    },
+    {
+      "id": "Q42_8",
+      "source_question": "Please rate the following statements about your code review practices: - The application I mainly develop is security-sensitive",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Ứng dụng đang phát triển nhạy cảm về bảo mật"
+    },
+    {
+      "id": "Q44_1",
+      "source_question": "Please rate the following statements about the company/project you mainly develop for: - The company/project has become more security-aware over the past years",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Tổ chức nâng nhận thức bảo mật"
+    },
+    {
+      "id": "Q44_2",
+      "source_question": "Please rate the following statements about the company/project you mainly develop for: - The security of the application is one of the company/project's main concerns",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Bảo mật là mối quan tâm chính"
+    },
+    {
+      "id": "Q44_3",
+      "source_question": "Please rate the following statements about the company/project you mainly develop for: - Developers are responsible for ensuring security during code reviews",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Lập trình viên có trách nhiệm bảo mật khi review"
+    },
+    {
+      "id": "Q44_4",
+      "source_question": "Please rate the following statements about the company/project you mainly develop for: - The company/project has a security team",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Tổ chức có nhóm bảo mật"
+    },
+    {
+      "id": "Q44_5",
+      "source_question": "Please rate the following statements about the company/project you mainly develop for: - Developers who perform secure code reviews are acknowledged by the company/project leaders",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Lãnh đạo ghi nhận review bảo mật"
+    },
+    {
+      "id": "Q44_6",
+      "source_question": "Please rate the following statements about the company/project you mainly develop for: - The company/project provides security trainings",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Tổ chức cung cấp đào tạo bảo mật"
+    },
+    {
+      "id": "Q44_7",
+      "source_question": "Please rate the following statements about the company/project you mainly develop for: - The company/project allows developers to acquire security skills by themselves during work hours",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Được tự học bảo mật trong giờ làm"
+    },
+    {
+      "id": "Q25_1",
+      "source_question": "Please rate the following statements based on your experience: - It is challenging to include security in code reviews",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Khó đưa bảo mật vào review"
+    },
+    {
+      "id": "Q25_2",
+      "source_question": "Please rate the following statements based on your experience: - It is challenging to include security in  development activities other than code review",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Khó đưa bảo mật vào hoạt động phát triển khác"
+    },
+    {
+      "id": "Q25_3",
+      "source_question": "Please rate the following statements based on your experience: - Companies need to support more secure practices during the development process",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Tổ chức cần hỗ trợ thêm thực hành bảo mật"
+    },
+    {
+      "id": "Q25_4",
+      "source_question": "Please rate the following statements based on your experience: - It is part of the developer's job to ensure the security of the application",
+      "response_type": "ordinal_single_item",
+      "assal_measurement": "contextual_item_not_validated_need_scale",
+      "label_vi": "Bảo mật là một phần công việc của lập trình viên"
+    }
+  ],
+  "direct_validated_need_scales": [],
+  "interpretation": "Không đổi quyền lựa chọn một hoạt động thành toàn bộ autonomy, không đổi có nhóm bảo mật thành relatedness hoặc có đào tạo thành competence."
+}

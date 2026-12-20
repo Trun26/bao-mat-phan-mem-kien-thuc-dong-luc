@@ -1,0 +1,1165 @@
+{
+  "created_utc": "2026-12-15T06:40:08.989Z",
+  "framework": {
+    "doi": "10.1093/cybsec/tyaf005",
+    "components": [
+      "competence",
+      "relatedness",
+      "autonomy"
+    ],
+    "operationalization": "TYAF005_FIGURE5_APPLICATION_V1",
+    "kind": "Same conceptual components and explicit evidence codebook; not an author-trained predictor"
+  },
+  "source_files_sha_verified": 6,
+  "workbook_source_cells_verified": 498,
+  "corpora": [
+    {
+      "id": "codereview",
+      "title": "Software Security during Modern Code Review: The Developer’s Perspective",
+      "source_url": "https://zenodo.org/records/6969369",
+      "doi": "10.5281/zenodo.6969369",
+      "domain": "software_security",
+      "participants_in_available_text": 6,
+      "original_interview_pdfs": 10,
+      "available_unit_kind": "Selected excerpts from readable interview PDFs",
+      "available_units": 6,
+      "full_assal_security_validation": false,
+      "draft_cases_n": 6
+    },
+    {
+      "id": "dependencies",
+      "doi": "10.5281/zenodo.20576332",
+      "url": "https://zenodo.org/records/20576332",
+      "title": "Vulnerabilities in Open-Source Dependencies: A Developer's Perspective",
+      "author": "Anna Makarudze",
+      "kind": "Masters thesis research artifacts",
+      "license": "Copyright Blekinge Institute of Technology; local scholarly analysis, no open redistribution license inferred",
+      "domain": "software_security",
+      "data_kind": "Published structured interview responses and author coding tables; not all original transcript PDFs obtained",
+      "full_assal_validation": false,
+      "source_url": "https://zenodo.org/records/20576332",
+      "participants_in_available_text": 21,
+      "available_unit_kind": "Nonempty security-question response cells Q8–Q24",
+      "available_units": 296,
+      "full_assal_security_validation": false,
+      "draft_cases_n": 6
+    },
+    {
+      "id": "psychsafety",
+      "doi": "10.5281/zenodo.18483236",
+      "url": "https://zenodo.org/records/18483236",
+      "title": "Psychological Safety in Software Development: Interview Transcripts, Coding Schema, and Empirical Dataset",
+      "author": "Beatriz Silva de Santana",
+      "kind": "Doctoral thesis research artifacts",
+      "license": "CC-BY-4.0",
+      "domain": "general_software_team_psychological_safety",
+      "data_kind": "Published selected translated interview excerpts with author categories; not assumed complete interview transcripts",
+      "full_assal_validation": false,
+      "source_url": "https://zenodo.org/records/18483236",
+      "participants_in_available_text": 12,
+      "available_unit_kind": "Published coded interview excerpt rows; overlapping selections",
+      "available_units": 202,
+      "full_assal_security_validation": false,
+      "draft_cases_n": 4
+    }
+  ],
+  "distinct_source_corpora": 3,
+  "security_domain_corpora": 2,
+  "context_only_corpora": 1,
+  "full_assal_security_validations": 0,
+  "complete_teacher_requirements": false,
+  "applications": [
+    {
+      "id": "CR-E01",
+      "participant": "CR5",
+      "page": 12,
+      "timestamp": "00:12:47",
+      "anchor": "I think this will put me in some sort of difficult position",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "Khi được yêu cầu tìm vấn đề bảo mật trong PR, người tham gia không biết bắt đầu ở đâu hoặc cần tìm loại lỗi nào.",
+      "rationale_vi": "Khó khăn tự báo cáo về kiến thức nhận diện lỗi; không suy ra năng lực thực tế từ một phát biểu.",
+      "context": "security",
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant5.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant5.pdf",
+        "page": 12
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "CR-E02",
+      "participant": "CR6",
+      "page": 7,
+      "timestamp": "00:07:47",
+      "anchor": "Não sou uma expert em segurança",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "Người tham gia nói thiếu chuyên môn bảo mật nên khó nhận ra lỗi có thể gây lỗ hổng.",
+      "rationale_vi": "Bằng chứng về cảm nhận thiếu chuyên môn trong ngữ cảnh bảo mật.",
+      "context": "security",
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant6.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant6.pdf",
+        "page": 7
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "CR-E03",
+      "participant": "CR7",
+      "page": 12,
+      "timestamp": "00:16:01",
+      "anchor": "Tudo pode ser aprendido, inclusive segurança",
+      "codes": [
+        "LEARNING_KNOWLEDGE",
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "Người tham gia cho rằng phản hồi chỉ ra lỗi bảo mật trong review có thể giúp học để tránh lặp lại.",
+      "rationale_vi": "Đây là khả năng học được người nói nêu ra, chưa chứng minh năng lực tăng hoặc nhu cầu gắn kết đã được đáp ứng.",
+      "context": "security",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant7.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant7.pdf",
+        "page": 12
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "CR-E04",
+      "participant": "CR8",
+      "page": 9,
+      "timestamp": "00:09:27–00:09:36",
+      "anchor": "porque eu entendo que realmente é uma boa prática",
+      "codes": [
+        "AUTONOMY_VALUE"
+      ],
+      "paraphrase_vi": "Người tham gia mô tả áp dụng kiến thức hạn chế về làm sạch dữ liệu biểu mẫu vì coi đó là thực hành tốt giúp giảm vấn đề tấn công.",
+      "rationale_vi": "Có lý do cá nhân coi trọng bảo mật. Chưa mô tả rõ nhận thức đã thay đổi nên không gán COMPETENCE_AWARENESS; nhãn tự chủ vẫn là dự thảo, không phải điểm thang đo.",
+      "context": "security",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "supporting_evidence"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant8.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant8.pdf",
+        "page": 9
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "CR-E05",
+      "participant": "CR9",
+      "page": 9,
+      "timestamp": "00:09:43–00:09:47",
+      "anchor": "Porque eu não tenho muita expertise",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "Người tham gia liên hệ khó khăn khi review bảo mật với việc bản thân thiếu chuyên môn trong lĩnh vực này.",
+      "rationale_vi": "Phát biểu trực tiếp về cảm nhận thiếu chuyên môn; không tự suy ra thiếu động lực.",
+      "context": "security",
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant9.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant9.pdf",
+        "page": 9
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "CR-E06",
+      "participant": "CR10",
+      "page": 23,
+      "timestamp": "00:28:25–00:28:45",
+      "anchor": "fazerem para fazerem uso deste knowledge sharing para",
+      "codes": [
+        "LEARNING_KNOWLEDGE",
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "Người tham gia đề xuất chuyên gia chia sẻ kiến thức và hướng dẫn người mới, cùng công cụ nhắc chú ý đến lỗi bảo mật.",
+      "rationale_vi": "Đề xuất hỗ trợ học từ chuyên gia; chưa phải quan sát cho thấy cảm giác gắn kết đã tăng. Không gán RELATEDNESS_SUPPORT chỉ vì có từ chia sẻ.",
+      "context": "security",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant10.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant10.pdf",
+        "page": 23
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "DEP-E01",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R5-Q11",
+      "anchor": "So I haven't heard about that one",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "context": "security",
+      "basis": "self_report",
+      "paraphrase_vi": "R5 nói chưa từng nghe về tấn công chuỗi cung ứng.",
+      "rationale_vi": "Tự thuật một khoảng trống kiến thức cụ thể; không đo kỹ năng khách quan hoặc toàn bộ năng lực.",
+      "participant": "R5",
+      "source": {
+        "sheet": "R5 Codes",
+        "cell": "B12"
+      },
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "DEP-E02",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R19-Q11",
+      "anchor": "my knowledge, it has grown a bit in the past few weeks",
+      "codes": [
+        "COMPETENCE_AWARENESS"
+      ],
+      "context": "security",
+      "basis": "self_report",
+      "paraphrase_vi": "R19 mô tả hiểu biết về tấn công chuỗi cung ứng tăng sau khi biết các vụ tấn công, và thận trọng hơn khi cài gói.",
+      "rationale_vi": "Có lời mô tả thay đổi nhận thức, đúng điều kiện của mã COMPETENCE_AWARENESS; chưa phải thay đổi kỹ năng đã kiểm tra.",
+      "participant": "R19",
+      "source": {
+        "sheet": "R19 Codes",
+        "cell": "B12"
+      },
+      "states": {
+        "competence": "supporting_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "DEP-E03",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R11-Q21",
+      "anchor": "us just having good communication between the security team and ask the dev team",
+      "codes": [
+        "RELATEDNESS_SUPPORT"
+      ],
+      "context": "security",
+      "basis": "self_report",
+      "paraphrase_vi": "R11 cho biết giao tiếp tốt giữa nhóm bảo mật và nhóm phát triển giúp nắm tình trạng bảo mật của mã.",
+      "rationale_vi": "Có sự hỗ trợ thực tế được mô tả giữa hai nhóm; vẫn là diễn giải dự thảo về hỗ trợ, không phải điểm gắn kết đã kiểm định.",
+      "participant": "R11",
+      "source": {
+        "sheet": "R11 Codes",
+        "cell": "B22"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "supporting_evidence",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "DEP-E04",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R1-Q10",
+      "anchor": "In my own projects, I'm very conscious of",
+      "codes": [],
+      "context": "security",
+      "basis": "self_report",
+      "paraphrase_vi": "R1 mô tả cân nhắc độ tin cậy trước khi dùng một thư viện trong sản phẩm.",
+      "rationale_vi": "Thận trọng và hiểu rủi ro chưa tự chứng minh động lực tự chủ hoặc cảm nhận năng lực đã thay đổi; để chưa xác lập thay vì ép nhãn.",
+      "participant": "R1",
+      "source": {
+        "sheet": "R1 Codes",
+        "cell": "B11"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "DEP-E05",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R7-Q18",
+      "anchor": "because I'm an open source person, so my first reaction",
+      "codes": [
+        "AUTONOMY_VALUE"
+      ],
+      "context": "security",
+      "basis": "conditional_intention",
+      "paraphrase_vi": "R7 liên hệ vai trò người tham gia nguồn mở với ý định chủ động liên hệ và giúp bên duy trì bỏ thư viện có lỗ hổng.",
+      "rationale_vi": "Lý do gắn với giá trị/vai trò cá nhân; câu trả lời là ý định trong tình huống giả định, không tính là hành vi đã quan sát.",
+      "participant": "R7",
+      "source": {
+        "sheet": "R7 Codes",
+        "cell": "B19"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "supporting_evidence"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "DEP-E06",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R15-Q22",
+      "anchor": "Resources amongst the maintainers - time and knowledge",
+      "codes": [],
+      "context": "security",
+      "basis": "contextual_constraint",
+      "paraphrase_vi": "R15 nêu thời gian và kiến thức của nhóm duy trì là nguồn lực còn hạn chế.",
+      "rationale_vi": "Rào cản nguồn lực tập thể không tự cho biết điểm nhu cầu hay động lực của từng người.",
+      "participant": "R15",
+      "source": {
+        "sheet": "R15 Codes",
+        "cell": "B23"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application"
+    },
+    {
+      "id": "PS-E01",
+      "dataset": "psychsafety",
+      "unit_id": "PS-Enablers-3",
+      "anchor": "not just about work but also as friends",
+      "codes": [
+        "RELATEDNESS_SUPPORT"
+      ],
+      "context": "general_software_team",
+      "basis": "self_report",
+      "paraphrase_vi": "P1 mô tả liên lạc hằng ngày, quen biết và tình bạn trong nhóm giúp ích cho công việc.",
+      "rationale_vi": "Có nội dung kết nối/hỗ trợ giữa người với người; chỉ đối chiếu bối cảnh gắn kết chung, không phải tiếp nhận bảo mật.",
+      "participant": "P1",
+      "source": {
+        "sheet": "Enablers",
+        "cell": "D3"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "supporting_evidence",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "general_team_context_only"
+    },
+    {
+      "id": "PS-E02",
+      "dataset": "psychsafety",
+      "unit_id": "PS-StrategiesInterview-4",
+      "anchor": "I would often do pair programming sessions with him",
+      "codes": [],
+      "context": "general_software_team",
+      "basis": "self_report",
+      "paraphrase_vi": "P1 kể về học và cải thiện mã qua lập trình cặp.",
+      "rationale_vi": "Học lập trình chung không tự chứng minh học bảo mật hoặc năng lực bảo mật tăng; không gán mã học bảo mật.",
+      "participant": "P1",
+      "source": {
+        "sheet": "Strategies(Interview)",
+        "cell": "B4"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "general_team_context_only"
+    },
+    {
+      "id": "PS-E03",
+      "dataset": "psychsafety",
+      "unit_id": "PS-Barriers-6",
+      "anchor": "people don’t feel technically confident enough to give an opinion",
+      "codes": [],
+      "context": "general_software_team",
+      "basis": "generalized_statement",
+      "paraphrase_vi": "Phát biểu đề cập người thiếu tự tin kỹ thuật khó nêu ý kiến hoặc thừa nhận chưa biết.",
+      "rationale_vi": "Phát biểu khái quát về an toàn tâm lý, không phải tự thuật thiếu năng lực bảo mật của người nói.",
+      "participant": "P1",
+      "source": {
+        "sheet": "Barriers",
+        "cell": "D6"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "general_team_context_only"
+    },
+    {
+      "id": "PS-E04",
+      "dataset": "psychsafety",
+      "unit_id": "PS-Enablers-7",
+      "anchor": "In my current company, I definitely feel that way",
+      "codes": [],
+      "context": "general_software_team",
+      "basis": "self_report",
+      "paraphrase_vi": "P1 cảm thấy có thể trao đổi và bất đồng trong môi trường hiện tại, khác với một số công ty trước.",
+      "rationale_vi": "Tự do phát biểu không đồng nghĩa tự nguyện thực hành bảo mật; giữ nguyên khác biệt khái niệm.",
+      "participant": "P1",
+      "source": {
+        "sheet": "Enablers",
+        "cell": "D7"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "general_team_context_only"
+    }
+  ],
+  "interrater_agreement": null,
+  "author_gold_labels_available": false,
+  "dependencies": {
+    "participants": 21,
+    "nonempty_response_cells_all_questions": 415,
+    "nonempty_text_response_cells_all_questions": 414,
+    "security_question_cells": 296,
+    "empty_or_unavailable_security_cells": 61,
+    "downloaded_pdf_count": 1,
+    "profiles_join_applied": false,
+    "profile_namespace_note": "P01–P21 in the profile workbook and R1–R21 in the coding workbook are separate identifiers. Interview 1 PDF matches the opening of R1 Codes; the profile links that filename to P05. Do not join by numeric suffix.",
+    "merged_code_audit": {
+      "n": 21,
+      "rows": [
+        {
+          "source_row": 2,
+          "label": "Recognises risks associated with vulnerable dependencies",
+          "reported_n": 18,
+          "reported_fraction": 0.8571428571428571,
+          "fraction_from_reported_n": 0.8571428571428571,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 18,
+          "syntax_tolerant_count": 18,
+          "count_matches": true
+        },
+        {
+          "source_row": 3,
+          "label": "Limited awareness of risks in vulnerable dependencies",
+          "reported_n": 2,
+          "reported_fraction": 0.09523809523809523,
+          "fraction_from_reported_n": 0.09523809523809523,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 2,
+          "syntax_tolerant_count": 2,
+          "count_matches": true
+        },
+        {
+          "source_row": 4,
+          "label": "Recognises supply chain risks arising from dependencies",
+          "reported_n": 14,
+          "reported_fraction": 0.6666666666666666,
+          "fraction_from_reported_n": 0.6666666666666666,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 14,
+          "syntax_tolerant_count": 14,
+          "count_matches": true
+        },
+        {
+          "source_row": 5,
+          "label": "Limited recognition of supply chain risks from dependencies",
+          "reported_n": 8,
+          "reported_fraction": 0.38095238095238093,
+          "fraction_from_reported_n": 0.38095238095238093,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 8,
+          "syntax_tolerant_count": 8,
+          "count_matches": true
+        },
+        {
+          "source_row": 6,
+          "label": "Presence of a dedicated security team",
+          "reported_n": 6,
+          "reported_fraction": 0.2857142857142857,
+          "fraction_from_reported_n": 0.2857142857142857,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 6,
+          "syntax_tolerant_count": 6,
+          "count_matches": true
+        },
+        {
+          "source_row": 7,
+          "label": "Security reports handled by an individual or small group",
+          "reported_n": 4,
+          "reported_fraction": 0.19047619047619047,
+          "fraction_from_reported_n": 0.19047619047619047,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 4,
+          "syntax_tolerant_count": 4,
+          "count_matches": true
+        },
+        {
+          "source_row": 8,
+          "label": "Absence of a dedicated security team",
+          "reported_n": 11,
+          "reported_fraction": 0.5238095238095238,
+          "fraction_from_reported_n": 0.5238095238095238,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 11,
+          "syntax_tolerant_count": 11,
+          "count_matches": true
+        },
+        {
+          "source_row": 9,
+          "label": "Formal security disclosure process in place",
+          "reported_n": 6,
+          "reported_fraction": 0.2857142857142857,
+          "fraction_from_reported_n": 0.2857142857142857,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 6,
+          "syntax_tolerant_count": 6,
+          "count_matches": true
+        },
+        {
+          "source_row": 10,
+          "label": "Lack of formal security disclosure process",
+          "reported_n": 15,
+          "reported_fraction": 0.7142857142857143,
+          "fraction_from_reported_n": 0.7142857142857143,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 15,
+          "syntax_tolerant_count": 15,
+          "count_matches": true
+        },
+        {
+          "source_row": 11,
+          "label": "Use dependencies external to the ecosystem",
+          "reported_n": 13,
+          "reported_fraction": 0.6190476190476191,
+          "fraction_from_reported_n": 0.6190476190476191,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 13,
+          "syntax_tolerant_count": 13,
+          "count_matches": true
+        },
+        {
+          "source_row": 12,
+          "label": "Selective use of dependencies from other ecosystems",
+          "reported_n": 3,
+          "reported_fraction": 0.14285714285714285,
+          "fraction_from_reported_n": 0.14285714285714285,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 3,
+          "syntax_tolerant_count": 3,
+          "count_matches": true
+        },
+        {
+          "source_row": 13,
+          "label": "No use of external ecosystem dependencies",
+          "reported_n": 5,
+          "reported_fraction": 0.23809523809523808,
+          "fraction_from_reported_n": 0.23809523809523808,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 5,
+          "syntax_tolerant_count": 5,
+          "count_matches": true
+        },
+        {
+          "source_row": 14,
+          "label": "Has systematic methods for identifying vulnerable dependencies",
+          "reported_n": 19,
+          "reported_fraction": 0.9047619047619048,
+          "fraction_from_reported_n": 0.9047619047619048,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 19,
+          "syntax_tolerant_count": 19,
+          "count_matches": true
+        },
+        {
+          "source_row": 15,
+          "label": "Lacks systematic methods for identifying vulnerable dependencies",
+          "reported_n": 2,
+          "reported_fraction": 0.09523809523809523,
+          "fraction_from_reported_n": 0.09523809523809523,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 2,
+          "syntax_tolerant_count": 2,
+          "count_matches": true
+        },
+        {
+          "source_row": 16,
+          "label": "Proactively updates dependencies using regular schedules and vulnerability alerts",
+          "reported_n": 12,
+          "reported_fraction": 0.5714285714285714,
+          "fraction_from_reported_n": 0.5714285714285714,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 12,
+          "syntax_tolerant_count": 12,
+          "count_matches": true
+        },
+        {
+          "source_row": 17,
+          "label": "Updates dependencies selectively or reactively based on specific triggers",
+          "reported_n": 7,
+          "reported_fraction": 0.3333333333333333,
+          "fraction_from_reported_n": 0.3333333333333333,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 7,
+          "syntax_tolerant_count": 7,
+          "count_matches": true
+        },
+        {
+          "source_row": 18,
+          "label": "Rarely updates dependencies or lacks a clear update strategy",
+          "reported_n": 2,
+          "reported_fraction": 0.09523809523809523,
+          "fraction_from_reported_n": 0.09523809523809523,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 2,
+          "syntax_tolerant_count": 2,
+          "count_matches": true
+        },
+        {
+          "source_row": 19,
+          "label": "Actively tracks dependency maintenance using tools and repository activity",
+          "reported_n": 11,
+          "reported_fraction": 0.5238095238095238,
+          "fraction_from_reported_n": 0.5238095238095238,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 11,
+          "syntax_tolerant_count": 11,
+          "count_matches": true
+        },
+        {
+          "source_row": 20,
+          "label": "Tracks maintenance occasionally or informally",
+          "reported_n": 2,
+          "reported_fraction": 0.09523809523809523,
+          "fraction_from_reported_n": 0.09523809523809523,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 2,
+          "syntax_tolerant_count": 2,
+          "count_matches": true
+        },
+        {
+          "source_row": 21,
+          "label": "Does not track dependency maintenance",
+          "reported_n": 8,
+          "reported_fraction": 0.38095238095238093,
+          "fraction_from_reported_n": 0.38095238095238093,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 8,
+          "syntax_tolerant_count": 8,
+          "count_matches": true
+        },
+        {
+          "source_row": 22,
+          "label": "Proactively addresses vulnerable dependencies through updates, replacements, or mitigations",
+          "reported_n": 15,
+          "reported_fraction": 0.7142857142857143,
+          "fraction_from_reported_n": 0.7142857142857143,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 15,
+          "syntax_tolerant_count": 15,
+          "count_matches": true
+        },
+        {
+          "source_row": 23,
+          "label": "Handles vulnerable dependencies selectively or reactively",
+          "reported_n": 5,
+          "reported_fraction": 0.23809523809523808,
+          "fraction_from_reported_n": 0.23809523809523808,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 5,
+          "syntax_tolerant_count": 5,
+          "count_matches": true
+        },
+        {
+          "source_row": 24,
+          "label": "Does not systematically handle vulnerable dependencies",
+          "reported_n": 1,
+          "reported_fraction": 0.047619047619047616,
+          "fraction_from_reported_n": 0.047619047619047616,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 1,
+          "syntax_tolerant_count": 1,
+          "count_matches": true
+        },
+        {
+          "source_row": 25,
+          "label": "Updates vulnerable dependencies quickly (within hours to a few days)",
+          "reported_n": 10,
+          "reported_fraction": 0.47619047619047616,
+          "fraction_from_reported_n": 0.47619047619047616,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 10,
+          "syntax_tolerant_count": 10,
+          "count_matches": true
+        },
+        {
+          "source_row": 26,
+          "label": "Updates vulnerable dependencies within a moderate timeframe (several days to a week)",
+          "reported_n": 6,
+          "reported_fraction": 0.2857142857142857,
+          "fraction_from_reported_n": 0.2857142857142857,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 6,
+          "syntax_tolerant_count": 6,
+          "count_matches": true
+        },
+        {
+          "source_row": 27,
+          "label": "Updates vulnerable dependencies slowly (can take weeks or longer)",
+          "reported_n": 3,
+          "reported_fraction": 0.14285714285714285,
+          "fraction_from_reported_n": 0.14285714285714285,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 3,
+          "syntax_tolerant_count": 3,
+          "count_matches": true
+        },
+        {
+          "source_row": 28,
+          "label": "Actively addresses unmaintained dependencies through replacement or maintenance takeover",
+          "reported_n": 4,
+          "reported_fraction": 0.19047619047619047,
+          "fraction_from_reported_n": 0.19047619047619047,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 4,
+          "syntax_tolerant_count": 4,
+          "count_matches": true
+        },
+        {
+          "source_row": 29,
+          "label": "Partially addresses unmaintained dependencies through selective replacement or limited maintenance",
+          "reported_n": 12,
+          "reported_fraction": 0.5714285714285714,
+          "fraction_from_reported_n": 0.5714285714285714,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 12,
+          "syntax_tolerant_count": 12,
+          "count_matches": true
+        },
+        {
+          "source_row": 30,
+          "label": "Does not actively address unmaintained dependencies",
+          "reported_n": 5,
+          "reported_fraction": 0.23809523809523808,
+          "fraction_from_reported_n": 0.23809523809523808,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 5,
+          "syntax_tolerant_count": 5,
+          "count_matches": true
+        },
+        {
+          "source_row": 31,
+          "label": "Limited ability to handle external ecosystem dependencies; uses selective replacement or internal fixes",
+          "reported_n": 8,
+          "reported_fraction": 0.38095238095238093,
+          "fraction_from_reported_n": 0.38095238095238093,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 8,
+          "syntax_tolerant_count": 8,
+          "count_matches": true
+        },
+        {
+          "source_row": 32,
+          "label": "Unable to take over or replace external ecosystem dependencies due to skill or ecosystem barriers",
+          "reported_n": 13,
+          "reported_fraction": 0.6190476190476191,
+          "fraction_from_reported_n": 0.6190476190476191,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 12,
+          "syntax_tolerant_count": 13,
+          "count_matches": true
+        },
+        {
+          "source_row": 33,
+          "label": "Uses structured practices and tools for supply chain attack mitigation",
+          "reported_n": 11,
+          "reported_fraction": 0.5238095238095238,
+          "fraction_from_reported_n": 0.5238095238095238,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 10,
+          "syntax_tolerant_count": 11,
+          "count_matches": true
+        },
+        {
+          "source_row": 34,
+          "label": "Uses limited or ad hoc practices and tools for supply chain attack mitigation",
+          "reported_n": 5,
+          "reported_fraction": 0.23809523809523808,
+          "fraction_from_reported_n": 0.23809523809523808,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 5,
+          "syntax_tolerant_count": 5,
+          "count_matches": true
+        },
+        {
+          "source_row": 35,
+          "label": "No meaningful practices or tools for supply chain attack mitigation",
+          "reported_n": 5,
+          "reported_fraction": 0.23809523809523808,
+          "fraction_from_reported_n": 0.23809523809523808,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 5,
+          "syntax_tolerant_count": 5,
+          "count_matches": true
+        },
+        {
+          "source_row": 36,
+          "label": "Has experienced supply chain attacks",
+          "reported_n": 2,
+          "reported_fraction": 0.09523809523809523,
+          "fraction_from_reported_n": 0.09523809523809523,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 2,
+          "syntax_tolerant_count": 2,
+          "count_matches": true
+        },
+        {
+          "source_row": 37,
+          "label": "Has not experienced supply chain attacks",
+          "reported_n": 19,
+          "reported_fraction": 0.9047619047619048,
+          "fraction_from_reported_n": 0.9047619047619048,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 19,
+          "syntax_tolerant_count": 19,
+          "count_matches": true
+        },
+        {
+          "source_row": 38,
+          "label": "Has strong tools and practices that support addressing vulnerable dependencies",
+          "reported_n": 11,
+          "reported_fraction": 0.5238095238095238,
+          "fraction_from_reported_n": 0.5238095238095238,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 11,
+          "syntax_tolerant_count": 11,
+          "count_matches": true
+        },
+        {
+          "source_row": 39,
+          "label": "Has limited or ad hoc tools and practices that help address vulnerable dependencies",
+          "reported_n": 9,
+          "reported_fraction": 0.42857142857142855,
+          "fraction_from_reported_n": 0.42857142857142855,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 9,
+          "syntax_tolerant_count": 9,
+          "count_matches": true
+        },
+        {
+          "source_row": 40,
+          "label": "Lacks tools or practices that help address vulnerable dependencies",
+          "reported_n": 1,
+          "reported_fraction": 0.047619047619047616,
+          "fraction_from_reported_n": 0.047619047619047616,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 1,
+          "syntax_tolerant_count": 1,
+          "count_matches": true
+        },
+        {
+          "source_row": 41,
+          "label": "Faces minimal challenges in addressing vulnerable dependencies",
+          "reported_n": 5,
+          "reported_fraction": 0.23809523809523808,
+          "fraction_from_reported_n": 0.23809523809523808,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 0,
+          "syntax_tolerant_count": 0,
+          "count_matches": false
+        },
+        {
+          "source_row": 42,
+          "label": "Faces some challenges that partially hinder addressing vulnerable dependencies",
+          "reported_n": 2,
+          "reported_fraction": 0.09523809523809523,
+          "fraction_from_reported_n": 0.09523809523809523,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 2,
+          "syntax_tolerant_count": 2,
+          "count_matches": true
+        },
+        {
+          "source_row": 43,
+          "label": "Faces major challenges that severely hinder addressing vulnerable dependencies",
+          "reported_n": 13,
+          "reported_fraction": 0.6190476190476191,
+          "fraction_from_reported_n": 0.6190476190476191,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 13,
+          "syntax_tolerant_count": 13,
+          "count_matches": true
+        },
+        {
+          "source_row": 44,
+          "label": "Provides strong recommendations for improving supply chain attack mitigation",
+          "reported_n": 13,
+          "reported_fraction": 0.6190476190476191,
+          "fraction_from_reported_n": 0.6190476190476191,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 13,
+          "syntax_tolerant_count": 13,
+          "count_matches": true
+        },
+        {
+          "source_row": 45,
+          "label": "Provides general or limited recommendations for supply chain attack mitigation",
+          "reported_n": 6,
+          "reported_fraction": 0.2857142857142857,
+          "fraction_from_reported_n": 0.2857142857142857,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 6,
+          "syntax_tolerant_count": 6,
+          "count_matches": true
+        },
+        {
+          "source_row": 46,
+          "label": "Provides no recommendations for supply chain attack mitigation",
+          "reported_n": 2,
+          "reported_fraction": 0.09523809523809523,
+          "fraction_from_reported_n": 0.09523809523809523,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 2,
+          "syntax_tolerant_count": 2,
+          "count_matches": true
+        },
+        {
+          "source_row": 47,
+          "label": "Provides additional recommendations for improving FOSS/OSS dependency security",
+          "reported_n": 7,
+          "reported_fraction": 0.3333333333333333,
+          "fraction_from_reported_n": 0.3333333333333333,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 6,
+          "syntax_tolerant_count": 7,
+          "count_matches": true
+        },
+        {
+          "source_row": 48,
+          "label": "Provides general or limited additional comments on FOSS/OSS dependency security",
+          "reported_n": 14,
+          "reported_fraction": 0.6666666666666666,
+          "fraction_from_reported_n": 0.6666666666666666,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 14,
+          "syntax_tolerant_count": 14,
+          "count_matches": true
+        },
+        {
+          "source_row": 49,
+          "label": "Does not update vulnerable dependencies",
+          "reported_n": 2,
+          "reported_fraction": 0.09523809523809523,
+          "fraction_from_reported_n": 0.09523809523809523,
+          "percentage_arithmetic_matches": true,
+          "strict_prefix_count": 2,
+          "syntax_tolerant_count": 2,
+          "count_matches": true
+        }
+      ],
+      "reported_codes_n": 48,
+      "strict_count_matches": 44,
+      "syntax_tolerant_count_matches": 47,
+      "percentage_arithmetic_matches": 48,
+      "syntax_anomalies": [
+        {
+          "row": 15,
+          "column": 11,
+          "raw_prefix": "R10-18-",
+          "parsed_as": "R10-Q18-",
+          "method": "Only prefix syntax parsed; source labels and values unchanged"
+        },
+        {
+          "row": 16,
+          "column": 19,
+          "raw_prefix": "R18-19-",
+          "parsed_as": "R18-Q19-",
+          "method": "Only prefix syntax parsed; source labels and values unchanged"
+        },
+        {
+          "row": 21,
+          "column": 2,
+          "raw_prefix": "R1-Q-24-",
+          "parsed_as": "R1-Q24-",
+          "method": "Only prefix syntax parsed; source labels and values unchanged"
+        }
+      ],
+      "unparsed": [],
+      "participant_prefix_mismatches": [],
+      "unmapped_labels": [
+        {
+          "label": "faces no challenges in addressing vulnerable dependencies",
+          "distinct_participants": 5
+        },
+        {
+          "label": "faces some challenges in addressing vulnerable dependencies",
+          "distinct_participants": 1
+        }
+      ],
+      "semantic_aliases_applied": false,
+      "scope": "Counts of author-coded labels, not independently validated interview labels or Assal construct scores."
+    }
+  },
+  "psychsafety": {
+    "excerpt_rows": 202,
+    "distinct_normalized_quotes": 200,
+    "repeated_quote_rows": 2,
+    "distinct_participant_ids": 12,
+    "case_normalized_ids": 2,
+    "invalid_id_rows": [],
+    "forum_rows_excluded": 590,
+    "by_sheet": [
+      {
+        "sheet": "Challenges(Interview)",
+        "rows": 32,
+        "participants": 12
+      },
+      {
+        "sheet": "Strategies(Interview)",
+        "rows": 21,
+        "participants": 10
+      },
+      {
+        "sheet": "Enablers",
+        "rows": 68,
+        "participants": 12
+      },
+      {
+        "sheet": "Barriers",
+        "rows": 45,
+        "participants": 11
+      },
+      {
+        "sheet": "Consequences",
+        "rows": 36,
+        "participants": 11
+      }
+    ],
+    "security_behavior_measurement": false
+  },
+  "scope": "Three source corpora inspected, two security-related and one general software-team context. Draft deductive examples, not exhaustive re-coding, three full-model replications, causality, ML accuracy or a second-rater validation."
+}

@@ -1,0 +1,37 @@
+AnswerOption,Count
+"('Authentication', 'Permissions')",96
+"('Authentication', 'Secure storage of information')",83
+"('Authentication', 'Data encryption')",76
+"('Permissions', 'Secure storage of information')",71
+"('Data encryption', 'Permissions')",68
+"('Data encryption', 'Secure storage of information')",64
+"('Authentication', 'Secure communications')",64
+"('Authentication', 'Biometric Authentication')",60
+"('Permissions', 'Secure communications')",59
+"('Secure communications', 'Secure storage of information')",57
+"('Data encryption', 'Secure communications')",54
+"('Biometric Authentication', 'Permissions')",53
+"('App hardening/obfuscation', 'Authentication')",49
+"('Biometric Authentication', 'Data encryption')",49
+"('Biometric Authentication', 'Secure storage of information')",47
+"('App hardening/obfuscation', 'Permissions')",46
+"('Authentication', 'Two-factor authentication')",41
+"('App hardening/obfuscation', 'Data encryption')",41
+"('App hardening/obfuscation', 'Secure storage of information')",38
+"('Biometric Authentication', 'Secure communications')",38
+"('Permissions', 'Two-factor authentication')",38
+"('App hardening/obfuscation', 'Secure communications')",36
+"('Data encryption', 'Two-factor authentication')",36
+"('Secure storage of information', 'Two-factor authentication')",30
+"('App hardening/obfuscation', 'Biometric Authentication')",30
+"('Secure communications', 'Two-factor authentication')",27
+"('Biometric Authentication', 'Two-factor authentication')",27
+"('App hardening/obfuscation', 'Two-factor authentication')",19
+"('Data encryption', 'Other')",4
+"('App hardening/obfuscation', 'Other')",3
+"('Authentication', 'Other')",3
+"('Other', 'Permissions')",3
+"('Other', 'Two-factor authentication')",3
+"('Biometric Authentication', 'Other')",3
+"('Other', 'Secure communications')",2
+"('Other', 'Secure storage of information')",2

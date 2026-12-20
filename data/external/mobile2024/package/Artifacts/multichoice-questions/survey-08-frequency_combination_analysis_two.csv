@@ -1,0 +1,9 @@
+AnswerOption,Count
+"('Apple Appstore', 'Google Play')",54
+"('Google Play', 'Other')",5
+"('Apple Appstore', 'Other')",4
+"('Amazon Appstore', 'Google Play')",3
+"('Apple Appstore', 'Microsoft Store')",2
+"('Google Play', 'Microsoft Store')",2
+"('Amazon Appstore', 'Apple Appstore')",2
+"('Microsoft Store', 'Other')",1

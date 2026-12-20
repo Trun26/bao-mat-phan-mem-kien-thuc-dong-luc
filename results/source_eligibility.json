@@ -1,0 +1,707 @@
+{
+  "checked_on": "2026-12-15",
+  "base_paper": "10.1093/cybsec/tyaf005",
+  "sources": [
+    {
+      "id": "braz_codereview",
+      "title": "Braz & Bacchelli · Review code và bảo mật",
+      "url": "https://doi.org/10.1145/3540250.3549135",
+      "cohort": "braz_codereview",
+      "method": "mixed",
+      "domain": "software_security",
+      "constructs": {
+        "competence": "partial",
+        "relatedness": "partial",
+        "autonomy": "partial",
+        "security_learning": "partial",
+        "security_internalization": "partial"
+      },
+      "notes_vi": "Đã có khảo sát và 10 PDF phỏng vấn; 6 bản trích xuất đọc được. Sáu ví dụ gán mã có neo nguồn, chưa mã hóa hết corpus hay có đánh giá độc lập.",
+      "response_artifact_obtained": true,
+      "linked_evidence_units": true,
+      "use_conditions_documented": true,
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1145/3540250.3549135",
+          "locator": "Đã có khảo sát và 10 PDF phỏng vấn; 6 bản trích xuất đọc được. Sáu ví dụ gán mã có neo nguồn, chưa mã hóa hết corpus hay có đánh giá độc lập."
+        }
+      ],
+      "local_response_files": [
+        {
+          "path": "data/codereview/survey_items.csv",
+          "sha256": "377b07ba68bfa33a83489d901dbc67845eebccba2741494ec71fcd827c0d3363"
+        },
+        {
+          "path": "sources/codereview/interviews/participant5.txt",
+          "sha256": "b070aabd28cf6c705d94e1928df880e069da9eb315d9c7dec0fd59c6f740762e"
+        },
+        {
+          "path": "sources/codereview/interviews/participant6.txt",
+          "sha256": "64e5be7911f8d075e920f9ec8504b024493faf819a4a2de30089cce0d02029d7"
+        },
+        {
+          "path": "sources/codereview/interviews/participant7.txt",
+          "sha256": "1a7f6f079e10a615773d8ba9a03a9c8cf32b81fcbee821e48899f6d8046dafb6"
+        },
+        {
+          "path": "sources/codereview/interviews/participant8.txt",
+          "sha256": "20a712d896b735923ef26d1796c3d2f7255e75a03a890bc530fe8920cb23d6f8"
+        },
+        {
+          "path": "sources/codereview/interviews/participant9.txt",
+          "sha256": "7449c5290c89753ff8dc486aaa824ba40ea4ddffd006b69311bb678751b3df89"
+        },
+        {
+          "path": "sources/codereview/interviews/participant10.txt",
+          "sha256": "94e6eb33e3fe04e79851e3010b8e56c422dce5de2ea5d4f180b1d67c84624e63"
+        }
+      ],
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_learning, security_internalization."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Chỉ đối chiếu trong phạm vi dữ liệu đang có."
+    },
+    {
+      "id": "makarudze_dependencies",
+      "title": "Makarudze · Bảo mật thư viện nguồn mở",
+      "url": "https://zenodo.org/records/20576332",
+      "cohort": "makarudze_dependencies",
+      "method": "qualitative",
+      "domain": "software_security",
+      "constructs": {
+        "competence": "partial",
+        "relatedness": "partial",
+        "autonomy": "partial",
+        "security_learning": "partial",
+        "security_internalization": "partial"
+      },
+      "notes_vi": "21 sheet phản hồi, 296 ô câu hỏi bảo mật. Nhãn Assal mới là ví dụ dự thảo; ý định có điều kiện không đổi thành hành vi quan sát. Điều kiện tái phân phối chưa có giấy phép mở.",
+      "response_artifact_obtained": true,
+      "linked_evidence_units": true,
+      "use_conditions_documented": false,
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/20576332",
+          "locator": "21 sheet phản hồi, 296 ô câu hỏi bảo mật. Nhãn Assal mới là ví dụ dự thảo; ý định có điều kiện không đổi thành hành vi quan sát. Điều kiện tái phân phối chưa có giấy phép mở."
+        }
+      ],
+      "local_response_files": [
+        {
+          "path": "sources/framework/dependencies/thematic_analysis.xlsx",
+          "sha256": "6d6867fb855ddf4b65e47c372d7b8f5ab2f7fbfd5dbf6ee630878afc3717e9a7"
+        }
+      ],
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_learning, security_internalization.",
+        "Chưa xác nhận đầy đủ điều kiện sử dụng dữ liệu."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Chỉ đối chiếu trong phạm vi dữ liệu đang có."
+    },
+    {
+      "id": "santana_psychsafety",
+      "title": "Santana · An toàn tâm lý trong nhóm phần mềm",
+      "url": "https://zenodo.org/records/18483236",
+      "cohort": "santana_psychsafety",
+      "method": "qualitative",
+      "domain": "general_software_team",
+      "constructs": {
+        "competence": "unverified",
+        "relatedness": "present",
+        "autonomy": "unverified",
+        "security_learning": "absent",
+        "security_internalization": "absent"
+      },
+      "notes_vi": "202 dòng trích đoạn, 12 mã người. Đo bối cảnh nhóm, không phải hành vi hoặc động lực bảo mật.",
+      "response_artifact_obtained": true,
+      "linked_evidence_units": true,
+      "use_conditions_documented": true,
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/18483236",
+          "locator": "202 dòng trích đoạn, 12 mã người. Đo bối cảnh nhóm, không phải hành vi hoặc động lực bảo mật."
+        }
+      ],
+      "local_response_files": [
+        {
+          "path": "sources/framework/psychsafety/data_codebook.xlsx",
+          "sha256": "e333369fafe88ac0f669401e11aa4cabe95bc8832f10928a942b8c41f9ab3d13"
+        }
+      ],
+      "missing_constructs": [
+        "competence",
+        "autonomy",
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Khác bối cảnh bảo mật trong phát triển phần mềm của Assal.",
+        "Thành phần chưa đủ bằng chứng: competence, autonomy, security_learning, security_internalization."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Chỉ đối chiếu trong phạm vi dữ liệu đang có."
+    },
+    {
+      "id": "russo2024",
+      "title": "Russo 2024 · Nhu cầu của lập trình viên",
+      "url": "https://zenodo.org/records/10778925",
+      "cohort": "russo2024",
+      "method": "quantitative",
+      "domain": "general_software_team",
+      "constructs": {
+        "competence": "present",
+        "relatedness": "present",
+        "autonomy": "present",
+        "security_learning": "absent",
+        "security_internalization": "absent"
+      },
+      "notes_vi": "192 người, 6 đợt cùng mẫu. Ba thang nhu cầu chung; không có đầu ra tiếp nhận bảo mật.",
+      "response_artifact_obtained": true,
+      "linked_evidence_units": true,
+      "use_conditions_documented": true,
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/10778925",
+          "locator": "192 người, 6 đợt cùng mẫu. Ba thang nhu cầu chung; không có đầu ra tiếp nhận bảo mật."
+        }
+      ],
+      "local_response_files": [
+        {
+          "path": "data/sdt/russo2024_items.csv",
+          "sha256": "e0764d15e940cdf7d3ad4d6392395f0c5d9916610f41e66c6da956fbaaef18fe"
+        }
+      ],
+      "missing_constructs": [
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Khác bối cảnh bảo mật trong phát triển phần mềm của Assal.",
+        "Thành phần chưa đủ bằng chứng: security_learning, security_internalization."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Chỉ đối chiếu trong phạm vi dữ liệu đang có."
+    },
+    {
+      "id": "russo2023_confirmatory",
+      "title": "Russo 2023 · Mẫu xác nhận theo hoạt động",
+      "url": "https://zenodo.org/records/7298506",
+      "cohort": "russo2023_confirmatory",
+      "method": "quantitative",
+      "domain": "general_software_team",
+      "constructs": {
+        "competence": "present",
+        "relatedness": "present",
+        "autonomy": "present",
+        "security_learning": "absent",
+        "security_internalization": "absent"
+      },
+      "notes_vi": "Chỉ dùng mẫu xác nhận: 148 người đủ thang viết mã. Mẫu khám phá trùng nguồn Russo 2024 đã loại; hoạt động không tạo dataset mới.",
+      "response_artifact_obtained": true,
+      "linked_evidence_units": true,
+      "use_conditions_documented": true,
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/7298506",
+          "locator": "Chỉ dùng mẫu xác nhận: 148 người đủ thang viết mã. Mẫu khám phá trùng nguồn Russo 2024 đã loại; hoạt động không tạo dataset mới."
+        }
+      ],
+      "local_response_files": [
+        {
+          "path": "data/sdt/russo2023_confirmatory_items.csv",
+          "sha256": "a9c96e981c50dac47049a5d990f5ee2afd179d36f84fc279aab30fa9f4217165"
+        }
+      ],
+      "missing_constructs": [
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Khác bối cảnh bảo mật trong phát triển phần mềm của Assal.",
+        "Thành phần chưa đủ bằng chứng: security_learning, security_internalization."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Chỉ đối chiếu trong phạm vi dữ liệu đang có."
+    },
+    {
+      "id": "keller_training",
+      "title": "Keller · Đào tạo bảo mật và kiểm tra tình huống",
+      "url": "https://osf.io/kwbyr/",
+      "cohort": "keller_training",
+      "method": "quantitative",
+      "domain": "cybersecurity_training",
+      "constructs": {
+        "competence": "absent",
+        "relatedness": "absent",
+        "autonomy": "partial",
+        "security_learning": "present",
+        "security_internalization": "partial"
+      },
+      "notes_vi": "184 dòng mỗi tệp, SJT 154 sau lọc. MWMS đo kiểu điều chỉnh động lực, không phải ba nhu cầu; không ghép hai tệp theo thứ tự dòng.",
+      "response_artifact_obtained": true,
+      "linked_evidence_units": false,
+      "use_conditions_documented": false,
+      "evidence": [
+        {
+          "url": "https://osf.io/kwbyr/",
+          "locator": "184 dòng mỗi tệp, SJT 154 sau lọc. MWMS đo kiểu điều chỉnh động lực, không phải ba nhu cầu; không ghép hai tệp theo thứ tự dòng."
+        }
+      ],
+      "local_response_files": [
+        {
+          "path": "data/training/motivation_items.csv",
+          "sha256": "2a38cab42110985ed52e6777018571bd4f36c323eda1a62b374d8c83e6e42068"
+        },
+        {
+          "path": "data/training/sjt_items.csv",
+          "sha256": "9e6952061158f8cc719b37a961ba4446d55399f8bcd97a399a577088697a822f"
+        }
+      ],
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Khác bối cảnh bảo mật trong phát triển phần mềm của Assal.",
+        "Chưa xác nhận bằng chứng liên kết theo người/đơn vị phân tích; không ghép các người khác nhau.",
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_internalization.",
+        "Chưa xác nhận đầy đủ điều kiện sử dụng dữ liệu."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Chỉ đối chiếu trong phạm vi dữ liệu đang có."
+    },
+    {
+      "id": "keller_compliance",
+      "title": "Keller · Động lực tuân thủ nơi làm việc",
+      "url": "https://osf.io/84xdr/",
+      "cohort": "keller_compliance",
+      "method": "quantitative",
+      "domain": "organizational_cybersecurity",
+      "constructs": {
+        "competence": "absent",
+        "relatedness": "absent",
+        "autonomy": "partial",
+        "security_learning": "unverified",
+        "security_internalization": "partial"
+      },
+      "notes_vi": "268 dòng, 228 sau lọc ban đầu; ý định tuân thủ và kiểu động lực, thiếu thang nhu cầu C/R/A trực tiếp.",
+      "response_artifact_obtained": true,
+      "linked_evidence_units": true,
+      "use_conditions_documented": false,
+      "evidence": [
+        {
+          "url": "https://osf.io/84xdr/",
+          "locator": "268 dòng, 228 sau lọc ban đầu; ý định tuân thủ và kiểu động lực, thiếu thang nhu cầu C/R/A trực tiếp."
+        }
+      ],
+      "local_response_files": [
+        {
+          "path": "data/sdt/keller2026_items.csv",
+          "sha256": "6f0d4264860348afefc87be1a931591dd55bc82a2a2a97e0b3ec95f9edc0bf1b"
+        }
+      ],
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Khác bối cảnh bảo mật trong phát triển phần mềm của Assal.",
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_learning, security_internalization.",
+        "Chưa xác nhận đầy đủ điều kiện sử dụng dữ liệu."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Chỉ đối chiếu trong phạm vi dữ liệu đang có."
+    },
+    {
+      "id": "pande_gbl",
+      "title": "Pande & Pant · Học bảo mật qua trò chơi",
+      "url": "https://zenodo.org/records/17405933",
+      "cohort": "pande_gbl",
+      "method": "quantitative",
+      "domain": "cybersecurity_training",
+      "constructs": {
+        "competence": "partial",
+        "relatedness": "absent",
+        "autonomy": "absent",
+        "security_learning": "present",
+        "security_internalization": "absent"
+      },
+      "notes_vi": "Đã nhận ZIP từ Downloads và khớp MD5. Có 1.071 dòng, 8 câu trải nghiệm, điểm kiểm tra; không có câu gắn kết/tự chủ. Mã người và nhóm gốc đều trống; chỉ dùng arm đã xử lý, không ghép log. Alpha 0,031129, không coi là thang động lực được xác nhận. Thống kê khác tóm tắt bài xuất bản; xem kết quả GBL.",
+      "response_artifact_obtained": true,
+      "linked_evidence_units": true,
+      "use_conditions_documented": true,
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/17405933",
+          "locator": "MD5-verified original ZIP; raw and parsed response table, workbook and accompanying summary CSV."
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/abs/10.1177/00472395261452397",
+          "locator": "Publisher abstract; values compared separately in results/gbl_checks.json."
+        }
+      ],
+      "local_response_files": [
+        {
+          "path": "sources/gbl/replication.zip",
+          "sha256": "5eb10da2d885da78a15718cc8fd2b3e79406cd40c7672cbb7e1e34fd894b194e"
+        }
+      ],
+      "paper_doi": "10.1177/00472395261452397",
+      "data_doi": "10.5281/zenodo.17405933",
+      "download_url": "https://zenodo.org/records/17405933/files/GBL_Replication_Dataset_Zenodo.zip?download=1",
+      "expected_md5": "0e8bc8b11cc0e3f1ec88ea29f7bbb0af",
+      "local_reference_files": [
+        {
+          "path": "sources/gbl/manifest.json",
+          "sha256": "f8b0b4290659137591c0de1d1ca5ca0a524c8a6bdc047a1d14ef2ca019dfb001"
+        }
+      ],
+      "participant_identity_verified": false,
+      "randomization_linkage_verified": false,
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Khác bối cảnh bảo mật trong phát triển phần mềm của Assal.",
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_internalization."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Chỉ đối chiếu trong phạm vi dữ liệu đang có."
+    },
+    {
+      "id": "reittinger2025",
+      "title": "Reittinger và cộng sự · Động lực bảo mật trong tổ chức",
+      "url": "https://epub.uni-regensburg.de/79373/",
+      "cohort": "reittinger_2023_2024_interviews",
+      "method": "qualitative",
+      "domain": "organizational_cybersecurity",
+      "constructs": {
+        "competence": "partial",
+        "relatedness": "partial",
+        "autonomy": "partial",
+        "security_learning": "partial",
+        "security_internalization": "partial"
+      },
+      "notes_vi": "18 người thuộc quản lý/chuyên gia/nhân viên; bài phân tích C/R/A, thưởng và nudges. Đã đọc PDF 18 trang và bộ câu hỏi GitHub; chưa có tập transcript. Trích dẫn minh họa không phải toàn bộ dữ liệu.",
+      "response_artifact_obtained": false,
+      "linked_evidence_units": false,
+      "use_conditions_documented": false,
+      "evidence": [
+        {
+          "url": "https://epub.uni-regensburg.de/79373/23/Reittinger%20emerald.pdf",
+          "locator": "PDF pages 5–6: 18 participants, procedure and coding; pages 7–10: competence, relatedness, autonomy."
+        },
+        {
+          "url": "https://github.com/employee-motivation/questionnaire",
+          "locator": "Questionnaire only, not interview responses."
+        }
+      ],
+      "local_response_files": [],
+      "paper_doi": "10.1108/ICS-02-2025-0046",
+      "local_reference_files": [
+        {
+          "path": "sources/eligibility/reittinger2025.pdf",
+          "sha256": "ed297bc05d2e75a8ceb6ffebbbaeaa57c615abbfd5f82947f1f742e2c1605618"
+        },
+        {
+          "path": "sources/eligibility/reittinger2025.txt",
+          "sha256": "8b3a274ea5303c05bb1a3ce28a080e27bf7f0e1606cfe39c39fa3c87f0997667"
+        }
+      ],
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Chưa có tệp phản hồi hoặc phỏng vấn để phân tích độc lập.",
+        "Khác bối cảnh bảo mật trong phát triển phần mềm của Assal.",
+        "Chưa xác nhận bằng chứng liên kết theo người/đơn vị phân tích; không ghép các người khác nhau.",
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_learning, security_internalization.",
+        "Chưa xác nhận đầy đủ điều kiện sử dụng dữ liệu."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Nguồn ứng viên; chưa phải dataset đã phân tích."
+    },
+    {
+      "id": "kam_training",
+      "title": "Kam và cộng sự · Hứng thú và học bảo mật",
+      "url": "https://doi.org/10.1111/isj.12374",
+      "cohort": "kam_training",
+      "method": "quantitative",
+      "domain": "cybersecurity_training",
+      "constructs": {
+        "competence": "partial",
+        "relatedness": "partial",
+        "autonomy": "partial",
+        "security_learning": "partial",
+        "security_internalization": "partial"
+      },
+      "notes_vi": "Bài gần hướng C/R/A và học/động lực; nhà xuất bản ghi dữ liệu được cấp khi yêu cầu hợp lý. Chưa có tệp phản hồi; cần đối chiếu thang và bối cảnh khi được cấp.",
+      "response_artifact_obtained": false,
+      "linked_evidence_units": false,
+      "use_conditions_documented": false,
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1111/isj.12374",
+          "locator": "Bài gần hướng C/R/A và học/động lực; nhà xuất bản ghi dữ liệu được cấp khi yêu cầu hợp lý. Chưa có tệp phản hồi; cần đối chiếu thang và bối cảnh khi được cấp."
+        }
+      ],
+      "local_response_files": [],
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Chưa có tệp phản hồi hoặc phỏng vấn để phân tích độc lập.",
+        "Khác bối cảnh bảo mật trong phát triển phần mềm của Assal.",
+        "Chưa xác nhận bằng chứng liên kết theo người/đơn vị phân tích; không ghép các người khác nhau.",
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_learning, security_internalization.",
+        "Chưa xác nhận đầy đủ điều kiện sử dụng dữ liệu."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Nguồn ứng viên; chưa phải dataset đã phân tích."
+    },
+    {
+      "id": "alzahrani_thesis",
+      "title": "Alzahrani · Động lực nội tại và tuân thủ bảo mật",
+      "url": "https://theses.gla.ac.uk/75140/",
+      "cohort": "alzahrani_thesis",
+      "method": "mixed",
+      "domain": "organizational_cybersecurity",
+      "constructs": {
+        "competence": "unverified",
+        "relatedness": "unverified",
+        "autonomy": "unverified",
+        "security_learning": "unverified",
+        "security_internalization": "unverified"
+      },
+      "notes_vi": "Hồ sơ luận án DOI 10.5525/gla.thesis.75140 có embargo đến 30/10/2027. Chưa có dữ liệu; không dùng abstract thay tệp nghiên cứu.",
+      "response_artifact_obtained": false,
+      "linked_evidence_units": false,
+      "use_conditions_documented": false,
+      "evidence": [
+        {
+          "url": "https://theses.gla.ac.uk/75140/",
+          "locator": "Hồ sơ luận án DOI 10.5525/gla.thesis.75140 có embargo đến 30/10/2027. Chưa có dữ liệu; không dùng abstract thay tệp nghiên cứu."
+        }
+      ],
+      "local_response_files": [],
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Chưa có tệp phản hồi hoặc phỏng vấn để phân tích độc lập.",
+        "Khác bối cảnh bảo mật trong phát triển phần mềm của Assal.",
+        "Chưa xác nhận bằng chứng liên kết theo người/đơn vị phân tích; không ghép các người khác nhau.",
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_learning, security_internalization.",
+        "Chưa xác nhận đầy đủ điều kiện sử dụng dữ liệu."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Nguồn ứng viên; chưa phải dataset đã phân tích."
+    },
+    {
+      "id": "benbenisty_climate",
+      "title": "Benbenisty và cộng sự · Khí hậu tổ chức và hành vi lập trình viên",
+      "url": "https://www.mdpi.com/2076-3417/16/8/3618",
+      "cohort": "benbenisty_climate",
+      "method": "quantitative",
+      "domain": "software_security",
+      "constructs": {
+        "competence": "unverified",
+        "relatedness": "partial",
+        "autonomy": "unverified",
+        "security_learning": "unverified",
+        "security_internalization": "unverified"
+      },
+      "notes_vi": "Bài DOI 10.3390/app16083618 dẫn Zenodo 14190441; kiểm tra trả Page not found/DataCite 404. Chưa lấy được phản hồi hay xác nhận các biến C/R/A.",
+      "response_artifact_obtained": false,
+      "linked_evidence_units": false,
+      "use_conditions_documented": false,
+      "evidence": [
+        {
+          "url": "https://www.mdpi.com/2076-3417/16/8/3618",
+          "locator": "Bài DOI 10.3390/app16083618 dẫn Zenodo 14190441; kiểm tra trả Page not found/DataCite 404. Chưa lấy được phản hồi hay xác nhận các biến C/R/A."
+        }
+      ],
+      "local_response_files": [],
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Chưa có tệp phản hồi hoặc phỏng vấn để phân tích độc lập.",
+        "Chưa xác nhận bằng chứng liên kết theo người/đơn vị phân tích; không ghép các người khác nhau.",
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_learning, security_internalization.",
+        "Chưa xác nhận đầy đủ điều kiện sử dụng dữ liệu."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Nguồn ứng viên; chưa phải dataset đã phân tích."
+    },
+    {
+      "id": "salin_training",
+      "title": "Salin & Gkougkaras · Đầu tư đào tạo bảo mật",
+      "url": "https://www.mdpi.com/2674-113x/4/4/25",
+      "cohort": "salin_training",
+      "method": "mixed",
+      "domain": "software_security",
+      "constructs": {
+        "competence": "partial",
+        "relatedness": "unverified",
+        "autonomy": "unverified",
+        "security_learning": "partial",
+        "security_internalization": "unverified"
+      },
+      "notes_vi": "Bài DOI 10.3390/software4040025 có phụ lục bảng hỏi, nhưng dữ liệu ghi available on request. Chưa có tệp phản hồi từng người.",
+      "response_artifact_obtained": false,
+      "linked_evidence_units": false,
+      "use_conditions_documented": false,
+      "evidence": [
+        {
+          "url": "https://www.mdpi.com/2674-113x/4/4/25",
+          "locator": "Bài DOI 10.3390/software4040025 có phụ lục bảng hỏi, nhưng dữ liệu ghi available on request. Chưa có tệp phản hồi từng người."
+        }
+      ],
+      "local_response_files": [],
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Chưa có tệp phản hồi hoặc phỏng vấn để phân tích độc lập.",
+        "Chưa xác nhận bằng chứng liên kết theo người/đơn vị phân tích; không ghép các người khác nhau.",
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_learning, security_internalization.",
+        "Chưa xác nhận đầy đủ điều kiện sử dụng dữ liệu."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Nguồn ứng viên; chưa phải dataset đã phân tích."
+    },
+    {
+      "id": "falazi_iac",
+      "cohort": "falazi2023_iac",
+      "title": "Falazi và cộng sự · Phỏng vấn tuân thủ bảo mật IaC",
+      "url": "https://zenodo.org/records/8252990",
+      "method": "qualitative",
+      "domain": "software_security",
+      "response_artifact_obtained": true,
+      "linked_evidence_units": true,
+      "use_conditions_documented": true,
+      "constructs": {
+        "competence": "partial",
+        "relatedness": "partial",
+        "autonomy": "unverified",
+        "security_learning": "partial",
+        "security_internalization": "unverified"
+      },
+      "notes_vi": "Đã lấy và kiểm tra tệp của 9 transcript; đã đọc 9 tài liệu trả lời chuẩn, khớp ZIP/MD5 và neo trang. Bảng hỏi đánh giá công sức/độ phức tạp/độ bất định sau xem hướng dẫn, không đo trực tiếp nội tâm hóa bảo mật. Chín ví dụ có nhãn dự thảo; nhiều vai trò công nghiệp khác nhau. Có thể đối chiếu cùng khung với hai corpus bảo mật trước, chưa xác nhận toàn bộ quan hệ.",
+      "evidence": [
+        {
+          "url": "https://zenodo.org/records/8252990",
+          "locator": "Verified archive; nine participant transcript texts and author-prepared answer documents."
+        },
+        {
+          "url": "https://eprints.cs.univie.ac.at/7899/",
+          "locator": "Paper methodology and evaluation: nine industry expert interviews."
+        }
+      ],
+      "local_response_files": [
+        {
+          "path": "sources/iac/interviews.zip",
+          "sha256": "14b9bfbb02eb4c5c99bb4357f44dc40856c1a34a037cfb0ec5329376697d9ed7"
+        }
+      ],
+      "local_reference_files": [
+        {
+          "path": "sources/iac/manifest.json",
+          "sha256": "ad811630b799d4d0217772af35a8db6efdff93c125f6090f3b30c5390904aa9c"
+        }
+      ],
+      "missing_constructs": [
+        "competence",
+        "relatedness",
+        "autonomy",
+        "security_learning",
+        "security_internalization"
+      ],
+      "ready_for_full_scope_application": false,
+      "application_blockers_vi": [
+        "Thành phần chưa đủ bằng chứng: competence, relatedness, autonomy, security_learning, security_internalization."
+      ],
+      "full_model_validated": false,
+      "causal_feedback_validated": false,
+      "decision_vi": "Chỉ đối chiếu trong phạm vi dữ liệu đang có."
+    }
+  ],
+  "source_records": 14,
+  "independent_available_cohorts": 9,
+  "full_scope_application_cohorts": 0,
+  "completed_full_model_validations": 0,
+  "required_independent_validations": 3,
+  "scope": "Compatibility audit, not a statistical test, independent coding review, causal validation or original ML checkpoint execution.",
+  "qualitative_coverage_rule": "Interview evidence can be used without Likert scales. Need satisfaction, autonomous regulation and security practice must remain distinct. Selected quotations do not establish coverage of a whole corpus.",
+  "original_reconstruction_rule": "Re-coding the original Assal study requires its original materials; an external study is not the original interview corpus."
+}

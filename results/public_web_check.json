@@ -1,0 +1,122 @@
+{
+  "checked_utc": "2026-12-20T04:48:04.726Z",
+  "source": "Clean public submission clone, dependencies installed by npm ci",
+  "passed": true,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 9330
+    },
+    {
+      "path": "/style.css",
+      "status": 200,
+      "bytes": 7855
+    },
+    {
+      "path": "/full-corpus.js",
+      "status": 200,
+      "bytes": 7233
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "bytes": 24
+    },
+    {
+      "path": "/api/paper",
+      "status": 200,
+      "bytes": 30497
+    },
+    {
+      "path": "/api/published-tables",
+      "status": 200,
+      "bytes": 10993
+    },
+    {
+      "path": "/api/full-corpus",
+      "status": 200,
+      "bytes": 1206082
+    },
+    {
+      "path": "/api/framework",
+      "status": 200,
+      "bytes": 34574
+    },
+    {
+      "path": "/api/iac",
+      "status": 200,
+      "bytes": 32570
+    },
+    {
+      "path": "/api/assal-data",
+      "status": 200,
+      "bytes": 284610
+    },
+    {
+      "path": "/api/research-evaluation",
+      "status": 200,
+      "bytes": 86737
+    },
+    {
+      "path": "/api/source-eligibility",
+      "status": 200,
+      "bytes": 25616
+    },
+    {
+      "path": "/api/result",
+      "status": 200,
+      "bytes": 18203
+    },
+    {
+      "path": "/api/aux",
+      "status": 200,
+      "bytes": 1421
+    },
+    {
+      "path": "/api/external",
+      "status": 200,
+      "bytes": 11734
+    },
+    {
+      "path": "/api/benchmark",
+      "status": 200,
+      "bytes": 11383
+    },
+    {
+      "path": "/api/literature",
+      "status": 200,
+      "bytes": 6594
+    },
+    {
+      "path": "/paper/source.pdf",
+      "status": 200,
+      "bytes": 5407675
+    },
+    {
+      "path": "/paper/figure5.png",
+      "status": 200,
+      "bytes": 313946
+    },
+    {
+      "path": "/exports/full_corpus_components.csv",
+      "status": 200,
+      "bytes": 3861
+    },
+    {
+      "path": "/exports/full_corpus_decisions.csv",
+      "status": 200,
+      "bytes": 149441
+    },
+    {
+      "path": "/exports/full_corpus_relations.csv",
+      "status": 200,
+      "bytes": 3549
+    },
+    {
+      "path": "POST /api/analyze invalid schema",
+      "status": 400,
+      "expected": 400
+    }
+  ]
+}

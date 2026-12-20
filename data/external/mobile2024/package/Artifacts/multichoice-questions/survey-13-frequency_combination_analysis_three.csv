@@ -1,0 +1,6 @@
+AnswerOption,Count
+"('Regularly updating libraries/frameworks to their latest versions', 'Rely on security reviews conducted by others on the libraries/framework', 'Using only well-established and trusted libraries/frameworks')",21
+"('Regularly updating libraries/frameworks to their latest versions', 'Using only well-established and trusted libraries/frameworks', 'Using vulnerability/security scanners')",21
+"('Rely on security reviews conducted by others on the libraries/framework', 'Using only well-established and trusted libraries/frameworks', 'Using vulnerability/security scanners')",8
+"('Regularly updating libraries/frameworks to their latest versions', 'Rely on security reviews conducted by others on the libraries/framework', 'Using vulnerability/security scanners')",6
+"('Other', 'Rely on security reviews conducted by others on the libraries/framework', 'Using only well-established and trusted libraries/frameworks')",1

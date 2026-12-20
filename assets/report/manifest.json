@@ -1,0 +1,33 @@
+{
+  "source": "Final 45-page student report, seven embedded figures.",
+  "figures": [
+    {
+      "file": "assets/report/figure-3-1.png",
+      "caption": "Hình 3.1. Bảng hoạt động học trong bài Assal. Nguồn: [1], Bảng 2, tr. 7."
+    },
+    {
+      "file": "assets/report/figure-3-2.png",
+      "caption": "Hình 3.2. Mô hình tiếp nhận bảo mật của bài gốc. Nguồn: [1], Hình 5, tr. 13."
+    },
+    {
+      "file": "assets/report/figure-3-3.png",
+      "caption": "Hình 3.3. Quy trình nghiên cứu và đối chiếu khung Assal. Nguồn: quy trình thực hiện của đề tài."
+    },
+    {
+      "file": "assets/report/figure-4-1.png",
+      "caption": "Hình 4.1. Truy đơn vị DEP-R19-Q11 trong web của đề tài. Nguồn: ảnh giao diện chụp ngày 15/12/2026; dữ liệu [14]."
+    },
+    {
+      "file": "assets/report/figure-4-2.png",
+      "caption": "Hình 4.2. Giao diện tổng quan sản phẩm web. Nguồn: ảnh chụp ứng dụng của đề tài ngày 15/12/2026."
+    },
+    {
+      "file": "assets/report/figure-4-3.png",
+      "caption": "Hình 4.3. Số mã có bằng chứng hỗ trợ C–R–A theo từng nguồn (phạm vi chặt). Nguồn: tổng hợp từ Bảng 4.3; dữ liệu [13]–[15]."
+    },
+    {
+      "file": "assets/report/figure-4-4.png",
+      "caption": "Hình 4.4. Bảng ba thành phần trên web của đề tài. Nguồn: ảnh chụp ứng dụng ngày 15/12/2026; tổng hợp từ [13]–[15]."
+    }
+  ]
+}

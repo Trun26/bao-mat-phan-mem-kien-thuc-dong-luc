@@ -1,0 +1,23 @@
+{
+  "checked": "2026-12-14",
+  "sources": [
+    {
+      "path": "data/raw/DSQ_For_Analysis.xlsx",
+      "url": "https://osf.io/download/rn4xz/",
+      "bytes": 358397,
+      "sha256": "f140cb8b56ca599742b79d4c084fbf5f903311599bde146fbb80f3101d4e7c85"
+    },
+    {
+      "path": "data/external/mobile2024/package/Artifacts/SurveyResponse.csv",
+      "url": "https://zenodo.org/records/13348080/files/Artifacts.zip?download=1",
+      "bytes": 146340,
+      "sha256": "a9e07c544998d538b8e3b7ebcfafad6dbbb25db399a757343151c48b27d7d2a2"
+    },
+    {
+      "path": "data/external/attack2023/Survey_Questions_and_Responses.xlsx",
+      "url": "https://ndownloader.figshare.com/files/43173700",
+      "bytes": 520975,
+      "sha256": "67f7c77174e771ffd71a798b3c77c251dd6d1b056a409ac5c99538251ffc3c62"
+    }
+  ]
+}

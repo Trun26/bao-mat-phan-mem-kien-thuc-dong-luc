@@ -1,0 +1,115 @@
+{
+  "id": "TYAF005_FIGURE5_APPLICATION_V1",
+  "name": "Internalizing software security model",
+  "doi": "10.1093/cybsec/tyaf005",
+  "figure": 5,
+  "pdf_pages": [
+    12,
+    13,
+    14
+  ],
+  "attribution": "Conceptual framework: Assal et al. (2025), Figure 5. Evidence codes and executable mapping: student operationalization, not code or trained weights released by the authors.",
+  "method": "Deductive framework application to manually coded published interview excerpts. No keyword classifier, fitted coefficients, or inferred psychological scores.",
+  "source_pdf_sha256": "053af85cfecd6cd70221d3c1a14c7df93cf096dea961be2a71a943025d1453fd",
+  "source_text_sha256": "e8c0ab40119f4f121b3ef9c10fd4c4a066e08a93f7cb41584e3680ebe708eea4",
+  "components": [
+    {
+      "id": "competence",
+      "label_vi": "Cảm nhận năng lực",
+      "definition_vi": "Nhận thức, khả năng xử lý bảo mật và sự tự tin về khả năng đó.",
+      "support_codes": [
+        "COMPETENCE_AWARENESS"
+      ],
+      "barrier_codes": [
+        "COMPETENCE_GAP"
+      ]
+    },
+    {
+      "id": "relatedness",
+      "label_vi": "Sự gắn kết",
+      "definition_vi": "Cảm giác được hỗ trợ, kết nối với nhóm và coi bảo mật là mục tiêu chung.",
+      "support_codes": [
+        "RELATEDNESS_SUPPORT",
+        "RELATEDNESS_SHARED_GOAL"
+      ],
+      "barrier_codes": []
+    },
+    {
+      "id": "autonomy",
+      "label_vi": "Tính tự chủ",
+      "definition_vi": "Tự nguyện thực hành bảo mật vì giá trị hoặc sự quan tâm cá nhân, thay vì chỉ do ép buộc bên ngoài.",
+      "support_codes": [
+        "AUTONOMY_VALUE",
+        "AUTONOMY_SELF_INITIATED"
+      ],
+      "barrier_codes": []
+    }
+  ],
+  "codebook": [
+    {
+      "id": "LEARNING_KNOWLEDGE",
+      "meaning_vi": "Có hoạt động tìm hiểu hoặc học kiến thức bảo mật.",
+      "rule_vi": "Chỉ có bằng chứng hoạt động học. Không tự suy ra đã tăng năng lực."
+    },
+    {
+      "id": "LEARNING_COLLAB",
+      "meaning_vi": "Có hướng dẫn, trao đổi hoặc học cùng người khác.",
+      "rule_vi": "Không tự suy ra người tham gia cảm thấy gắn kết hoặc tự chủ hơn."
+    },
+    {
+      "id": "COMPETENCE_AWARENESS",
+      "meaning_vi": "Tự thuật việc nhận thức rõ hơn hậu quả bảo mật.",
+      "rule_vi": "Phải có nội dung thay đổi nhận thức. Không đồng nhất với kỹ năng đo khách quan."
+    },
+    {
+      "id": "COMPETENCE_GAP",
+      "meaning_vi": "Tự thuật thiếu kiến thức hoặc sự tự tin để xử lý bảo mật.",
+      "rule_vi": "Thiếu hiểu biết rõ ràng, không gán nhãn chỉ vì đang học."
+    },
+    {
+      "id": "RELATEDNESS_SUPPORT",
+      "meaning_vi": "Nội dung thể hiện việc không bị bỏ mặc và được người trong nhóm hỗ trợ.",
+      "rule_vi": "Lưu rõ đó là mô tả ý định hỗ trợ hay cảm nhận đã trải nghiệm."
+    },
+    {
+      "id": "RELATEDNESS_SHARED_GOAL",
+      "meaning_vi": "Coi trọng bảo mật qua sự tham gia và giá trị chung của đồng nghiệp.",
+      "rule_vi": "Nếu phát biểu có điều kiện thì giữ cờ conditional, không coi là thay đổi đã quan sát."
+    },
+    {
+      "id": "AUTONOMY_VALUE",
+      "meaning_vi": "Coi bảo mật là giá trị hoặc trách nhiệm cá nhân đáng tự nguyện thực hiện.",
+      "rule_vi": "Cần lý do bên trong. Sợ kiểm toán hoặc chỉ có mệnh lệnh không đủ."
+    },
+    {
+      "id": "AUTONOMY_SELF_INITIATED",
+      "meaning_vi": "Tự lựa chọn học bảo mật vì quan tâm cá nhân.",
+      "rule_vi": "Chỉ phản ánh hoạt động được nêu, không đại diện toàn bộ hành vi của người đó."
+    },
+    {
+      "id": "EXTERNAL_PRESSURE",
+      "meaning_vi": "Động lực chủ yếu từ kiểm toán, chứng chỉ hoặc sức ép bên ngoài.",
+      "rule_vi": "Đây là ngữ cảnh từ Hình 4, không đủ bằng chứng cho tính tự chủ ở Hình 5."
+    }
+  ],
+  "proposed_links": [
+    {
+      "from": "competence",
+      "to": "autonomy"
+    },
+    {
+      "from": "relatedness",
+      "to": "autonomy"
+    },
+    {
+      "from": "autonomy",
+      "to": "competence"
+    },
+    {
+      "from": "autonomy",
+      "to": "relatedness"
+    }
+  ],
+  "link_policy": "These links summarize the authors conceptual feedback model. Co-occurrence of codes in a published excerpt does not establish direction, temporal change, causation, or a completed feedback loop.",
+  "missing_evidence_policy": "not_established means the selected excerpt is insufficient, not that the person lacks that component."
+}

@@ -1,0 +1,595 @@
+{
+  "generatedUtc": "2026-12-15T06:39:57.520Z",
+  "scope": "Three independent research sources including OSF, with separate outcomes; not three compatible CA datasets.",
+  "datasets": [
+    {
+      "id": "mobile2024",
+      "title": "Thực hành bảo mật ứng dụng di động",
+      "authors": "Peruma và cộng sự",
+      "source": "https://zenodo.org/records/13348080",
+      "doi": "10.1109/ICSME58944.2024.00081",
+      "sha256": "a9e07c544998d538b8e3b7ebcfafad6dbbb25db399a757343151c48b27d7d2a2",
+      "rows": 137,
+      "columns": 32,
+      "license": "Apache-2.0 in artifact LICENSE.txt",
+      "target": "Số trong 3 biện pháp Q12 được chọn (0–3); chỉ số do đề tài xác định, không phải CA score tác giả OSF.",
+      "features": [
+        "How many years of general programming experience do you have?",
+        "How many years of mobile app development experience do you have?",
+        "How important is mobile app security to you when developing a mobile app?",
+        "To what extent is building mobile apps part of your job/employment duties?"
+      ],
+      "targetCounts": {
+        "0": 5,
+        "1": 70,
+        "2": 36,
+        "3": 26
+      },
+      "tables": [
+        {
+          "question": 8,
+          "label": "Which mobile app distribution platforms do you utilize to share/distribute your apps? - Selected Choice",
+          "mentions": 204,
+          "allCountsMatch": true,
+          "categories": [
+            {
+              "option": "Amazon Appstore",
+              "calculated": 5,
+              "author": 5,
+              "difference": 0
+            },
+            {
+              "option": "Apple Appstore",
+              "calculated": 101,
+              "author": 101,
+              "difference": 0
+            },
+            {
+              "option": "Google Play",
+              "calculated": 87,
+              "author": 87,
+              "difference": 0
+            },
+            {
+              "option": "Microsoft Store",
+              "calculated": 2,
+              "author": 2,
+              "difference": 0
+            },
+            {
+              "option": "None",
+              "calculated": 1,
+              "author": 1,
+              "difference": 0
+            },
+            {
+              "option": "Other",
+              "calculated": 8,
+              "author": 8,
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "question": 11,
+          "label": "What are the security features that you frequently implement in your mobile apps? - Selected Choice",
+          "mentions": 641,
+          "allCountsMatch": true,
+          "categories": [
+            {
+              "option": "App hardening/obfuscation",
+              "calculated": 54,
+              "author": 54,
+              "difference": 0
+            },
+            {
+              "option": "Authentication",
+              "calculated": 115,
+              "author": 115,
+              "difference": 0
+            },
+            {
+              "option": "Biometric Authentication",
+              "calculated": 64,
+              "author": 64,
+              "difference": 0
+            },
+            {
+              "option": "Data encryption",
+              "calculated": 86,
+              "author": 86,
+              "difference": 0
+            },
+            {
+              "option": "Other",
+              "calculated": 8,
+              "author": 8,
+              "difference": 0
+            },
+            {
+              "option": "Permissions",
+              "calculated": 105,
+              "author": 105,
+              "difference": 0
+            },
+            {
+              "option": "Secure communications",
+              "calculated": 71,
+              "author": 71,
+              "difference": 0
+            },
+            {
+              "option": "Secure storage of information",
+              "calculated": 93,
+              "author": 93,
+              "difference": 0
+            },
+            {
+              "option": "Two-factor authentication",
+              "calculated": 45,
+              "author": 45,
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "question": 12,
+          "label": "What steps do you take to ensure that your mobile app is not vulnerable to common mobile app security risks? - Selected Choice",
+          "mentions": 227,
+          "allCountsMatch": true,
+          "categories": [
+            {
+              "option": "Adherence to secure coding practices",
+              "calculated": 115,
+              "author": 115,
+              "difference": 0
+            },
+            {
+              "option": "Conduct regular security audits or reviews",
+              "calculated": 48,
+              "author": 48,
+              "difference": 0
+            },
+            {
+              "option": "Other",
+              "calculated": 7,
+              "author": 7,
+              "difference": 0
+            },
+            {
+              "option": "Test the app using penetration and other security-related testing tools",
+              "calculated": 57,
+              "author": 57,
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "question": 13,
+          "label": "What steps do you take to ensure that third-party libraries and frameworks used in your mobile app are secure? - Selected Choice",
+          "mentions": 270,
+          "allCountsMatch": true,
+          "categories": [
+            {
+              "option": "Other",
+              "calculated": 9,
+              "author": 9,
+              "difference": 0
+            },
+            {
+              "option": "Regularly updating libraries/frameworks to their latest versions",
+              "calculated": 92,
+              "author": 92,
+              "difference": 0
+            },
+            {
+              "option": "Rely on security reviews conducted by others on the libraries/framework",
+              "calculated": 30,
+              "author": 30,
+              "difference": 0
+            },
+            {
+              "option": "Using only well-established and trusted libraries/frameworks",
+              "calculated": 106,
+              "author": 106,
+              "difference": 0
+            },
+            {
+              "option": "Using vulnerability/security scanners",
+              "calculated": 33,
+              "author": 33,
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "question": 14,
+          "label": "What are the frequent non-technical challenges you face in making your mobile apps secure? - Selected Choice",
+          "mentions": 327,
+          "allCountsMatch": true,
+          "categories": [
+            {
+              "option": "Balancing security with user experience-performance-and functionality",
+              "calculated": 66,
+              "author": 66,
+              "difference": 0
+            },
+            {
+              "option": "Keeping up with the latest security threats and vulnerabilities",
+              "calculated": 65,
+              "author": 65,
+              "difference": 0
+            },
+            {
+              "option": "Lack of awareness or understanding of mobile app security best practices",
+              "calculated": 58,
+              "author": 58,
+              "difference": 0
+            },
+            {
+              "option": "Limited access to security resources (e.g.-time-budget-personnel)",
+              "calculated": 79,
+              "author": 79,
+              "difference": 0
+            },
+            {
+              "option": "Meeting compliance and regulatory requirements",
+              "calculated": 53,
+              "author": 53,
+              "difference": 0
+            },
+            {
+              "option": "Other",
+              "calculated": 6,
+              "author": 6,
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "question": 15,
+          "label": "What are the frequent technical challenges you face in making your mobile apps secure? - Selected Choice",
+          "mentions": 378,
+          "allCountsMatch": true,
+          "categories": [
+            {
+              "option": "Addressing vulnerabilities in third-party libraries and frameworks",
+              "calculated": 67,
+              "author": 67,
+              "difference": 0
+            },
+            {
+              "option": "Implementing biometric authentication",
+              "calculated": 25,
+              "author": 25,
+              "difference": 0
+            },
+            {
+              "option": "Implementing secure communication protocols",
+              "calculated": 49,
+              "author": 49,
+              "difference": 0
+            },
+            {
+              "option": "Implementing secure data storage",
+              "calculated": 52,
+              "author": 52,
+              "difference": 0
+            },
+            {
+              "option": "Managing app permissions and user privacy concerns",
+              "calculated": 66,
+              "author": 66,
+              "difference": 0
+            },
+            {
+              "option": "Other",
+              "calculated": 9,
+              "author": 9,
+              "difference": 0
+            },
+            {
+              "option": "Preventing unauthorized access",
+              "calculated": 53,
+              "author": 53,
+              "difference": 0
+            },
+            {
+              "option": "Protecting against reverse engineering",
+              "calculated": 57,
+              "author": 57,
+              "difference": 0
+            }
+          ]
+        }
+      ],
+      "association": {
+        "n": 137,
+        "rho": 0.4102546118428579,
+        "p": 0.001,
+        "ci": [
+          0.24998066759278234,
+          0.5706343485607783
+        ],
+        "permutations": 999,
+        "bootstraps": 500
+      },
+      "models": {
+        "n": 137,
+        "seeds": [
+          42,
+          2026,
+          2027
+        ],
+        "folds": 5,
+        "runs": [
+          {
+            "seed": 42,
+            "model": "mean",
+            "n": 137,
+            "mae": 0.7428666224286663,
+            "rmse": 0.8364047396779349,
+            "normalizedMAE": 0.2476222074762221
+          },
+          {
+            "seed": 42,
+            "model": "ridge",
+            "n": 137,
+            "mae": 0.6329165100962857,
+            "rmse": 0.7773792999467402,
+            "normalizedMAE": 0.21097217003209523
+          },
+          {
+            "seed": 42,
+            "model": "knn",
+            "n": 137,
+            "mae": 0.6978102189781025,
+            "rmse": 0.8752893160900076,
+            "normalizedMAE": 0.23260340632603416
+          },
+          {
+            "seed": 2026,
+            "model": "mean",
+            "n": 137,
+            "mae": 0.7443203886450386,
+            "rmse": 0.8445069585310244,
+            "normalizedMAE": 0.24810679621501286
+          },
+          {
+            "seed": 2026,
+            "model": "ridge",
+            "n": 137,
+            "mae": 0.6471812731937631,
+            "rmse": 0.7966421674799558,
+            "normalizedMAE": 0.21572709106458768
+          },
+          {
+            "seed": 2026,
+            "model": "knn",
+            "n": 137,
+            "mae": 0.7182481751824819,
+            "rmse": 0.9185834858291085,
+            "normalizedMAE": 0.2394160583941606
+          },
+          {
+            "seed": 2027,
+            "model": "mean",
+            "n": 137,
+            "mae": 0.7422267948351123,
+            "rmse": 0.8400389845316947,
+            "normalizedMAE": 0.2474089316117041
+          },
+          {
+            "seed": 2027,
+            "model": "ridge",
+            "n": 137,
+            "mae": 0.6455323220414425,
+            "rmse": 0.7840682900070685,
+            "normalizedMAE": 0.21517744068048084
+          },
+          {
+            "seed": 2027,
+            "model": "knn",
+            "n": 137,
+            "mae": 0.6890510948905108,
+            "rmse": 0.8895172150736649,
+            "normalizedMAE": 0.2296836982968369
+          }
+        ],
+        "summary": [
+          {
+            "model": "mean",
+            "mae": 0.743137935302939,
+            "rmse": 0.8403168942468847,
+            "normalizedMAE": 0.24771264510097968
+          },
+          {
+            "model": "ridge",
+            "mae": 0.6418767017771638,
+            "rmse": 0.7860299191445881,
+            "normalizedMAE": 0.2139589005923879
+          },
+          {
+            "model": "knn",
+            "mae": 0.7017031630170316,
+            "rmse": 0.8944633389975937,
+            "normalizedMAE": 0.23390105433901054
+          }
+        ],
+        "method": "Within-dataset 3×5-fold exploratory regression. Same splits; train-only scaling; Ridge lambda=1; kNN k=5 fixed. Outcomes differ across instruments. Normalizing by range does not establish measurement equivalence. No transfer validation."
+      },
+      "limitations": [
+        "Khảo sát tự khai, 137 người; không có 12 câu CA.",
+        "Other không được suy diễn thành biện pháp chuẩn; đếm riêng ba lựa chọn có tên.",
+        "Kiểm tra bảng gốc theo số lượt chọn; mẫu số tỷ lệ gốc là số lượt chọn, khác số người.",
+        "Đầu ra count do đề tài chọn; chưa đo chất lượng triển khai hoặc lỗ hổng."
+      ]
+    },
+    {
+      "id": "attack2023",
+      "title": "Nhận thức bảo mật và thực hành kiểm tra đầu vào web",
+      "authors": "Ünlü và cộng sự",
+      "source": "https://doi.org/10.6084/m9.figshare.24579100",
+      "doi": "10.1109/SPW54247.2022.9833858",
+      "sha256": "67f7c77174e771ffd71a798b3c77c251dd6d1b056a409ac5c99538251ffc3c62",
+      "rows": 34,
+      "columns": 20,
+      "license": "API metadata does not specify a license; do not redistribute publicly before confirmation.",
+      "target": "Q2: tần suất phát triển kiểm tra đầu vào, mã hóa Never=0 … Frequently=3; không phải điểm đúng/sai.",
+      "features": [
+        "Trung bình mức quen thuộc 6 kiểm soát Q1 (0–2)",
+        "Kinh nghiệm web Q14 (0–3)",
+        "Quy mô nhóm Q15 (0–3)"
+      ],
+      "targetCounts": {
+        "Frequently": 8,
+        "Never": 2,
+        "Occasionally": 14,
+        "Rarely": 10
+      },
+      "models": {
+        "n": 32,
+        "seeds": [
+          42,
+          2026,
+          2027
+        ],
+        "folds": 5,
+        "runs": [
+          {
+            "seed": 42,
+            "model": "mean",
+            "n": 32,
+            "mae": 0.7200961538461539,
+            "rmse": 0.8860473360136042,
+            "normalizedMAE": 0.2400320512820513
+          },
+          {
+            "seed": 42,
+            "model": "ridge",
+            "n": 32,
+            "mae": 0.5907766441848697,
+            "rmse": 0.7263141758067144,
+            "normalizedMAE": 0.19692554806162324
+          },
+          {
+            "seed": 42,
+            "model": "knn",
+            "n": 32,
+            "mae": 0.6500000000000001,
+            "rmse": 0.8015609770940699,
+            "normalizedMAE": 0.2166666666666667
+          },
+          {
+            "seed": 2026,
+            "model": "mean",
+            "n": 32,
+            "mae": 0.7354807692307691,
+            "rmse": 0.9206218955446439,
+            "normalizedMAE": 0.24516025641025638
+          },
+          {
+            "seed": 2026,
+            "model": "ridge",
+            "n": 32,
+            "mae": 0.665936633345922,
+            "rmse": 0.8002964596395469,
+            "normalizedMAE": 0.221978877781974
+          },
+          {
+            "seed": 2026,
+            "model": "knn",
+            "n": 32,
+            "mae": 0.6437499999999999,
+            "rmse": 0.7866066361276137,
+            "normalizedMAE": 0.21458333333333332
+          },
+          {
+            "seed": 2027,
+            "model": "mean",
+            "n": 32,
+            "mae": 0.739326923076923,
+            "rmse": 0.9186379646297946,
+            "normalizedMAE": 0.24644230769230768
+          },
+          {
+            "seed": 2027,
+            "model": "ridge",
+            "n": 32,
+            "mae": 0.6597752098377918,
+            "rmse": 0.8170378071043609,
+            "normalizedMAE": 0.2199250699459306
+          },
+          {
+            "seed": 2027,
+            "model": "knn",
+            "n": 32,
+            "mae": 0.6437499999999999,
+            "rmse": 0.8492643875731516,
+            "normalizedMAE": 0.21458333333333332
+          }
+        ],
+        "summary": [
+          {
+            "model": "mean",
+            "mae": 0.7316346153846154,
+            "rmse": 0.9084357320626809,
+            "normalizedMAE": 0.24387820512820513
+          },
+          {
+            "model": "ridge",
+            "mae": 0.6388294957895279,
+            "rmse": 0.781216147516874,
+            "normalizedMAE": 0.21294316526317594
+          },
+          {
+            "model": "knn",
+            "mae": 0.6458333333333334,
+            "rmse": 0.8124773335982783,
+            "normalizedMAE": 0.2152777777777778
+          }
+        ],
+        "method": "Within-dataset 3×5-fold exploratory regression. Same splits; train-only scaling; Ridge lambda=1; kNN k=5 fixed. Outcomes differ across instruments. Normalizing by range does not establish measurement equivalence. No transfer validation."
+      },
+      "association": {
+        "n": 32,
+        "rho": 0.4862619525045659,
+        "p": 0.005,
+        "ci": [
+          0.16763953906868034,
+          0.7064665573568536
+        ],
+        "permutations": 999,
+        "bootstraps": 500
+      },
+      "questions": [
+        {
+          "number": 1,
+          "text": "Please select how familiar you are with the following security controls - Note: Familiarity means that you understand a security control and have experience in implementing it.",
+          "answers": "Unfamiliar, Somewhat familiar, Familiar"
+        },
+        {
+          "number": 2,
+          "text": "Please select how often you work on tasks that involve the development of input validation controls - Note: Both client-side and server-side input validation.",
+          "answers": "Never, Rarely, Occasionally, Frequently"
+        },
+        {
+          "number": 14,
+          "text": "Please select the years of experience you have in web application development.",
+          "answers": "< 1 Year, 1 - 5 Years, 6 - 10 Years, > 10 Years"
+        },
+        {
+          "number": 15,
+          "text": "Please select the size of the development team you work with",
+          "answers": "1 Person, 1 - 5 People, 6 - 10 People, > 10 People"
+        }
+      ],
+      "limitations": [
+        "Chỉ 34 phản hồi; mẫu đủ biến nhỏ, kết quả đánh giá chéo rất bất ổn.",
+        "Q2 là tần suất thứ bậc; hồi quy số là xấp xỉ, không chứng minh khoảng cách các mức bằng nhau.",
+        "Không tự gán đáp án đúng cho các tình huống Q6.",
+        "Bộ này kèm luận án và một phần liên quan bài SPW; không gọi là toàn bộ dữ liệu CTF hay toàn bộ thí nghiệm SPW."
+      ]
+    }
+  ]
+}

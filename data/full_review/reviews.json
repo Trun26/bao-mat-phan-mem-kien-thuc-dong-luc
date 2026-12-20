@@ -1,0 +1,2513 @@
+{
+  "reviewer": "assistant_single_coder",
+  "status": "completed_single_coder_exploratory_analysis",
+  "independent_human_review": false,
+  "interrater_agreement": null,
+  "review_order": "01 through 29; codebook refined during reading, not preregistered. Full inventory includes uncoded units. No labels inferred by keyword matching.",
+  "numeric_review_note": "IAC standalone values 12, 3 and 4 restored and reviewed separately; they are document markings/usability responses, not psychological scale scores.",
+  "batches": [
+    {
+      "batch": "batch_01.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc toàn bộ 15 trang. Chỉ mã hóa lời người tham gia về bảo mật; không dùng nhãn lề của tác giả hoặc lời người phỏng vấn làm bằng chứng. Các trang đầu về review nói chung không được đổi thành gắn kết bảo mật.",
+      "evidence": [
+        {
+          "unit": "CR5-P09",
+          "code": "COMPETENCE_GAP",
+          "anchor": "Another another deep expert on the topic",
+          "kind": "self_report",
+          "note_vi": "Bản chép có lỗi câu; cùng lượt người tham gia trả lời không quen khái niệm lỗ hổng. Không suy ra kỹ năng đo khách quan."
+        },
+        {
+          "unit": "CR5-P11",
+          "code": "COMPETENCE_GAP",
+          "anchor": "I'm not a deep expert",
+          "kind": "self_report",
+          "note_vi": "Nói rõ bản thân không có chuyên môn sâu bảo mật."
+        },
+        {
+          "unit": "CR5-P12",
+          "code": "COMPETENCE_GAP",
+          "anchor": "where do I start looking",
+          "kind": "self_report",
+          "note_vi": "Chưa biết tìm loại vấn đề bảo mật nào trong PR."
+        },
+        {
+          "unit": "CR5-P12",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "kind of educate people",
+          "kind": "proposed_support",
+          "note_vi": "Đề xuất dạy loại lỗi và cách chủ động tìm lỗi; chưa phải kết quả học."
+        },
+        {
+          "unit": "CR5-P14",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "usually have these security experts",
+          "kind": "general_view",
+          "note_vi": "Quan điểm cần chuyên gia bao quát quy trình, không chứng minh đã được hỗ trợ."
+        },
+        {
+          "unit": "CR5-P15",
+          "code": "COMPETENCE_GAP",
+          "anchor": "never super aware about security",
+          "kind": "self_report",
+          "note_vi": "Tự thuật trước đây ít nhận thức bảo mật trong review."
+        },
+        {
+          "unit": "CR5-P15",
+          "code": "LEARNING_FORMAL",
+          "anchor": "sort of bootcamp with the security",
+          "kind": "proposed_support",
+          "note_vi": "Đề xuất bootcamp cùng chuyên gia, chưa diễn ra."
+        }
+      ],
+      "reviewed_units": [
+        "CR5-P01",
+        "CR5-P02",
+        "CR5-P03",
+        "CR5-P04",
+        "CR5-P05",
+        "CR5-P06",
+        "CR5-P07",
+        "CR5-P08",
+        "CR5-P09",
+        "CR5-P10",
+        "CR5-P11",
+        "CR5-P12",
+        "CR5-P13",
+        "CR5-P14",
+        "CR5-P15"
+      ],
+      "reviewed_text_sha256": "c18a86455a26a7eff7bc9528eb38dd41344077295ee0e956b0a18aa2c6bcbb6c"
+    },
+    {
+      "batch": "batch_02.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc toàn bộ 13 trang. Phần CR5 còn lại là kết thúc/tuyển người; CR6 trang 1–5 nói review nói chung, không gán tự chủ bảo mật chỉ vì thích review. Nhãn lề tác giả được loại khỏi lập luận.",
+      "evidence": [
+        {
+          "unit": "CR6-P07",
+          "code": "COMPETENCE_GAP",
+          "anchor": "Não sou uma expert em segurança",
+          "kind": "self_report",
+          "note_vi": "Người tham gia nói thiếu chuyên môn nên khó nhận ra lỗ hổng bảo mật."
+        },
+        {
+          "unit": "CR6-P10",
+          "code": "SECURITY_FAMILIARITY",
+          "anchor": "Eu sou familiar com o conceito geral",
+          "kind": "self_report",
+          "note_vi": "Tự nhận quen khái niệm lỗ hổng; chỉ là ngữ cảnh kiến thức, không tự tính là năng lực đã kiểm tra."
+        }
+      ],
+      "reviewed_units": [
+        "CR5-P16",
+        "CR5-P17",
+        "CR5-P18",
+        "CR6-P01",
+        "CR6-P02",
+        "CR6-P03",
+        "CR6-P04",
+        "CR6-P05",
+        "CR6-P06",
+        "CR6-P07",
+        "CR6-P08",
+        "CR6-P09",
+        "CR6-P10"
+      ],
+      "reviewed_text_sha256": "c507074c3d566ad381c3d4c31c663bad0979fb65385e5f425228f106aefd3a0f"
+    },
+    {
+      "batch": "batch_03.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 13 trang CR6, gồm giới hạn chuyên môn, học dần từ công việc và phần góp ý về hiệu suất review nói chung. Không đổi định nghĩa người phỏng vấn hay nhãn lề thành câu trả lời. Không suy ra tự chủ chỉ từ việc xem bảo mật là quan trọng.",
+      "evidence": [
+        {
+          "unit": "CR6-P11",
+          "code": "COMPETENCE_GAP",
+          "anchor": "eu não tenho expertise",
+          "kind": "self_report",
+          "note_vi": "Không tự tin nhận diện exploit phức tạp."
+        },
+        {
+          "unit": "CR6-P11",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "vou conseguir apontar",
+          "kind": "self_report",
+          "note_vi": "Tự nhận có thể nhận diện lỗi bảo mật cổ điển; chưa kiểm tra kỹ năng."
+        },
+        {
+          "unit": "CR6-P12",
+          "code": "COMPETENCE_GAP",
+          "anchor": "ataques mais sofisticados",
+          "kind": "self_report",
+          "note_vi": "Giới hạn nhận diện tấn công phức tạp; cùng lời nói không phủ nhận kiến thức cơ bản."
+        },
+        {
+          "unit": "CR6-P13",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "quantidade suficiente de pessoas",
+          "kind": "self_report",
+          "note_vi": "Không đủ chuyên gia kiểm tra mọi thay đổi; giới hạn nguồn lực tổ chức."
+        },
+        {
+          "unit": "CR6-P15",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "lendo e aprendendo a respeito",
+          "kind": "self_report",
+          "note_vi": "Học bảo mật dần qua dự án cá nhân và nghề nghiệp. Người nói đồng thời phủ nhận từng chủ động dành thời gian riêng để học, nên không gán tự chủ."
+        },
+        {
+          "unit": "CR6-P15",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "Eu fui amadurecendo de pouco",
+          "kind": "self_report",
+          "note_vi": "Tự thuật nhận thức bảo mật tăng dần trong sự nghiệp; không suy ra nhân quả."
+        },
+        {
+          "unit": "CR6-P17",
+          "code": "COMPETENCE_GAP",
+          "anchor": "eu não ser especialista",
+          "kind": "self_report",
+          "note_vi": "Khi không chắc về bảo mật thì đề nghị chuyên gia xem, không tự giải quyết; không đủ bằng chứng chuyên gia thực sự đã hỗ trợ."
+        }
+      ],
+      "reviewed_units": [
+        "CR6-P11",
+        "CR6-P12",
+        "CR6-P13",
+        "CR6-P14",
+        "CR6-P15",
+        "CR6-P16",
+        "CR6-P17",
+        "CR6-P18",
+        "CR6-P19",
+        "CR6-P20",
+        "CR6-P21",
+        "CR6-P22",
+        "CR6-P23"
+      ],
+      "reviewed_text_sha256": "361a6d898b4b220317ce6cc45555b4aef73cc5c43e8243f4499308339efd7c1a"
+    },
+    {
+      "batch": "batch_04.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 13 trang. Các ví dụ học Swift, chia sẻ và giao tiếp về review nói chung được giữ ngoài mã nhu cầu bảo mật. Bảo mật được nói từ CR7 trang 9; tách kiến thức tự thuật và giới hạn thời gian.",
+      "evidence": [
+        {
+          "unit": "CR7-P09",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "alguns pontos chaves que a gente sabe",
+          "kind": "self_report",
+          "note_vi": "Tự nhận biết các vị trí lưu dữ liệu/khóa cần xem; không xác minh kiến thức đúng hoặc đầy đủ."
+        },
+        {
+          "unit": "CR7-P09",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "Eu já passei por empresas em que a gente teve problemas",
+          "kind": "self_report",
+          "note_vi": "Liên hệ việc hiện coi trọng kiểm tra bảo mật với trải nghiệm sự cố trước đây; lý do cá nhân nêu ra, không phải thang tự chủ."
+        },
+        {
+          "unit": "CR7-P10",
+          "code": "COMPETENCE_GAP",
+          "anchor": "eu não sei tudo",
+          "kind": "self_report",
+          "note_vi": "Biết một số điểm nhưng thừa nhận chưa biết hết, có thể bỏ sót."
+        },
+        {
+          "unit": "CR7-P10",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "muita gente mexendo no código",
+          "kind": "self_report",
+          "note_vi": "Nhiều người và thay đổi khiến việc đảm bảo bảo mật khó hơn."
+        },
+        {
+          "unit": "CR7-P11",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "você precisa entregar para ontem",
+          "kind": "self_report",
+          "note_vi": "Áp lực giao gấp khiến bảo mật bị bỏ qua; không đồng nhất với không tự nguyện coi trọng bảo mật."
+        }
+      ],
+      "reviewed_units": [
+        "CR6-P24",
+        "CR6-P25",
+        "CR7-P01",
+        "CR7-P02",
+        "CR7-P03",
+        "CR7-P04",
+        "CR7-P05",
+        "CR7-P06",
+        "CR7-P07",
+        "CR7-P08",
+        "CR7-P09",
+        "CR7-P10",
+        "CR7-P11"
+      ],
+      "reviewed_text_sha256": "f10b9a1a164508f10bfa1deaffad5a80bf1a529d11e869172bc59d403685e309"
+    },
+    {
+      "batch": "batch_05.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 13 trang. Tách ví dụ bảo vệ nhà người dùng và nhóm cùng review của CR7 khỏi phần học/refactor nói chung của CR8. Không gán tăng gắn kết hoặc vòng phản hồi chỉ từ việc cộng tác.",
+      "evidence": [
+        {
+          "unit": "CR7-P12",
+          "code": "LEARNING_COLLAB",
+          "anchor": "Tudo pode ser aprendido, inclusive segurança",
+          "kind": "hypothetical",
+          "note_vi": "Người nói giả định sẽ học khi người khác chỉ ra lỗi bảo mật."
+        },
+        {
+          "unit": "CR7-P13",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "um lugar meio safe",
+          "kind": "self_report",
+          "note_vi": "Mô tả đã phát hiện nơi lưu khóa không an toàn và chỉ nơi lưu mã hóa; không kiểm tra khách quan tính đúng."
+        },
+        {
+          "unit": "CR7-P13",
+          "code": "LEARNING_COLLAB",
+          "anchor": "gente apontou e disse",
+          "kind": "self_report",
+          "note_vi": "Đã giải thích cho đồng nghiệp về cách lưu khóa; không tự suy ra nhu cầu gắn kết được đáp ứng."
+        },
+        {
+          "unit": "CR7-P15",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "Queria que ninguém invadisse",
+          "kind": "self_report",
+          "note_vi": "Nhóm không muốn người khác xâm nhập nhà khách hàng; lý do bảo vệ người dùng."
+        },
+        {
+          "unit": "CR7-P15",
+          "code": "RELATEDNESS_SHARED_GOAL",
+          "anchor": "tanta gente no nosso front quanto algumas pessoas do time de back",
+          "kind": "self_report",
+          "note_vi": "Mục tiêu bảo vệ người dùng được mô tả kèm hoạt động chung giữa front và back; chưa đo cảm giác thuộc về."
+        },
+        {
+          "unit": "CR8-P08",
+          "code": "SECURITY_UNFAMILIARITY",
+          "anchor": "00:08:09 Participant 8\nNão.",
+          "kind": "self_report",
+          "note_vi": "Trả lời chưa quen thuật ngữ lỗ hổng; chỉ là thiếu quen thuật ngữ, chưa đủ suy ra thiếu khả năng làm nhiệm vụ bảo mật."
+        }
+      ],
+      "reviewed_units": [
+        "CR7-P12",
+        "CR7-P13",
+        "CR7-P14",
+        "CR7-P15",
+        "CR7-P16",
+        "CR8-P01",
+        "CR8-P02",
+        "CR8-P03",
+        "CR8-P04",
+        "CR8-P05",
+        "CR8-P06",
+        "CR8-P07",
+        "CR8-P08"
+      ],
+      "reviewed_text_sha256": "5518623459637263accc7978cbc37185cbf36b8655d65fa41684cadcaf37103d"
+    },
+    {
+      "batch": "batch_06.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 13 trang. Phân biệt học bảo mật giả định, áp lực thị trường lao động, giá trị bảo vệ khách hàng và phần review nói chung. Không dùng câu trả lời ngắn đồng ý với câu hỏi làm minh chứng tự chủ nếu không có lý do cá nhân.",
+      "evidence": [
+        {
+          "unit": "CR8-P09",
+          "code": "COMPETENCE_GAP",
+          "anchor": "não ser a minha especialidade",
+          "kind": "self_report",
+          "note_vi": "Tự thuật chuyên môn bảo mật hạn chế."
+        },
+        {
+          "unit": "CR8-P09",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "porque eu entendo que realmente é uma boa prática",
+          "kind": "self_report",
+          "note_vi": "Áp dụng kiến thức bảo mật vì bản thân xem đó là thực hành tốt giảm nguy cơ tấn công."
+        },
+        {
+          "unit": "CR8-P10",
+          "code": "EXTERNAL_PRESSURE",
+          "anchor": "se adaptar, né, ao mercado",
+          "kind": "self_report",
+          "note_vi": "Câu hỏi bảo mật khi tuyển dụng tạo nhu cầu thích nghi với thị trường; không tự suy ra không có tự chủ."
+        },
+        {
+          "unit": "CR8-P10",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "código legado muito complicado",
+          "kind": "self_report",
+          "note_vi": "Mã cũ/phức tạp làm nhiệm vụ bảo mật khó hơn."
+        },
+        {
+          "unit": "CR8-P11",
+          "code": "LEARNING_COLLAB",
+          "anchor": "ela vai te explicar",
+          "kind": "hypothetical",
+          "note_vi": "Giả định học bảo mật khi người review giải thích lý do thay đổi."
+        },
+        {
+          "unit": "CR8-P12",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "Se eu conseguir detectar o problema, sim",
+          "kind": "conditional_intention",
+          "note_vi": "Tự tin có điều kiện sẽ đề xuất được cách sửa nếu nhận ra lỗi; không tính thành năng lực hiện tại ở phạm vi chặt."
+        },
+        {
+          "unit": "CR9-P06",
+          "code": "SECURITY_FAMILIARITY",
+          "anchor": "00:06:57 Participant 9\nSim",
+          "kind": "self_report",
+          "note_vi": "Quen khái niệm lỗ hổng; không đo kỹ năng."
+        },
+        {
+          "unit": "CR9-P07",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "Muitos dados confidenciais",
+          "kind": "self_report",
+          "note_vi": "Nêu lý do coi bảo mật quan trọng là dữ liệu bí mật và hậu quả với khách hàng; không chứng minh mọi hành vi đã nội tâm hóa."
+        },
+        {
+          "unit": "CR9-P08",
+          "code": "COMPETENCE_GAP",
+          "anchor": "eu não tenho tanto que expertise",
+          "kind": "self_report",
+          "note_vi": "Nói rõ hạn chế chuyên môn khi đọc mã và đoán hậu quả bảo mật."
+        }
+      ],
+      "reviewed_units": [
+        "CR8-P09",
+        "CR8-P10",
+        "CR8-P11",
+        "CR8-P12",
+        "CR8-P13",
+        "CR9-P01",
+        "CR9-P02",
+        "CR9-P03",
+        "CR9-P04",
+        "CR9-P05",
+        "CR9-P06",
+        "CR9-P07",
+        "CR9-P08"
+      ],
+      "reviewed_text_sha256": "69fe03f0b5cf223c80f71bef59c2b8c96718beca1d883be6a78afc2393dc3c57"
+    },
+    {
+      "batch": "batch_07.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc toàn bộ 14 trang. CR9 kết thúc; CR10 trang 1–10 nói quy trình, performance, latency và chia sẻ nói chung, không mã hóa thành nhu cầu bảo mật. Các kiến nghị cư xử lịch sự không mặc nhiên là hỗ trợ bảo mật đã có.",
+      "evidence": [
+        {
+          "unit": "CR9-P09",
+          "code": "COMPETENCE_GAP",
+          "anchor": "Porque eu não tenho muita expertise",
+          "kind": "self_report",
+          "note_vi": "Tự thuật thiếu chuyên môn nhận diện lỗi bảo mật."
+        },
+        {
+          "unit": "CR9-P10",
+          "code": "COMPETENCE_GAP",
+          "anchor": "Eu não sei como",
+          "kind": "self_report",
+          "note_vi": "Sau câu hỏi đưa bảo mật vào quy trình front end, nói chưa biết cách; ngữ cảnh được giữ trong toàn trang."
+        }
+      ],
+      "reviewed_units": [
+        "CR9-P09",
+        "CR9-P10",
+        "CR9-P11",
+        "CR9-P12",
+        "CR10-P01",
+        "CR10-P02",
+        "CR10-P03",
+        "CR10-P04",
+        "CR10-P05",
+        "CR10-P06",
+        "CR10-P07",
+        "CR10-P08",
+        "CR10-P09",
+        "CR10-P10"
+      ],
+      "reviewed_text_sha256": "1b7e48141260510ff45ecd638ad62251f64fb484e2ac1c65e5c4560944e0ed5f"
+    },
+    {
+      "batch": "batch_08.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 12 trang CR10. Phân biệt internalizei checklist nói chung với nội tâm hóa bảo mật; không dùng từ intrínseco về hệ sinh thái để gán động lực nội tại. Lời phỏng vấn giải thích PII không tính là lời người tham gia.",
+      "evidence": [
+        {
+          "unit": "CR10-P15",
+          "code": "SECURITY_FAMILIARITY",
+          "anchor": "vulnerabilidade, me remete",
+          "kind": "self_report",
+          "note_vi": "Tự trình bày hiểu biết khái niệm lỗ hổng về quyền truy cập."
+        },
+        {
+          "unit": "CR10-P19",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "Estaticamente, olhando o código",
+          "kind": "general_view",
+          "note_vi": "Giới hạn phương pháp nhìn mã tĩnh; không tự gán cá nhân thiếu năng lực."
+        },
+        {
+          "unit": "CR10-P20",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "Se tornar familiar com o ecossistema",
+          "kind": "self_report",
+          "note_vi": "Đã dần học mô hình quyền truy cập trong môi trường làm việc."
+        },
+        {
+          "unit": "CR10-P20",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "você já tem em mente",
+          "kind": "self_report",
+          "note_vi": "Trong ví dụ công việc bản thân, mô tả biết xem thay đổi có mở quyền/dữ liệu quá mức; chỉ hiểu biết tự thuật."
+        },
+        {
+          "unit": "CR10-P22",
+          "code": "COMPETENCE_GAP",
+          "anchor": "Treinar, vamos dizer assim o meu olho",
+          "kind": "self_report",
+          "note_vi": "Tự thuật thiếu luyện cách nhận diện khía cạnh lỗ hổng, dẫn tới ưu tiên thấp; chưa phải đo thang năng lực."
+        }
+      ],
+      "reviewed_units": [
+        "CR10-P11",
+        "CR10-P12",
+        "CR10-P13",
+        "CR10-P14",
+        "CR10-P15",
+        "CR10-P16",
+        "CR10-P17",
+        "CR10-P18",
+        "CR10-P19",
+        "CR10-P20",
+        "CR10-P21",
+        "CR10-P22"
+      ],
+      "reviewed_text_sha256": "887ea56e33f6724160841e729b28c831103b0734aea68565f69fb362e9669451"
+    },
+    {
+      "batch": "batch_09.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 11 đơn vị. Kết thúc toàn bộ 114 trang văn bản review code dùng được. Bắt đầu các ô R1 về phụ thuộc; không đổi niềm tin vào thư viện thành tự tin của cá nhân. Không suy ra vòng phản hồi từ việc văn hóa tổ chức thay đổi.",
+      "evidence": [
+        {
+          "unit": "CR10-P23",
+          "code": "LEARNING_COLLAB",
+          "anchor": "para ensinar outros",
+          "kind": "proposed_support",
+          "note_vi": "Đề xuất chuyên gia dùng review để dạy người khác."
+        },
+        {
+          "unit": "CR10-P24",
+          "code": "COMPETENCE_GAP",
+          "anchor": "não me considero uma pessoa",
+          "kind": "self_report",
+          "note_vi": "Không tự nhận chuyên môn sâu về lỗ hổng; vẫn nói có thể xử lý lỗi đơn giản."
+        },
+        {
+          "unit": "CR10-P24",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "eu poderia sugerir algo",
+          "kind": "conditional_intention",
+          "note_vi": "Tự tin có điều kiện đề xuất sửa trường hợp đơn giản; chưa phải thành tích đã quan sát."
+        },
+        {
+          "unit": "CR10-P26",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "dados dos usuários",
+          "kind": "self_report",
+          "note_vi": "Nói việc bảo vệ dữ liệu người dùng rất quan trọng với nhóm; không đồng nhất với thang tự chủ đã kiểm định."
+        },
+        {
+          "unit": "CR10-P27",
+          "code": "RELATEDNESS_SHARED_GOAL",
+          "anchor": "todo mundo é responsável",
+          "kind": "self_report",
+          "note_vi": "Tự thuật văn hóa cùng chịu trách nhiệm giảm lỗ hổng thay cho xem kiểm soát là quan liêu."
+        },
+        {
+          "unit": "CR10-P28",
+          "code": "LEARNING_FORMAL",
+          "anchor": "Mais pro lado educacional",
+          "kind": "proposed_support",
+          "note_vi": "Kiến nghị đưa lăng kính giảm lỗ hổng vào đào tạo kỹ sư."
+        },
+        {
+          "unit": "CR10-P29",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "uma coisa central",
+          "kind": "general_view",
+          "note_vi": "Cho rằng bảo mật chưa là phần trung tâm của giảng dạy/review, không chứng minh thiếu tự chủ cá nhân."
+        },
+        {
+          "unit": "DEP-R1-Q8",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "we coordinate very closely with the Python security team",
+          "kind": "self_report",
+          "note_vi": "Có hỗ trợ/phối hợp bảo mật thực tế giữa nhóm, chưa đo cảm giác thuộc về."
+        },
+        {
+          "unit": "DEP-R1-Q8",
+          "code": "LEARNING_COLLAB",
+          "anchor": "we have some back and forth with them",
+          "kind": "self_report",
+          "note_vi": "Trao đổi về báo cáo lỗi và nơi cần sửa giữa nhóm bảo mật/phần mềm."
+        },
+        {
+          "unit": "DEP-R1-Q10",
+          "code": "SECURITY_FAMILIARITY",
+          "anchor": "there are databases as well of known vulnerabilities",
+          "kind": "self_report",
+          "note_vi": "Mô tả hiểu biết về kiểm tra thư viện, không biến độ tin cậy của thư viện thành điểm năng lực."
+        },
+        {
+          "unit": "DEP-R1-Q11",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "hundreds of commits since the last release",
+          "kind": "general_view",
+          "note_vi": "Khối lượng thay đổi làm kiểm tra thủ công toàn bộ không khả thi; không quy thành cá nhân thiếu kỹ năng."
+        }
+      ],
+      "reviewed_units": [
+        "CR10-P23",
+        "CR10-P24",
+        "CR10-P25",
+        "CR10-P26",
+        "CR10-P27",
+        "CR10-P28",
+        "CR10-P29",
+        "CR10-P30",
+        "DEP-R1-Q8",
+        "DEP-R1-Q10",
+        "DEP-R1-Q11"
+      ],
+      "reviewed_text_sha256": "b54531826070334618786d207f5d06d810d0c7f7eeac182bc3cd5773583d675c"
+    },
+    {
+      "batch": "batch_10.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 15 ô. Không coi việc chủ động duy trì dự án vì kinh doanh là tự chủ bảo mật. Cân nhắc dependency và công cụ không tự là bằng chứng năng lực tâm lý. Hỗ trợ từ nhóm/cộng đồng là mô tả thực hành, chưa phải điểm nhu cầu gắn kết.",
+      "evidence": [
+        {
+          "unit": "DEP-R1-Q13",
+          "code": "COMPETENCE_GAP",
+          "anchor": "I don't know exactly what the best practices",
+          "kind": "self_report",
+          "note_vi": "Chưa biết thực hành tối ưu khi cập nhật và chờ phát hành."
+        },
+        {
+          "unit": "DEP-R1-Q18",
+          "code": "COMPETENCE_GAP",
+          "anchor": "The answer is I can't",
+          "kind": "self_report",
+          "note_vi": "Tự nhận không thể kiểm tra đầy đủ cây JavaScript ngoài chuyên môn của mình."
+        },
+        {
+          "unit": "DEP-R1-Q19",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "really great blog post just this week",
+          "kind": "self_report",
+          "note_vi": "Đang theo dõi tài liệu bảo mật Python và các thực hành mới."
+        },
+        {
+          "unit": "DEP-R1-Q19",
+          "code": "COMPETENCE_GAP",
+          "anchor": "it's not clear to me yet",
+          "kind": "self_report",
+          "note_vi": "Chưa rõ cách đưa công cụ mới vào workflow."
+        },
+        {
+          "unit": "DEP-R1-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "people just don't have the capacity",
+          "kind": "general_view",
+          "note_vi": "Thiếu năng lực nguồn lực duy trì, không tự xem là cá nhân thiếu kỹ năng."
+        },
+        {
+          "unit": "DEP-R1-Q23",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "if you're putting your name on it",
+          "kind": "general_view",
+          "note_vi": "Quan điểm trách nhiệm nghề nghiệp với mã phát hành; loại khỏi phân tích chỉ giữ trải nghiệm cá nhân trực tiếp."
+        },
+        {
+          "unit": "DEP-R2-Q9",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "he forwarded it to the other maintainer and I",
+          "kind": "self_report",
+          "note_vi": "Báo cáo lỗi được chuyển và phối hợp với đồng duy trì, phản ánh hỗ trợ thực hành chứ chưa đo cảm giác thuộc về."
+        },
+        {
+          "unit": "DEP-R2-Q10",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "keep an eye on what Seth Larson is posting",
+          "kind": "self_report",
+          "note_vi": "Theo dõi nội dung chuyên gia bảo mật để biết thực hành cần làm; tên nguồn công khai không tạo định danh người tham gia mới."
+        },
+        {
+          "unit": "DEP-R2-Q10",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "I've been more and more concerned",
+          "kind": "self_report",
+          "note_vi": "Tự thuật tăng nhận thức rủi ro so với đầu sự nghiệp; không đồng nghĩa đã tăng kỹ năng hay hành động."
+        },
+        {
+          "unit": "DEP-R2-Q11",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "social circles set up",
+          "kind": "self_report",
+          "note_vi": "Mạng lưới thông tin giúp biết sự cố lớn; chỉ là hỗ trợ thông tin, chưa phải thang gắn kết."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R1-Q13",
+        "DEP-R1-Q14",
+        "DEP-R1-Q16",
+        "DEP-R1-Q18",
+        "DEP-R1-Q19",
+        "DEP-R1-Q20",
+        "DEP-R1-Q22",
+        "DEP-R1-Q23",
+        "DEP-R1-Q24",
+        "DEP-R2-Q8",
+        "DEP-R2-Q9",
+        "DEP-R2-Q10",
+        "DEP-R2-Q11",
+        "DEP-R2-Q12",
+        "DEP-R2-Q13"
+      ],
+      "reviewed_text_sha256": "97d920a4f85862a573cc59b283ad9d57c02fa3fe68976cdfaa08801941c2f302"
+    },
+    {
+      "batch": "batch_11.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 20 ô. Tách hỗ trợ thực tế từ người báo cáo lỗi, ưu tiên tổ chức, quy trình và tải công việc khỏi nhu cầu tâm lý chưa đo. Không coi một công cụ phát hiện lỗi là tăng năng lực hoặc gắn kết của người dùng.",
+      "evidence": [
+        {
+          "unit": "DEP-R2-Q15",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "the reporter helped us work through it",
+          "kind": "self_report",
+          "note_vi": "Được người báo cáo hỗ trợ tìm giải pháp cho lỗi cụ thể."
+        },
+        {
+          "unit": "DEP-R2-Q15",
+          "code": "LEARNING_COLLAB",
+          "anchor": "the reporter helped us work through it",
+          "kind": "self_report",
+          "note_vi": "Có quá trình cùng giải quyết vấn đề; chưa chứng minh kiến thức hoặc tự chủ tăng."
+        },
+        {
+          "unit": "DEP-R2-Q17",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "they're not communicating in other ways",
+          "kind": "self_report",
+          "note_vi": "Khó xác định tình trạng duy trì và mức hỗ trợ do thiếu trao đổi."
+        },
+        {
+          "unit": "DEP-R2-Q21",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "find out through my social network",
+          "kind": "self_report",
+          "note_vi": "Có mạng lưới thông tin bảo mật; chỉ hỗ trợ thực hành, không phải điểm gắn kết."
+        },
+        {
+          "unit": "DEP-R2-Q23",
+          "code": "COMPETENCE_GAP",
+          "anchor": "Security work isn't my area of focus or specialty",
+          "kind": "self_report",
+          "note_vi": "Tự thuật bảo mật ngoài chuyên môn, cần dựa vào chuyên gia."
+        },
+        {
+          "unit": "DEP-R3-Q9",
+          "code": "RELATEDNESS_SHARED_GOAL",
+          "anchor": "every member of the team would be focused",
+          "kind": "self_report",
+          "note_vi": "Nhóm cùng dành một giai đoạn ưu tiên xử lý lỗ hổng, chưa đo cảm giác thuộc về."
+        },
+        {
+          "unit": "DEP-R3-Q10",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "focus on just getting the features ready in time",
+          "kind": "self_report",
+          "note_vi": "Tiến độ tính năng và chu kỳ sửa lỗi quyết định lúc chú ý bảo mật."
+        },
+        {
+          "unit": "DEP-R3-Q11",
+          "code": "SECURITY_UNFAMILIARITY",
+          "anchor": "I'm not very aware of this",
+          "kind": "self_report",
+          "note_vi": "Tự đánh giá nhận thức tấn công còn ít dù nhớ sự cố Log4j; không gán mọi kỹ năng đều thiếu."
+        },
+        {
+          "unit": "DEP-R3-Q14",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "we were very scared of touching the code base",
+          "kind": "self_report",
+          "note_vi": "Rủi ro làm hỏng mã cũ khiến bỏ kế hoạch nâng cấp; chưa xác định nguyên nhân là thiếu kỹ năng cá nhân."
+        },
+        {
+          "unit": "DEP-R3-Q15",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "business was going on as usual",
+          "kind": "general_view",
+          "note_vi": "Ưu tiên liên tục kinh doanh và thủ tục với bên liên quan giới hạn xử lý lỗi."
+        },
+        {
+          "unit": "DEP-R3-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "not always do we have the bandwidth",
+          "kind": "self_report",
+          "note_vi": "Thiếu thời gian/công suất sửa dây chuyền phụ thuộc khiến ngại nâng cấp."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R2-Q14",
+        "DEP-R2-Q15",
+        "DEP-R2-Q17",
+        "DEP-R2-Q20",
+        "DEP-R2-Q21",
+        "DEP-R2-Q22",
+        "DEP-R2-Q23",
+        "DEP-R2-Q24",
+        "DEP-R3-Q8",
+        "DEP-R3-Q9",
+        "DEP-R3-Q10",
+        "DEP-R3-Q11",
+        "DEP-R3-Q12",
+        "DEP-R3-Q13",
+        "DEP-R3-Q14",
+        "DEP-R3-Q15",
+        "DEP-R3-Q16",
+        "DEP-R3-Q20",
+        "DEP-R3-Q21",
+        "DEP-R3-Q22"
+      ],
+      "reviewed_text_sha256": "daac72534afd039ee51fa4dd7d48907b5aa1bcfe153eff33cd2539c60388f59c"
+    },
+    {
+      "batch": "batch_12.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 13 ô. R4 có lời kể thay đổi nhận thức sau biết nguy cơ phụ thuộc và bắt đầu đọc kỹ hơn; đánh dấu chuỗi tự thuật để minh họa cơ chế, không biến thành tác động nhân quả đo được. Không gán tính tự chủ của bạn bè thành tính tự chủ của R4.",
+      "evidence": [
+        {
+          "unit": "DEP-R3-Q23",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "developers spend a lot of time investigating",
+          "kind": "proposed_support",
+          "note_vi": "Đề xuất công cụ quan hệ phụ thuộc để giảm thời gian điều tra."
+        },
+        {
+          "unit": "DEP-R4-Q9",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "change change the perception of the security",
+          "kind": "self_report",
+          "note_vi": "Tự thuật hiểu thêm nguồn rủi ro từ cài đặt dependency, ngoài giao diện ứng dụng."
+        },
+        {
+          "unit": "DEP-R4-Q9",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "Trying to read more",
+          "kind": "self_report",
+          "note_vi": "Sau nhận ra rủi ro, nói đã đọc và tìm hiểu các phụ thuộc sâu hơn."
+        },
+        {
+          "unit": "DEP-R4-Q9",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "trying to mitigate the risk",
+          "kind": "self_report",
+          "note_vi": "Nêu mục đích giảm rủi ro là lý do thay đổi cách tìm hiểu; diễn giải động lực có giá trị công việc, chưa phải thang tự chủ."
+        },
+        {
+          "unit": "DEP-R4-Q9",
+          "code": "NARRATIVE_C_TO_A",
+          "anchor": "after that, we realized",
+          "kind": "self_report",
+          "note_vi": "Lời kể nhận ra rủi ro rồi coi việc điều tra là cần thiết. Chỉ tương thích cơ chế, không có điểm C/A hoặc đối chứng."
+        },
+        {
+          "unit": "DEP-R4-Q9",
+          "code": "NARRATIVE_A_TO_C",
+          "anchor": "Trying to read more",
+          "kind": "self_report",
+          "note_vi": "Mục đích giảm rủi ro được kể kèm tìm hiểu thêm; không xác nhận vòng phản hồi theo thời gian."
+        },
+        {
+          "unit": "DEP-R4-Q11",
+          "code": "SECURITY_UNFAMILIARITY",
+          "anchor": "we didn't know that one",
+          "kind": "self_report",
+          "note_vi": "Thừa nhận trước đây chưa biết nguy cơ; nhận xét chung về AI không dùng để đánh giá người khác."
+        },
+        {
+          "unit": "DEP-R4-Q13",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "we didn't have time to investigate",
+          "kind": "self_report",
+          "note_vi": "Thiếu thời gian tìm hiểu khiến cảnh báo chưa được ưu tiên."
+        },
+        {
+          "unit": "DEP-R4-Q13",
+          "code": "EXTERNAL_PRESSURE",
+          "anchor": "people are talking so much about this thing",
+          "kind": "self_report",
+          "note_vi": "Thông tin người xung quanh gặp sự cố thúc đẩy xử lý ngay; ảnh hưởng xã hội không tự là gắn kết."
+        },
+        {
+          "unit": "DEP-R4-Q14",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "I may know that how to notice the pattern",
+          "kind": "self_report",
+          "note_vi": "Tự nhận từ góp mã nguồn mở đã biết nhận diện dấu hiệu thư viện được duy trì, liên quan sàng lọc rủi ro nhưng không phải kỹ năng kiểm thử bảo mật đo khách quan."
+        },
+        {
+          "unit": "DEP-R4-Q19",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "We don't have the dedicated team",
+          "kind": "self_report",
+          "note_vi": "Nhóm hiện tại thiếu đội chuyên trách; không mặc nhiên gán thiếu cảm giác gắn kết."
+        },
+        {
+          "unit": "DEP-R4-Q19",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "read the news and the report",
+          "kind": "self_report",
+          "note_vi": "Nhóm đọc tin và báo cáo để kiểm tra mức liên quan đến mã của mình."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R3-Q23",
+        "DEP-R4-Q8",
+        "DEP-R4-Q9",
+        "DEP-R4-Q11",
+        "DEP-R4-Q12",
+        "DEP-R4-Q13",
+        "DEP-R4-Q14",
+        "DEP-R4-Q15",
+        "DEP-R4-Q16",
+        "DEP-R4-Q17",
+        "DEP-R4-Q18",
+        "DEP-R4-Q19",
+        "DEP-R4-Q20"
+      ],
+      "reviewed_text_sha256": "3077d6684d8572dd41e531bbb2d05aaf286672325aa226c6e9b0829446dc0d07"
+    },
+    {
+      "batch": "batch_13.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 21 ô. Có R6 nêu rõ sự thích thú với vá lỗi và thói quen bảo mật từ nghề nghiệp. Tách chưa nghe thuật ngữ của R5 khỏi thiếu kỹ năng. Không suy ra động lực từ mọi thao tác cập nhật hay từ việc có công cụ.",
+      "evidence": [
+        {
+          "unit": "DEP-R4-Q21",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "they will share in the team as well",
+          "kind": "self_report",
+          "note_vi": "Thành viên chia sẻ thông tin bảo mật đọc được cho nhóm để điều tra."
+        },
+        {
+          "unit": "DEP-R4-Q21",
+          "code": "LEARNING_COLLAB",
+          "anchor": "we'll assign someone",
+          "kind": "self_report",
+          "note_vi": "Nhóm phân người nghiên cứu vấn đề bảo mật sau chia sẻ."
+        },
+        {
+          "unit": "DEP-R4-Q22",
+          "code": "COMPETENCE_GAP",
+          "anchor": "people that cannot interpret the results",
+          "kind": "self_report",
+          "note_vi": "Tự thuật nhóm thiếu kỹ năng chuyên môn để giải thích kết quả công cụ."
+        },
+        {
+          "unit": "DEP-R4-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "lost someone to do our work",
+          "kind": "self_report",
+          "note_vi": "Đánh đổi thời gian, nhân lực nghiên cứu bảo mật với công việc khác."
+        },
+        {
+          "unit": "DEP-R5-Q9",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "a team dedicated to like security",
+          "kind": "self_report",
+          "note_vi": "Nói không có đội chuyên trách; không xem đó là bằng chứng nhu cầu gắn kết bị cản trở."
+        },
+        {
+          "unit": "DEP-R5-Q10",
+          "code": "SECURITY_FAMILIARITY",
+          "anchor": "I'm aware of like SQL injection",
+          "kind": "self_report",
+          "note_vi": "Biết các ví dụ lỗ hổng phổ biến; không suy ra năng lực kiểm thử."
+        },
+        {
+          "unit": "DEP-R5-Q11",
+          "code": "SECURITY_UNFAMILIARITY",
+          "anchor": "I haven't heard about that one",
+          "kind": "self_report",
+          "note_vi": "Chưa nghe về tấn công chuỗi cung ứng; tách hiểu thuật ngữ khỏi kỹ năng thực hiện nhiệm vụ."
+        },
+        {
+          "unit": "DEP-R5-Q14",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "working on new features",
+          "kind": "self_report",
+          "note_vi": "Công việc tính năng khiến không dành thời gian theo dõi phụ thuộc."
+        },
+        {
+          "unit": "DEP-R5-Q16",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "It's quite easy",
+          "kind": "self_report",
+          "strength": "task_ease_proxy",
+          "note_vi": "Tự đánh giá đa số cập nhật dễ, đồng thời mô tả một lần phải sửa thủ công; chỉ báo gián tiếp, không xác nhận mọi thao tác đúng."
+        },
+        {
+          "unit": "DEP-R5-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "compatibility with other dependencies",
+          "kind": "self_report",
+          "note_vi": "Tương thích dây chuyền khiến khắc phục tốn tuần/tháng."
+        },
+        {
+          "unit": "DEP-R6-Q9",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "follow the communities",
+          "kind": "self_report",
+          "note_vi": "Theo dõi thông tin cộng đồng về lỗ hổng của framework."
+        },
+        {
+          "unit": "DEP-R6-Q10",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "I sort of do enjoy like patching up things",
+          "kind": "self_report",
+          "note_vi": "Nêu thích thú cá nhân khi vá và giữ hệ thống an toàn; không chỉ là yêu cầu công ty."
+        },
+        {
+          "unit": "DEP-R6-Q10",
+          "code": "AUTONOMY_SELF_INITIATED",
+          "anchor": "that role falls under me",
+          "kind": "self_report",
+          "note_vi": "Tự liên hệ việc mình nhận phần nâng cấp với sự thích thú bảo mật, chưa chứng minh mọi công việc hoàn toàn tự chọn."
+        },
+        {
+          "unit": "DEP-R6-Q10",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "habit that I picked up in my career",
+          "kind": "self_report",
+          "note_vi": "Tự thuật hình thành nhận thức/thói quen làm an toàn từ kinh nghiệm ngân hàng; không đo điểm kỹ năng."
+        },
+        {
+          "unit": "DEP-R6-Q11",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "keep up to date with with information",
+          "kind": "self_report",
+          "note_vi": "Theo dõi tấn công chuỗi cung ứng và thông tin cập nhật."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R4-Q21",
+        "DEP-R4-Q22",
+        "DEP-R4-Q23",
+        "DEP-R5-Q8",
+        "DEP-R5-Q9",
+        "DEP-R5-Q10",
+        "DEP-R5-Q11",
+        "DEP-R5-Q12",
+        "DEP-R5-Q13",
+        "DEP-R5-Q14",
+        "DEP-R5-Q15",
+        "DEP-R5-Q16",
+        "DEP-R5-Q17",
+        "DEP-R5-Q21",
+        "DEP-R5-Q22",
+        "DEP-R5-Q23",
+        "DEP-R6-Q8",
+        "DEP-R6-Q9",
+        "DEP-R6-Q10",
+        "DEP-R6-Q11",
+        "DEP-R6-Q13"
+      ],
+      "reviewed_text_sha256": "6e0fae95b6f58c1c00294ac63356d9419150949e4526c79a84af43f8bf435e64"
+    },
+    {
+      "batch": "batch_14.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 18 ô. Ghi cả trường hợp đánh giá thấp nguy cơ ở R6 và quan hệ tin người duy trì ở R7; không đổi niềm tin vào package thành cảm nhận năng lực hay cảm giác thuộc nhóm. Không suy ra quan hệ mô hình chỉ từ việc nhận vai trò bảo trì.",
+      "evidence": [
+        {
+          "unit": "DEP-R6-Q18",
+          "code": "COMPETENCE_GAP",
+          "anchor": "my experience there is very limited",
+          "kind": "self_report",
+          "note_vi": "Tự thuật hạn chế kinh nghiệm JavaScript và khó nâng cấp dự án."
+        },
+        {
+          "unit": "DEP-R6-Q20",
+          "code": "THREAT_PERCEPTION_LOW",
+          "anchor": "anyone has the time to attack any open source projects",
+          "kind": "self_report",
+          "note_vi": "Người nói cho rằng mã mở ít bị tấn công do miễn phí; giữ như quan điểm cần thảo luận, không xem không gặp sự cố là không có nguy cơ."
+        },
+        {
+          "unit": "DEP-R6-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "too many and too noisy",
+          "kind": "self_report",
+          "note_vi": "Cảnh báo nhiều/nhiễu khiến chuyển từ xử lý hằng ngày sang theo ưu tiên."
+        },
+        {
+          "unit": "DEP-R6-Q23",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "for me, it's I'm paranoid first",
+          "kind": "self_report",
+          "note_vi": "Nêu cách tiếp cận cá nhân chủ động thận trọng và bảo vệ hệ thống; chưa đo mức nội tâm hóa."
+        },
+        {
+          "unit": "DEP-R7-Q9",
+          "code": "LEARNING_COLLAB",
+          "anchor": "most of the discussion was inside this mailing list",
+          "kind": "self_report",
+          "note_vi": "Nhóm bảo mật trao đổi báo cáo/patch; hoạt động hợp tác không tự chứng minh cảm giác thuộc về tăng."
+        },
+        {
+          "unit": "DEP-R7-Q11",
+          "code": "SECURITY_FAMILIARITY",
+          "anchor": "I'm aware that that kind of things exist",
+          "kind": "self_report",
+          "note_vi": "Quen với tấn công và công cụ kiểm tra dependency; không phải bài thi năng lực."
+        },
+        {
+          "unit": "DEP-R7-Q12",
+          "code": "SOCIAL_TRUST",
+          "anchor": "personally knows a lot of maintainers",
+          "kind": "self_report",
+          "note_vi": "Quen người duy trì tạo tin cậy thư viện. Không có mô tả người đó hỗ trợ hay cảm giác thuộc nhóm, nên chưa gán relatedness."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R6-Q14",
+        "DEP-R6-Q15",
+        "DEP-R6-Q16",
+        "DEP-R6-Q17",
+        "DEP-R6-Q18",
+        "DEP-R6-Q19",
+        "DEP-R6-Q20",
+        "DEP-R6-Q21",
+        "DEP-R6-Q22",
+        "DEP-R6-Q23",
+        "DEP-R6-Q24",
+        "DEP-R7-Q8",
+        "DEP-R7-Q9",
+        "DEP-R7-Q10",
+        "DEP-R7-Q11",
+        "DEP-R7-Q12",
+        "DEP-R7-Q13",
+        "DEP-R7-Q14"
+      ],
+      "reviewed_text_sha256": "ee4f088d436de377a35976f2b4d86dbad2fcf336ed064e74608b1a99240830a7"
+    },
+    {
+      "batch": "batch_15.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 26 ô. Tình huống R7 liên hệ người duy trì là ý định giả định. Giữ riêng sở thích xây giải pháp an toàn và trách nhiệm theo playbook. Không ghép câu trả lời quá ngắn/thiếu ngữ cảnh với một nhãn mạnh.",
+      "evidence": [
+        {
+          "unit": "DEP-R7-Q18",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "because I'm an open source person",
+          "kind": "conditional_intention",
+          "note_vi": "Giá trị/vai trò cá nhân được nêu là lý do muốn giúp người duy trì xử lý phụ thuộc có lỗi; hành động chưa được quan sát."
+        },
+        {
+          "unit": "DEP-R7-Q18",
+          "code": "LEARNING_COLLAB",
+          "anchor": "try to help them to upgrade",
+          "kind": "conditional_intention",
+          "note_vi": "Ý định hợp tác tìm cách nâng cấp/loại thư viện lỗi."
+        },
+        {
+          "unit": "DEP-R7-Q18",
+          "code": "NARRATIVE_A_TO_R",
+          "anchor": "my first reaction will be to",
+          "kind": "conditional_intention",
+          "note_vi": "Mô tả giá trị nguồn mở dẫn đến ý định hợp tác bảo mật, không chứng minh gắn kết tâm lý đã tăng."
+        },
+        {
+          "unit": "DEP-R7-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "only a slogan and that's it",
+          "kind": "self_report",
+          "note_vi": "Mô tả CVE thiếu chi tiết khiến khó đánh giá có bị ảnh hưởng, không tự quy thành thiếu chuyên môn của cá nhân."
+        },
+        {
+          "unit": "DEP-R8-Q10",
+          "code": "COMPETENCE_GAP",
+          "anchor": "I don't know that much",
+          "kind": "self_report",
+          "note_vi": "Tự thuật hiểu biết về độ an toàn thư viện hạn chế, có người khác xử lý."
+        },
+        {
+          "unit": "DEP-R8-Q15",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "because of time",
+          "kind": "self_report",
+          "note_vi": "Áp lực thời gian khiến phụ thuộc vào AI hoặc thuê chuyên gia."
+        },
+        {
+          "unit": "DEP-R8-Q22",
+          "code": "COMPETENCE_GAP",
+          "anchor": "might not have like a full understanding",
+          "kind": "self_report",
+          "note_vi": "Nhóm thiếu hiểu biết sâu về mã và hạ tầng phụ thuộc."
+        },
+        {
+          "unit": "DEP-R8-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "delay some production features",
+          "kind": "self_report",
+          "note_vi": "Điều tra lỗi sâu tốn thời gian và trì hoãn tính năng."
+        },
+        {
+          "unit": "DEP-R8-Q24",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "even if it takes longer, but it's safe",
+          "kind": "conditional_intention",
+          "note_vi": "Nêu lựa chọn cá nhân ưu tiên an toàn lâu dài khi không tin thư viện; chưa khẳng định đã thực hiện ở mọi dự án."
+        },
+        {
+          "unit": "DEP-R9-Q9",
+          "code": "RELATEDNESS_SHARED_GOAL",
+          "anchor": "everyone is responsible for security",
+          "kind": "self_report",
+          "note_vi": "Mục tiêu và trách nhiệm bảo mật chung trong nhóm được nói rõ."
+        },
+        {
+          "unit": "DEP-R9-Q9",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "together with the infrastructure guys",
+          "kind": "self_report",
+          "note_vi": "Đã phối hợp với người phụ trách hạ tầng/kiến trúc để bảo vệ hệ thống; hỗ trợ công việc, chưa đo cảm giác thuộc về."
+        },
+        {
+          "unit": "DEP-R9-Q9",
+          "code": "LEARNING_COLLAB",
+          "anchor": "sometimes we heard we hold meetings",
+          "kind": "self_report",
+          "note_vi": "Họp phổ biến lỗ hổng và cách chuẩn bị cho mọi người."
+        },
+        {
+          "unit": "DEP-R9-Q9",
+          "code": "EXTERNAL_PRESSURE",
+          "anchor": "a playbook that we have that we have to follow",
+          "kind": "self_report",
+          "note_vi": "Có yêu cầu quy trình bên ngoài; không suy ra chỉ làm vì bị ép hay không có giá trị cá nhân."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R7-Q15",
+        "DEP-R7-Q16",
+        "DEP-R7-Q17",
+        "DEP-R7-Q18",
+        "DEP-R7-Q19",
+        "DEP-R7-Q20",
+        "DEP-R7-Q21",
+        "DEP-R7-Q22",
+        "DEP-R7-Q23",
+        "DEP-R8-Q8",
+        "DEP-R8-Q9",
+        "DEP-R8-Q10",
+        "DEP-R8-Q11",
+        "DEP-R8-Q12",
+        "DEP-R8-Q13",
+        "DEP-R8-Q14",
+        "DEP-R8-Q15",
+        "DEP-R8-Q16",
+        "DEP-R8-Q17",
+        "DEP-R8-Q18",
+        "DEP-R8-Q21",
+        "DEP-R8-Q22",
+        "DEP-R8-Q24",
+        "DEP-R9-Q8",
+        "DEP-R9-Q9",
+        "DEP-R9-Q11"
+      ],
+      "reviewed_text_sha256": "c5f989900c90aa828fe8a837f70246fcb43fef9280f1db43b444fa95ffa45baa"
+    },
+    {
+      "batch": "batch_16.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 12 ô. Không xem việc chưa biết chính sách ngoài vai trò là thiếu kỹ năng bảo mật. R9 mô tả đọc release note rồi bỏ dependency có lỗi; R10 mô tả cố chia sẻ tài liệu nhưng bị từ chối. Cơ chế tự thuật không có đối chứng hoặc đo nhu cầu.",
+      "evidence": [
+        {
+          "unit": "DEP-R9-Q12",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "I looked at the things that they were changing",
+          "kind": "self_report",
+          "note_vi": "Đọc thay đổi phiên bản để tìm thông tin lỗi bảo mật."
+        },
+        {
+          "unit": "DEP-R9-Q12",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "I realized there was some security issues",
+          "kind": "self_report",
+          "note_vi": "Tự thuật biết thêm lỗi ở phiên bản cũ, chưa phải năng lực kiểm thử đo khách quan."
+        },
+        {
+          "unit": "DEP-R9-Q12",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "I ended up opting for completely ditching",
+          "kind": "self_report",
+          "note_vi": "Kể lựa chọn thay phần phụ thuộc đang hoạt động nhưng có rủi ro; lý do lựa chọn là an toàn/độ tin cậy, chưa đo động lực tự chủ."
+        },
+        {
+          "unit": "DEP-R9-Q12",
+          "code": "NARRATIVE_C_TO_A",
+          "anchor": "that automatically meant the lower version",
+          "kind": "self_report",
+          "note_vi": "Câu chuyện biết lỗi rồi chọn phương án khác tương thích cơ chế nhận thức–ưu tiên bảo mật; không xác nhận C gây A."
+        },
+        {
+          "unit": "DEP-R9-Q13",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "new features, new bugs",
+          "kind": "self_report",
+          "note_vi": "Tính năng và gián đoạn khiến nợ kỹ thuật bảo mật bị để sau."
+        },
+        {
+          "unit": "DEP-R9-Q16",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "wait for my turn probably after a month",
+          "kind": "self_report",
+          "note_vi": "Lịch phát hành/kiểm thử làm chậm cập nhật, không phải chỉ do thái độ cá nhân."
+        },
+        {
+          "unit": "DEP-R9-Q19",
+          "code": "LEARNING_FORMAL",
+          "anchor": "studying for, for the OWASP exam",
+          "kind": "self_report",
+          "note_vi": "Đang học cho kỳ thi; không biết lý do chọn học nên không tự gán tự chủ."
+        },
+        {
+          "unit": "DEP-R9-Q19",
+          "code": "EXTERNAL_PRESSURE",
+          "anchor": "we've got to use",
+          "kind": "self_report",
+          "note_vi": "Theo lời người nói có yêu cầu tổ chức/chính phủ phải làm theo quy tắc; đây là lời tự thuật, không xác nhận tính pháp lý của yêu cầu."
+        },
+        {
+          "unit": "DEP-R9-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "so many dependencies per each and every microservice",
+          "kind": "self_report",
+          "note_vi": "Quy mô và tải công việc hạn chế theo dõi cập nhật."
+        },
+        {
+          "unit": "DEP-R10-Q8",
+          "code": "LEARNING_COLLAB",
+          "anchor": "I tried to contribute to their wiki",
+          "kind": "self_report",
+          "note_vi": "Đã thử chia sẻ tài liệu dependency/bảo mật với cộng đồng; chưa được chấp nhận."
+        },
+        {
+          "unit": "DEP-R10-Q8",
+          "code": "RELATEDNESS_BARRIER",
+          "anchor": "our wiki is not open for contribution",
+          "kind": "self_report",
+          "note_vi": "Đề nghị đóng góp thông tin bị từ chối do thiếu nhân lực; rào cản hỗ trợ/hợp tác chứ không phải điểm nhu cầu tâm lý."
+        },
+        {
+          "unit": "DEP-R10-Q8",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "it's a horrible thing",
+          "kind": "self_report",
+          "note_vi": "Thể hiện quan ngại an toàn con người/thiết bị trước nguy cơ hệ thống biểu diễn bị tấn công, trong câu chuyện thử góp tài liệu."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R9-Q12",
+        "DEP-R9-Q13",
+        "DEP-R9-Q14",
+        "DEP-R9-Q16",
+        "DEP-R9-Q17",
+        "DEP-R9-Q19",
+        "DEP-R9-Q20",
+        "DEP-R9-Q21",
+        "DEP-R9-Q22",
+        "DEP-R9-Q23",
+        "DEP-R10-Q8",
+        "DEP-R10-Q9"
+      ],
+      "reviewed_text_sha256": "79061df57b1936f58b5cad69794868a4d2c9d5e08986a859b95ce8842a00b1e0"
+    },
+    {
+      "batch": "batch_17.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 13 ô. Giữ ý kiến người nói về sản phẩm/công cụ như quan điểm, không xác nhận đúng/sai kỹ thuật. Nhiều lý do cá nhân và rào cản hợp tác; không gán lời kể về người khác thành nhu cầu của R10 hoặc kết luận tác động nhân quả.",
+      "evidence": [
+        {
+          "unit": "DEP-R10-Q11",
+          "code": "COMPETENCE_GAP",
+          "anchor": "I don't really have any idea to how to handle it",
+          "kind": "hypothetical",
+          "note_vi": "Không biết xử lý nếu xảy ra tấn công lớn trong tương lai; không tính là thiếu kỹ năng hiện tại đã quan sát."
+        },
+        {
+          "unit": "DEP-R10-Q13",
+          "code": "AUTONOMY_SELF_INITIATED",
+          "anchor": "I don't have a person saying don't change anything",
+          "kind": "self_report",
+          "note_vi": "Mô tả tự chọn theo dõi/cập nhật thường xuyên, không chờ bị yêu cầu; phạm vi là bảo trì an toàn."
+        },
+        {
+          "unit": "DEP-R10-Q15",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "I don't prefer to work on that project",
+          "kind": "conditional_intention",
+          "note_vi": "Sẽ tránh dự án lỗi thời do rủi ro bảo mật và chi phí xử lý; đây là lựa chọn có điều kiện, không phải hành vi đã xác nhận."
+        },
+        {
+          "unit": "DEP-R10-Q17",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "the time I have is limited",
+          "kind": "self_report",
+          "note_vi": "Thời gian duy trì hạn chế và thiếu lựa chọn thay thế khiến chưa xử lý được mọi rủi ro."
+        },
+        {
+          "unit": "DEP-R10-Q18",
+          "code": "RELATEDNESS_BARRIER",
+          "anchor": "they just don't listen",
+          "kind": "self_report",
+          "note_vi": "Người nói kể đề nghị cải thiện bảo mật/workflow từ ngoài bị nhóm từ chối, không suy ra động lực chắc chắn giảm."
+        },
+        {
+          "unit": "DEP-R10-Q18",
+          "code": "LEARNING_COLLAB",
+          "anchor": "if you try to recommend something",
+          "kind": "self_report",
+          "note_vi": "Mô tả đã thử trao đổi đề xuất kỹ thuật; không được tiếp nhận."
+        },
+        {
+          "unit": "DEP-R10-Q20",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "I try to stay preemptive",
+          "kind": "self_report",
+          "note_vi": "Nêu cách tiếp cận cá nhân chủ động để khi có lỗi có thể nâng cấp nhanh; không chứng minh tất cả hành vi tự chủ."
+        },
+        {
+          "unit": "DEP-R10-Q21",
+          "code": "LEARNING_COLLAB",
+          "anchor": "I create a PR, I ping developers",
+          "kind": "self_report",
+          "note_vi": "Đã tham gia xử lý và trao đổi với người duy trì về lỗi/phát hành."
+        },
+        {
+          "unit": "DEP-R10-Q21",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "in some projects they fix the issue",
+          "kind": "self_report",
+          "note_vi": "Có dự án đáp lại và sửa sau tương tác; hỗ trợ kỹ thuật, chưa là điểm gắn kết."
+        },
+        {
+          "unit": "DEP-R10-Q21",
+          "code": "RELATEDNESS_BARRIER",
+          "anchor": "I can't approach the maintainers",
+          "kind": "hypothetical",
+          "note_vi": "Mô tả tình huống không liên hệ được thì không tự sửa được; giữ riêng tính giả định."
+        },
+        {
+          "unit": "DEP-R10-Q22",
+          "code": "RELATEDNESS_BARRIER",
+          "anchor": "there's no one else to approve your PR",
+          "kind": "self_report",
+          "note_vi": "Làm một mình không có người duyệt bảo mật thứ hai; rào cản hỗ trợ cụ thể."
+        },
+        {
+          "unit": "DEP-R10-Q22",
+          "code": "COMPETENCE_GAP",
+          "anchor": "biggest challenge for me to understand which tool",
+          "kind": "self_report",
+          "note_vi": "Chưa rõ công cụ nào giải quyết nhu cầu nào và phù hợp với dự án; giới hạn hiểu biết cụ thể."
+        },
+        {
+          "unit": "DEP-R10-Q22",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "I tried a tool",
+          "kind": "self_report",
+          "note_vi": "Đang tìm hiểu và so sánh quy tắc/công cụ bảo mật; không tự suy ra năng lực đã tăng."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R10-Q10",
+        "DEP-R10-Q11",
+        "DEP-R10-Q13",
+        "DEP-R10-Q14",
+        "DEP-R10-Q15",
+        "DEP-R10-Q16",
+        "DEP-R10-Q17",
+        "DEP-R10-Q18",
+        "DEP-R10-Q20",
+        "DEP-R10-Q21",
+        "DEP-R10-Q22",
+        "DEP-R10-Q23",
+        "DEP-R11-Q8"
+      ],
+      "reviewed_text_sha256": "679d0c9998f17dddf39b152ef2131c1533f6a5c763124fa7df7bb30ee1529e99"
+    },
+    {
+      "batch": "batch_18.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 17 ô. Giữ cả ít quan tâm dự án, cập nhật bắt buộc và thông tin kỹ thuật tự thuật có thể chưa chính xác. Không xem đọc tài liệu hay có lớp đào tạo là năng lực đã tăng nếu người nói không nêu thay đổi.",
+      "evidence": [
+        {
+          "unit": "DEP-R11-Q11",
+          "code": "COMPETENCE_GAP",
+          "anchor": "I wouldn't know how it actually goes",
+          "kind": "self_report",
+          "note_vi": "Biết tên nhưng chưa hiểu rõ diễn tiến tấn công chuỗi cung ứng."
+        },
+        {
+          "unit": "DEP-R11-Q11",
+          "code": "LEARNING_FORMAL",
+          "anchor": "there's trainings that they have",
+          "kind": "organizational_report",
+          "note_vi": "Theo lời người tham gia công ty có đào tạo; không xác nhận người đó hoàn tất khóa hoặc học hiệu quả."
+        },
+        {
+          "unit": "DEP-R11-Q13",
+          "code": "EXTERNAL_PRESSURE",
+          "anchor": "that's usually a forced update",
+          "kind": "self_report",
+          "note_vi": "Cập nhật do cảnh báo/yêu cầu triển khai, không tự suy ra mọi động lực chỉ là bị ép."
+        },
+        {
+          "unit": "DEP-R11-Q14",
+          "code": "LOW_PROJECT_COMMITMENT",
+          "anchor": "I don't care about the project anymore",
+          "kind": "self_report",
+          "note_vi": "Tự thuật có lúc bỏ cảnh báo vì không còn quan tâm dự án; không xem đó là thiếu tự chủ trong mọi bối cảnh."
+        },
+        {
+          "unit": "DEP-R11-Q14",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "I'll be busy",
+          "kind": "self_report",
+          "note_vi": "Bận công việc cũng khiến bỏ cảnh báo, giữ riêng với thái độ."
+        },
+        {
+          "unit": "DEP-R11-Q17",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "watching a documentary recently",
+          "kind": "self_report",
+          "note_vi": "Đã xem tài liệu về tấn công; mô tả kỹ thuật vẫn là lời người tham gia, không bảo đảm mọi chi tiết chính xác."
+        },
+        {
+          "unit": "DEP-R11-Q21",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "good communication between the security team",
+          "kind": "self_report",
+          "note_vi": "Giao tiếp thực tế giúp nhóm phát triển biết tình trạng bảo mật."
+        },
+        {
+          "unit": "DEP-R11-Q21",
+          "code": "LEARNING_COLLAB",
+          "anchor": "in knowing or keeping up to date",
+          "kind": "self_report",
+          "note_vi": "Trao đổi giữa hai nhóm giúp cập nhật thông tin, không tự xác nhận tự chủ tăng."
+        },
+        {
+          "unit": "DEP-R12-Q9",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "hear what they are talking about",
+          "kind": "self_report",
+          "note_vi": "Theo dõi trao đổi/cập nhật của hệ sinh thái để hiểu thay đổi; chưa xác nhận tham dự đào tạo chính quy."
+        },
+        {
+          "unit": "DEP-R12-Q9",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "it becomes a job on its own",
+          "kind": "self_report",
+          "note_vi": "Kiểm tra toàn mã thư viện tốn nguồn lực lớn."
+        },
+        {
+          "unit": "DEP-R12-Q10",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "with experience, we've also adopted a culture",
+          "kind": "self_report",
+          "note_vi": "Tự thuật học từ kinh nghiệm và biết thêm rủi ro phụ thuộc; không đo kỹ năng."
+        },
+        {
+          "unit": "DEP-R12-Q10",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "minimize unnecessary, you know, damage control",
+          "kind": "self_report",
+          "note_vi": "Nêu mục đích giảm rủi ro/thiệt hại cho lựa chọn phụ thuộc thận trọng hơn; chỉ là diễn giải giá trị công việc."
+        },
+        {
+          "unit": "DEP-R12-Q10",
+          "code": "NARRATIVE_C_TO_A",
+          "anchor": "So because of that",
+          "kind": "self_report",
+          "note_vi": "Nhận ra nguy cơ rồi giảm hứng thú dùng package ngoài; câu chuyện phù hợp một phần cơ chế, không đo chiều C gây A."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R11-Q9",
+        "DEP-R11-Q10",
+        "DEP-R11-Q11",
+        "DEP-R11-Q12",
+        "DEP-R11-Q13",
+        "DEP-R11-Q14",
+        "DEP-R11-Q15",
+        "DEP-R11-Q16",
+        "DEP-R11-Q17",
+        "DEP-R11-Q18",
+        "DEP-R11-Q19",
+        "DEP-R11-Q21",
+        "DEP-R11-Q22",
+        "DEP-R11-Q23",
+        "DEP-R12-Q8",
+        "DEP-R12-Q9",
+        "DEP-R12-Q10"
+      ],
+      "reviewed_text_sha256": "b61aa722f6613d66e729b97b303c25fd911a8ec2e2c1fb0cb7186c4d341f6bd4"
+    },
+    {
+      "batch": "batch_19.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc toàn bộ 9 ô dài. Đoạn R12 về chính trị/xác minh danh tính được để ngoài đánh giá động lực bảo mật khi lập trình; không coi mong muốn tự quyết nói chung là autonomy bảo mật. Những quan điểm pháp lý/chính trị là lời người tham gia, không phải thông tin đã xác minh.",
+      "evidence": [
+        {
+          "unit": "DEP-R12-Q11",
+          "code": "EXTERNAL_PRESSURE",
+          "anchor": "we are forced to keep track",
+          "kind": "self_report",
+          "note_vi": "Giữ khách hàng và danh tiếng là sức ép theo dõi package được người nói nêu ra."
+        },
+        {
+          "unit": "DEP-R12-Q17",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "very close deadline",
+          "kind": "self_report",
+          "note_vi": "Nguồn lực và deadline hạn chế việc nhận bảo trì thêm package."
+        },
+        {
+          "unit": "DEP-R12-Q20",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "internal team of the bank",
+          "kind": "self_report",
+          "note_vi": "Nhóm nội bộ đối tác cùng xử lý/hiểu sự cố, giúp phân định nguyên nhân; không đo cảm giác thuộc nhóm."
+        },
+        {
+          "unit": "DEP-R12-Q20",
+          "code": "EXTERNAL_PRESSURE",
+          "anchor": "legal issues with the bank",
+          "kind": "self_report",
+          "note_vi": "Tự thuật hậu quả pháp lý/kinh doanh sau sự cố; không xác nhận bản chất pháp lý cụ thể hoặc gán thành giá trị nội tại."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R12-Q11",
+        "DEP-R12-Q12",
+        "DEP-R12-Q13",
+        "DEP-R12-Q14",
+        "DEP-R12-Q15",
+        "DEP-R12-Q16",
+        "DEP-R12-Q17",
+        "DEP-R12-Q19",
+        "DEP-R12-Q20"
+      ],
+      "reviewed_text_sha256": "754c52f3ac8145d045af0fc8832849602d8935831e6f771269d032a97895f3f3"
+    },
+    {
+      "batch": "batch_20.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 14 ô. R12 nói vượt khả năng ở Q22 về tính năng phần mềm nói chung nên không gán thiếu năng lực bảo mật. R13 có thay đổi cách kiểm tra sau biết nguy cơ nhưng không suy ra mọi hành vi phòng ngừa là động lực tự chủ.",
+      "evidence": [
+        {
+          "unit": "DEP-R12-Q21",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "some of that I can just pinpoint",
+          "kind": "self_report",
+          "note_vi": "Tự nhận có thể xác định một số lỗi từ mã/log; không kiểm tra đúng/sai hoặc độ bao phủ kỹ năng."
+        },
+        {
+          "unit": "DEP-R13-Q10",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "someone just shared",
+          "kind": "self_report",
+          "note_vi": "Nhận được thông tin tấn công từ người khác; hỗ trợ thông tin, chưa là gắn kết tâm lý đã đo."
+        },
+        {
+          "unit": "DEP-R13-Q10",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "since I've become aware of these attacks",
+          "kind": "self_report",
+          "note_vi": "Tự thuật nhận thức mới về cần kiểm tra phiên bản và tên thư viện."
+        },
+        {
+          "unit": "DEP-R13-Q14",
+          "code": "SECURITY_UNFAMILIARITY",
+          "anchor": "I've never really considered that",
+          "kind": "self_report",
+          "note_vi": "Trước đây chưa nghĩ tới tình huống thư viện bị bỏ duy trì; không quy thành thiếu toàn bộ kỹ năng."
+        },
+        {
+          "unit": "DEP-R13-Q19",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "Now I always try to check the name",
+          "kind": "self_report",
+          "note_vi": "Mô tả nhận thức/cách kiểm tra đã thay đổi sau thời gian đầu dùng AI, chưa xác nhận hiệu quả thực tế."
+        },
+        {
+          "unit": "DEP-R13-Q19",
+          "code": "EXTERNAL_PRESSURE",
+          "anchor": "it had to have The minimum number of downloads",
+          "kind": "self_report",
+          "note_vi": "Kể tiêu chí lựa chọn package do nơi làm trước yêu cầu; không phải bằng chứng mất tự chủ."
+        },
+        {
+          "unit": "DEP-R13-Q21",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "everybody else has to reinstall everything",
+          "kind": "self_report",
+          "note_vi": "Tái cài đặt cho mọi người làm việc cập nhật bất tiện."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R12-Q21",
+        "DEP-R12-Q22",
+        "DEP-R12-Q23",
+        "DEP-R13-Q8",
+        "DEP-R13-Q10",
+        "DEP-R13-Q13",
+        "DEP-R13-Q14",
+        "DEP-R13-Q15",
+        "DEP-R13-Q16",
+        "DEP-R13-Q17",
+        "DEP-R13-Q18",
+        "DEP-R13-Q19",
+        "DEP-R13-Q20",
+        "DEP-R13-Q21"
+      ],
+      "reviewed_text_sha256": "bfe6c05f1b3b826a5fb72cae04d10ba6ddb20406e608a8be92960b5610909783"
+    },
+    {
+      "batch": "batch_21.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 13 ô. Phần lớn là quy trình và khuyến nghị công cụ; không ép chúng thành đủ ba nhu cầu. Dễ cập nhật là một đại diện về nhiệm vụ, chưa phải thang cảm nhận năng lực. Lời AI/an ninh mạng là ý kiến người tham gia.",
+      "evidence": [
+        {
+          "unit": "DEP-R13-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "different versions of things installed",
+          "kind": "self_report",
+          "note_vi": "Sai khác phiên bản giữa máy gây vấn đề, kể cả không biên dịch được."
+        },
+        {
+          "unit": "DEP-R14-Q12",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "not actually affecting my users",
+          "kind": "self_report",
+          "note_vi": "Nêu việc cần bảo đảm người dùng không bị ảnh hưởng trong lúc chờ bản sửa; lý do coi trọng bảo vệ người dùng, chưa đo mức tự chủ."
+        },
+        {
+          "unit": "DEP-R14-Q12",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "there is no update",
+          "kind": "self_report",
+          "note_vi": "Thiếu bản vá từ người duy trì khiến phải chờ hoặc đổi thư viện."
+        },
+        {
+          "unit": "DEP-R14-Q16",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "it's very easy when you update",
+          "kind": "self_report",
+          "strength": "task_ease_proxy",
+          "note_vi": "Tự nhận nhiệm vụ cập nhật thường dễ do tự động hóa; đây là chỉ báo gián tiếp về trải nghiệm nhiệm vụ, không đồng nhất năng lực tâm lý."
+        },
+        {
+          "unit": "DEP-R14-Q17",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "compatibility of this dependence",
+          "kind": "self_report",
+          "note_vi": "Tương thích và phần bị bỏ duy trì gây trở ngại bảo trì."
+        },
+        {
+          "unit": "DEP-R14-Q21",
+          "code": "LEARNING_COLLAB",
+          "anchor": "discuss this with my colleagues",
+          "kind": "self_report",
+          "note_vi": "Đã trao đổi với đồng nghiệp về rủi ro bảo mật khi sản xuất nhanh bằng AI; không tự chứng minh cảm giác gắn kết tăng."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R13-Q22",
+        "DEP-R13-Q23",
+        "DEP-R14-Q8",
+        "DEP-R14-Q9",
+        "DEP-R14-Q10",
+        "DEP-R14-Q11",
+        "DEP-R14-Q12",
+        "DEP-R14-Q13",
+        "DEP-R14-Q16",
+        "DEP-R14-Q17",
+        "DEP-R14-Q19",
+        "DEP-R14-Q20",
+        "DEP-R14-Q21"
+      ],
+      "reviewed_text_sha256": "2cffdb8b38d044c8bd8e2dc3ddad8684765270d74bbedd40aee34dd050baa476"
+    },
+    {
+      "batch": "batch_22.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc tất cả 68 ô, kể cả câu rất ngắn/No. Câu trả lời dạng danh sách là văn bản tác giả cung cấp, chưa được xem là transcript nguyên văn. Không dùng điểm tự đánh giá nhận thức 6/10 làm thang năng lực được xác nhận. Không gán chữ None/No thiếu ngữ cảnh thành không có nhu cầu.",
+      "evidence": [
+        {
+          "unit": "DEP-R14-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "you don't have access",
+          "kind": "self_report",
+          "note_vi": "Hết hợp đồng mất quyền sửa dự án, dù còn nhận cảnh báo."
+        },
+        {
+          "unit": "DEP-R14-Q23",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "it's very easy to manage",
+          "kind": "self_report",
+          "strength": "task_ease_proxy",
+          "note_vi": "Đánh giá nhiệm vụ quản lý dễ hơn nhờ Dependabot; chỉ báo gián tiếp, không phải điểm năng lực."
+        },
+        {
+          "unit": "DEP-R15-Q14",
+          "code": "LEARNING_COLLAB",
+          "anchor": "technical meetings",
+          "kind": "self_report",
+          "note_vi": "Họp kỹ thuật giúp cập nhật nhận thức về dependencies; không tự gán cảm giác thuộc về."
+        },
+        {
+          "unit": "DEP-R15-Q15",
+          "code": "COMPETENCE_GAP",
+          "anchor": "skillset constraints",
+          "kind": "self_report",
+          "note_vi": "Nhóm duy trì tự thuật có giới hạn kỹ năng khi cập nhật; chỉ trong nhiệm vụ được nêu."
+        },
+        {
+          "unit": "DEP-R15-Q15",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "time or skillset constraints",
+          "kind": "self_report",
+          "note_vi": "Nguồn lực thời gian cũng giới hạn việc vá."
+        },
+        {
+          "unit": "DEP-R15-Q18",
+          "code": "COMPETENCE_GAP",
+          "anchor": "skills you may not have",
+          "kind": "hypothetical",
+          "note_vi": "Thiếu kỹ năng khi bảo trì ngoài hệ sinh thái là khả năng giả định, chưa phải thực trạng đã quan sát."
+        },
+        {
+          "unit": "DEP-R15-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "time and knowledge",
+          "kind": "self_report",
+          "note_vi": "Nêu nguồn lực tập thể; không tạo điểm năng lực từng người."
+        },
+        {
+          "unit": "DEP-R16-Q11",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "That is why I try to keep dependencies up to date",
+          "kind": "self_report",
+          "note_vi": "Tự nêu nhận thức hậu quả tấn công làm lý do muốn giữ thư viện cập nhật; không đo thang tự chủ."
+        },
+        {
+          "unit": "DEP-R16-Q12",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "other developers using the dependency",
+          "kind": "self_report",
+          "note_vi": "Có dựa vào các lập trình viên khác về thông tin vấn đề; hỗ trợ thông tin, chưa chứng minh cảm giác thuộc về tăng."
+        },
+        {
+          "unit": "DEP-R16-Q18",
+          "code": "COMPETENCE_GAP",
+          "anchor": "little to no knowledge about the other framework",
+          "kind": "hypothetical",
+          "note_vi": "Dự đoán khó khăn nếu không biết framework khác, không áp thành năng lực hiện tại."
+        },
+        {
+          "unit": "DEP-R16-Q19",
+          "code": "LEARNING_COLLAB",
+          "anchor": "follow-up on Rails center conversations",
+          "kind": "self_report",
+          "note_vi": "Theo dõi trao đổi cộng đồng liên quan bảo trì/bảo mật."
+        },
+        {
+          "unit": "DEP-R16-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "not compatible with my current project",
+          "kind": "self_report",
+          "note_vi": "Tương thích ngăn cập nhật."
+        },
+        {
+          "unit": "DEP-R17-Q10",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "Therefore, I make efforts",
+          "kind": "self_report",
+          "note_vi": "Nêu hậu quả bảo mật làm lý do cá nhân giảm/cập nhật dependencies; là lý do tự thuật, chưa là tự chủ đã đo."
+        },
+        {
+          "unit": "DEP-R17-Q18",
+          "code": "COMPETENCE_GAP",
+          "anchor": "Limited familiarity with tools and practices",
+          "kind": "general_view",
+          "note_vi": "Mô tả khó khăn ngoài hệ sinh thái dạng khái quát, giữ ngoài phần chỉ trải nghiệm cụ thể."
+        },
+        {
+          "unit": "DEP-R17-Q21",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "Active open-source communities",
+          "kind": "general_view",
+          "note_vi": "Nêu cộng đồng là yếu tố hữu ích, không kể một hỗ trợ cá nhân cụ thể."
+        },
+        {
+          "unit": "DEP-R17-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "Time constraints",
+          "kind": "general_view",
+          "note_vi": "Danh sách rào cản chung về bảo trì/thời gian/tương thích."
+        },
+        {
+          "unit": "DEP-R18-Q11",
+          "code": "SECURITY_UNFAMILIARITY",
+          "anchor": "at best a vague awareness",
+          "kind": "self_report",
+          "note_vi": "Tự nhận chỉ biết mơ hồ về tấn công chuỗi cung ứng, không suy ra mọi kỹ năng thiếu."
+        },
+        {
+          "unit": "DEP-R18-Q14",
+          "code": "COMPETENCE_GAP",
+          "anchor": "do not have much experience with security issues",
+          "kind": "self_report",
+          "note_vi": "Tự thuật ít kinh nghiệm bảo mật."
+        },
+        {
+          "unit": "DEP-R18-Q14",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "trust the Django contributors and maintainers who I work with",
+          "kind": "self_report",
+          "note_vi": "Dựa vào chuyên gia cùng làm để theo dõi CVE, hơn là chỉ quen tên người duy trì; hỗ trợ thực hành, chưa đo gắn kết tâm lý."
+        },
+        {
+          "unit": "DEP-R18-Q18",
+          "code": "COMPETENCE_GAP",
+          "anchor": "libraries that I do not understand or could not contribute to",
+          "kind": "self_report",
+          "note_vi": "Nêu giới hạn hiểu và đóng góp thư viện nên tránh dùng; không quy thành không biết bảo mật nói chung."
+        },
+        {
+          "unit": "DEP-R18-Q21",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "Being part of the contributing community",
+          "kind": "self_report",
+          "note_vi": "Trực tiếp nêu việc thuộc cộng đồng đóng góp giúp xử lý vấn đề; vẫn là câu trả lời ngắn, chưa phải thang đo."
+        },
+        {
+          "unit": "DEP-R18-Q22",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "familiarising oneself with the newer dependency",
+          "kind": "self_report",
+          "note_vi": "Tự thuật phải tìm hiểu phụ thuộc mới khi chuyển đổi."
+        },
+        {
+          "unit": "DEP-R18-Q22",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "migrating is expensive",
+          "kind": "self_report",
+          "note_vi": "Chi phí di chuyển/viết lại/kiểm thử làm hạn chế phương án bảo mật."
+        },
+        {
+          "unit": "DEP-R18-Q24",
+          "code": "RELATEDNESS_SHARED_GOAL",
+          "anchor": "the more people contribute to open source",
+          "kind": "proposed_support",
+          "note_vi": "Đề nghị cùng đóng góp để giảm lỗ hổng; không xem là thay đổi gắn kết đã xảy ra."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R14-Q22",
+        "DEP-R14-Q23",
+        "DEP-R14-Q24",
+        "DEP-R15-Q8",
+        "DEP-R15-Q9",
+        "DEP-R15-Q10",
+        "DEP-R15-Q11",
+        "DEP-R15-Q12",
+        "DEP-R15-Q13",
+        "DEP-R15-Q14",
+        "DEP-R15-Q15",
+        "DEP-R15-Q16",
+        "DEP-R15-Q17",
+        "DEP-R15-Q18",
+        "DEP-R15-Q19",
+        "DEP-R15-Q20",
+        "DEP-R15-Q21",
+        "DEP-R15-Q22",
+        "DEP-R15-Q23",
+        "DEP-R16-Q8",
+        "DEP-R16-Q9",
+        "DEP-R16-Q10",
+        "DEP-R16-Q11",
+        "DEP-R16-Q12",
+        "DEP-R16-Q13",
+        "DEP-R16-Q14",
+        "DEP-R16-Q15",
+        "DEP-R16-Q16",
+        "DEP-R16-Q17",
+        "DEP-R16-Q18",
+        "DEP-R16-Q19",
+        "DEP-R16-Q20",
+        "DEP-R16-Q21",
+        "DEP-R16-Q22",
+        "DEP-R16-Q23",
+        "DEP-R17-Q8",
+        "DEP-R17-Q9",
+        "DEP-R17-Q10",
+        "DEP-R17-Q11",
+        "DEP-R17-Q12",
+        "DEP-R17-Q13",
+        "DEP-R17-Q14",
+        "DEP-R17-Q15",
+        "DEP-R17-Q16",
+        "DEP-R17-Q17",
+        "DEP-R17-Q18",
+        "DEP-R17-Q19",
+        "DEP-R17-Q20",
+        "DEP-R17-Q21",
+        "DEP-R17-Q22",
+        "DEP-R17-Q23",
+        "DEP-R17-Q24",
+        "DEP-R18-Q8",
+        "DEP-R18-Q9",
+        "DEP-R18-Q10",
+        "DEP-R18-Q11",
+        "DEP-R18-Q14",
+        "DEP-R18-Q15",
+        "DEP-R18-Q16",
+        "DEP-R18-Q17",
+        "DEP-R18-Q18",
+        "DEP-R18-Q19",
+        "DEP-R18-Q20",
+        "DEP-R18-Q21",
+        "DEP-R18-Q22",
+        "DEP-R18-Q23",
+        "DEP-R18-Q24",
+        "DEP-R19-Q8"
+      ],
+      "reviewed_text_sha256": "f29d2806d202c9a4c43d213b9536e829a751903804ac7d74cf83ee1b8b476096"
+    },
+    {
+      "batch": "batch_23.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 21 ô. R19 có lời kể rõ hơn về kiến thức tăng, thận trọng hơn và tìm hiểu thêm để bảo vệ cả máy cá nhân. Đây là minh họa chuỗi cơ chế tự thuật, chưa phải kiểm chứng quan hệ nhân quả. R20 chưa làm dự án tấn công chuỗi cung ứng không mặc nhiên là không biết bảo mật.",
+      "evidence": [
+        {
+          "unit": "DEP-R19-Q9",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "client credentials being leaked",
+          "kind": "self_report",
+          "note_vi": "Nêu mối quan tâm cá nhân tránh lộ thông tin đăng nhập khách hàng."
+        },
+        {
+          "unit": "DEP-R19-Q9",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "I came across that issue on Twitter",
+          "kind": "self_report",
+          "note_vi": "Đọc thông tin sự cố rồi kiểm tra phiên bản đang dùng; không xác nhận mọi chi tiết sự cố được kể."
+        },
+        {
+          "unit": "DEP-R19-Q10",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "do a little bit of research",
+          "kind": "self_report",
+          "note_vi": "Tự tìm hiểu thêm khi gặp package mới, không chỉ cài cho chạy."
+        },
+        {
+          "unit": "DEP-R19-Q11",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "my knowledge, it has grown a bit",
+          "kind": "self_report",
+          "note_vi": "Tự thuật hiểu biết tăng sau các vụ tấn công; chưa kiểm tra kỹ năng."
+        },
+        {
+          "unit": "DEP-R19-Q11",
+          "code": "AUTONOMY_VALUE",
+          "anchor": "It's also about the stuff that's on my machine",
+          "kind": "self_report",
+          "note_vi": "Coi trọng cả an toàn máy cá nhân, ngoài yêu cầu dự án khách hàng."
+        },
+        {
+          "unit": "DEP-R19-Q11",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "I have to research",
+          "kind": "self_report",
+          "note_vi": "Kể việc tìm hiểu và chọn phiên bản có thời gian theo dõi sau khi nhận ra rủi ro."
+        },
+        {
+          "unit": "DEP-R19-Q11",
+          "code": "NARRATIVE_C_TO_A",
+          "anchor": "my knowledge is now a bit better and now I need to be careful",
+          "kind": "self_report",
+          "note_vi": "Người nói liên hệ hiểu thêm với thận trọng/cam kết bảo vệ tài sản của mình; không có thang C/A hoặc đối chứng."
+        },
+        {
+          "unit": "DEP-R19-Q11",
+          "code": "NARRATIVE_A_TO_C",
+          "anchor": "it now comes down to I have to research",
+          "kind": "self_report",
+          "note_vi": "Quan tâm an toàn được kể dẫn tới tìm hiểu thêm; chưa đo tăng năng lực ở thời điểm sau."
+        },
+        {
+          "unit": "DEP-R19-Q14",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "I might not get time",
+          "kind": "self_report",
+          "note_vi": "Thiếu thời gian theo dõi phụ thuộc gián tiếp."
+        },
+        {
+          "unit": "DEP-R19-Q19",
+          "code": "SECURITY_UNFAMILIARITY",
+          "anchor": "It's something that you have mentioned to me",
+          "kind": "self_report",
+          "note_vi": "Chưa có kinh nghiệm thực hành giảm rủi ro đang được hỏi; không tự suy ra toàn bộ năng lực thấp."
+        },
+        {
+          "unit": "DEP-R20-Q9",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "We just know how to integrate that with your code",
+          "kind": "self_report",
+          "strength": "task_ability_proxy",
+          "note_vi": "Tự nhận biết tích hợp thư viện, gồm thư viện xác thực; không tương đương khả năng kiểm thử bảo mật toàn diện."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R19-Q9",
+        "DEP-R19-Q10",
+        "DEP-R19-Q11",
+        "DEP-R19-Q12",
+        "DEP-R19-Q13",
+        "DEP-R19-Q14",
+        "DEP-R19-Q15",
+        "DEP-R19-Q16",
+        "DEP-R19-Q17",
+        "DEP-R19-Q18",
+        "DEP-R19-Q19",
+        "DEP-R19-Q20",
+        "DEP-R19-Q21",
+        "DEP-R19-Q22",
+        "DEP-R19-Q23",
+        "DEP-R20-Q8",
+        "DEP-R20-Q9",
+        "DEP-R20-Q10",
+        "DEP-R20-Q11",
+        "DEP-R20-Q12",
+        "DEP-R20-Q14"
+      ],
+      "reviewed_text_sha256": "bc5b096f1f7a13ff3896f3b130f588269480b8d91ea3a9fb65b2e0e6ab775fdb"
+    },
+    {
+      "batch": "batch_24.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 15 đơn vị, hoàn tất toàn bộ 296 ô bảo mật. R21 tìm hiểu để chuẩn bị phỏng vấn là ảnh hưởng của chính việc tham gia nghiên cứu, không coi như tự chủ đã có trước. Bắt đầu IaC, không dùng câu hỏi kiến trúc chung làm điểm năng lực bảo mật.",
+      "evidence": [
+        {
+          "unit": "DEP-R20-Q18",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "they don't have any customer deliverables",
+          "kind": "general_view",
+          "note_vi": "Nguồn lực, ưu tiên khách hàng và thời gian rảnh quyết định có chuyển thư viện được không."
+        },
+        {
+          "unit": "DEP-R20-Q21",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "many tutorials, blog posts",
+          "kind": "general_view",
+          "note_vi": "Nêu tài liệu hướng dẫn như nguồn hỗ trợ, chưa mô tả một kết quả học cụ thể."
+        },
+        {
+          "unit": "DEP-R20-Q23",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "get knowledge of that particular list first",
+          "kind": "proposed_support",
+          "note_vi": "Khuyên tìm hiểu hướng dẫn bảo mật; không phải một khóa học đã thực hiện."
+        },
+        {
+          "unit": "DEP-R21-Q11",
+          "code": "SECURITY_UNFAMILIARITY",
+          "anchor": "I wasn't aware of that",
+          "kind": "self_report",
+          "note_vi": "Trước đây chưa biết tấn công đang hỏi; không quy mọi kỹ năng thành thiếu."
+        },
+        {
+          "unit": "DEP-R21-Q11",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "preparing for this interview",
+          "kind": "self_report",
+          "note_vi": "Đã đọc để chuẩn bị chính phỏng vấn này; có khả năng phản ứng với nghiên cứu, không coi là hành vi nền độc lập."
+        },
+        {
+          "unit": "DEP-R21-Q12",
+          "code": "COMPETENCE_GAP",
+          "anchor": "I don't think I have a way of identifying that",
+          "kind": "self_report",
+          "note_vi": "Tự thuật chưa biết cách xác định lỗ hổng dependency ở phần được hỏi; đồng đội có thể phụ trách phần đó."
+        },
+        {
+          "unit": "DEP-R21-Q19",
+          "code": "SECURITY_UNFAMILIARITY",
+          "anchor": "never heard of vulnerabilities coming from dependencies",
+          "kind": "self_report",
+          "note_vi": "Chưa quen loại rủi ro dependency, dù biết npm audit ở công việc khác."
+        },
+        {
+          "unit": "DEP-R21-Q19",
+          "code": "COMPETENCE_GAP",
+          "anchor": "But for Java, I don't know",
+          "kind": "self_report",
+          "note_vi": "Nêu chưa biết thực hành kiểm tra tương ứng trong Java, không phải không biết bảo mật ứng dụng."
+        },
+        {
+          "unit": "DEP-R21-Q24",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "after I'm done with my exam",
+          "kind": "conditional_intention",
+          "note_vi": "Có ý định tìm hiểu công cụ sau kỳ thi, chưa coi là học đã xong."
+        },
+        {
+          "unit": "DEP-R21-Q24",
+          "code": "EXTERNAL_PRESSURE",
+          "anchor": "It's not negotiable",
+          "kind": "conditional_intention",
+          "note_vi": "Xem việc phải học để dùng trong nghề là yêu cầu; không tự suy ra chỉ bị ép hoặc không có hứng thú."
+        },
+        {
+          "unit": "IAC1-P02",
+          "code": "COMPETENCE_GAP",
+          "anchor": "I don't know how to deal with",
+          "kind": "self_report",
+          "note_vi": "Không biết xử lý một số quy tắc SaaS/PaaS, khác với câu tự đánh giá kiến trúc chung."
+        }
+      ],
+      "reviewed_units": [
+        "DEP-R20-Q18",
+        "DEP-R20-Q21",
+        "DEP-R20-Q22",
+        "DEP-R20-Q23",
+        "DEP-R21-Q8",
+        "DEP-R21-Q10",
+        "DEP-R21-Q11",
+        "DEP-R21-Q12",
+        "DEP-R21-Q14",
+        "DEP-R21-Q15",
+        "DEP-R21-Q18",
+        "DEP-R21-Q19",
+        "DEP-R21-Q24",
+        "IAC1-P01",
+        "IAC1-P02"
+      ],
+      "reviewed_text_sha256": "9455560e225128a1d8f64c8cdd6fa27a652e5cdca37c06222047062d2c913d9b"
+    },
+    {
+      "batch": "batch_25.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 6 trang IaC. Các câu về dựng kiến trúc, tính mới và thích giao diện không phải tự chủ bảo mật. Yêu cầu cộng đồng có plugin là đề xuất nguồn lực, chưa là cảm giác được hỗ trợ đã trải nghiệm.",
+      "unit_notes": {
+        "IAC1-P03": "Mô tả quy trình sửa tuân thủ chỉ làm đại diện về khả năng thực hiện nhiệm vụ, không đo nhu cầu tâm lý.",
+        "IAC1-P04": "Chấp nhận công cụ có điều kiện và đánh giá tính mới; không suy ra tự chủ hay năng lực bảo mật từ mức thích công cụ.",
+        "IAC2-P02": "Thích as-code hơn UI là sở thích thao tác, không phải tự nguyện coi trọng bảo mật."
+      },
+      "evidence": [
+        {
+          "unit": "IAC1-P03",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "we create an issue and, um, and fix it",
+          "kind": "self_report",
+          "strength": "task_ability_proxy",
+          "note_vi": "Tự thuật có quy trình sửa tuân thủ bằng cấu hình/triển khai; đại diện khả năng thực hiện nhiệm vụ, không đo cảm nhận năng lực tâm lý."
+        },
+        {
+          "unit": "IAC1-P05",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "our time is unfortunately very limited",
+          "kind": "self_report",
+          "note_vi": "Thiếu thời gian đầu tư công cụ và cần có sẵn quy tắc/plugin."
+        },
+        {
+          "unit": "IAC2-P01",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "our company is way too small to handle this",
+          "kind": "self_report",
+          "note_vi": "Quy mô nhỏ giới hạn kiểm tra tự động; không tự gán thiếu kỹ năng cá nhân."
+        },
+        {
+          "unit": "IAC2-P03",
+          "code": "LEARNING_COLLAB",
+          "anchor": "share it with other people",
+          "kind": "proposed_support",
+          "note_vi": "Đề xuất chia sẻ plugin do cộng đồng viết; chưa quan sát hoạt động học hoặc hỗ trợ thực tế."
+        }
+      ],
+      "reviewed_units": [
+        "IAC1-P03",
+        "IAC1-P04",
+        "IAC1-P05",
+        "IAC2-P01",
+        "IAC2-P02",
+        "IAC2-P03"
+      ],
+      "reviewed_text_sha256": "78c3f212251324bfd00c3ff84514baea5c3fe989e282c88729b792f39b2a976f"
+    },
+    {
+      "batch": "batch_26.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 8 trang. Không gán việc chưa đọc nghiên cứu đánh giá tính mới thành thiếu năng lực bảo mật. Sẽ dùng công cụ nếu trưởng thành và thích ý tưởng không được coi là tự nguyện nội tâm hóa bảo mật. Rủi ro chắc chắn giả từ kiểm tra sai được giữ như hạn chế công cụ.",
+      "unit_notes": {
+        "IAC2-P05": "Chấp nhận giải pháp nếu ít tốn công và tự chứa; chưa có lý do nội tại thực hành bảo mật.",
+        "IAC3-P01": "Vai trò/kinh nghiệm và quy trình thủ công, chưa có bằng chứng các nhu cầu mục tiêu.",
+        "IAC3-P02": "Ý kiến công cụ giảm công sức/kiến trúc; không là thay đổi động lực.",
+        "IAC3-P04": "Thích công cụ/ý định dùng có điều kiện, chưa là autonomy bảo mật."
+      },
+      "evidence": [
+        {
+          "unit": "IAC2-P04",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "introduces more complexity",
+          "kind": "general_view",
+          "note_vi": "Người nói cho rằng công cụ có thể tăng chi phí ở hệ thống nhỏ; là giới hạn khả năng áp dụng, không phải điểm tự chủ."
+        },
+        {
+          "unit": "IAC3-P03",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "you test the wrong things",
+          "kind": "general_view",
+          "note_vi": "Cảnh báo kiểm tra sai có thể tạo cảm giác an toàn giả; không xác nhận IACMF thực sự bỏ sót lỗi."
+        },
+        {
+          "unit": "IAC4-P01",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "we do not have this yet",
+          "kind": "self_report",
+          "note_vi": "Báo cáo tuân thủ và tình trạng hệ điều hành cần người/automation nối, chưa có ở đơn vị hiện tại."
+        },
+        {
+          "unit": "IAC4-P02",
+          "code": "EXTERNAL_PRESSURE",
+          "anchor": "the CIO can make a decision",
+          "kind": "organizational_report",
+          "note_vi": "Theo lời người tham gia, quyết định CIO yêu cầu xác định/loại hệ điều hành cũ; không suy ra chỉ làm vì bị ép."
+        }
+      ],
+      "reviewed_units": [
+        "IAC2-P04",
+        "IAC2-P05",
+        "IAC3-P01",
+        "IAC3-P02",
+        "IAC3-P03",
+        "IAC3-P04",
+        "IAC4-P01",
+        "IAC4-P02"
+      ],
+      "reviewed_text_sha256": "171000468ead9381493ff3fa7a09c966734bba57731558c11298d83404eb739e"
+    },
+    {
+      "batch": "batch_27.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 8 trang. Chỉ quy tắc tuân thủ/bảo mật cụ thể mới dùng cho đối chiếu; câu tự tin kiến trúc chung của P6 để ngoài. Câu You better make it safe the first time là góp ý quy trình, chưa đủ suy ra lý do tự nguyện nội tâm hóa bảo mật.",
+      "unit_notes": {
+        "IAC4-P04": "Đánh giá chức năng/công sức và tính mở rộng; chưa có bằng chứng động lực.",
+        "IAC4-P05": "Ý định dùng công cụ để kiểm tra; không thay thế đo tự chủ.",
+        "IAC5-P04": "Điều kiện dùng thử và nhu cầu hỗ trợ plugin, không phải thực hành bảo mật đã thay đổi.",
+        "IAC6-P01": "Ngoài vai trò nên chưa biết chi tiết mô hình tuân thủ; không suy ra thiếu năng lực bảo mật."
+      },
+      "evidence": [
+        {
+          "unit": "IAC4-P03",
+          "code": "COMPETENCE_GAP",
+          "anchor": "we know what we need to achieve, but we do not know how",
+          "kind": "self_report",
+          "note_vi": "Nhóm biết mục tiêu tuân thủ nhưng chưa biết cách triển khai kỹ thuật."
+        },
+        {
+          "unit": "IAC5-P01",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "what do they want from us in terms of security",
+          "kind": "self_report",
+          "note_vi": "Hướng dẫn tuân thủ chưa rõ, không đủ để quy thành lỗi năng lực cá nhân."
+        },
+        {
+          "unit": "IAC5-P02",
+          "code": "LEARNING_COLLAB",
+          "anchor": "asking around and by going into Docker",
+          "kind": "indirect_context",
+          "note_vi": "Có trao đổi để hiểu kiến trúc Docker nhưng chưa trực tiếp về học bảo mật; loại khỏi phạm vi bảo mật trực tiếp."
+        },
+        {
+          "unit": "IAC5-P02",
+          "code": "LEARNING_COLLAB",
+          "anchor": "community supporting and growing these plugins",
+          "kind": "proposed_support",
+          "note_vi": "Đề xuất cộng đồng phát triển và hỗ trợ plugin, chưa là tương tác đã xảy ra."
+        },
+        {
+          "unit": "IAC5-P03",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "CVE databases for example to have a look",
+          "kind": "self_report",
+          "note_vi": "Đã tra cứu hướng dẫn khắc phục từ cơ sở dữ liệu CVE."
+        },
+        {
+          "unit": "IAC5-P03",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "you push it to the repository and have your fix in",
+          "kind": "self_report",
+          "strength": "task_ability_proxy",
+          "note_vi": "Tự mô tả có thể triển khai sửa qua Ansible; khả năng nhiệm vụ được kể, không đo nhu cầu tâm lý hoặc xác minh thành công thực tế."
+        },
+        {
+          "unit": "IAC5-P03",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "we will have to) go and change our process",
+          "kind": "general_view",
+          "note_vi": "Lo ngại công cụ đòi thay quy trình rồi mới sửa hậu kiểm; ý kiến phương pháp, không gán thiếu tự chủ."
+        }
+      ],
+      "reviewed_units": [
+        "IAC4-P03",
+        "IAC4-P04",
+        "IAC4-P05",
+        "IAC5-P01",
+        "IAC5-P02",
+        "IAC5-P03",
+        "IAC5-P04",
+        "IAC6-P01"
+      ],
+      "reviewed_text_sha256": "48b3f1b17d61e163a3564c14cd110f21c85c116f3fbaf3d217e7ca098e34d225"
+    },
+    {
+      "batch": "batch_28.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc 7 trang. P6 không nắm quy trình ngoài vai trò, không gán thiếu năng lực bảo mật. Ở P7, các đoạn Kommentiert [GF...] là ghi chú người phỏng vấn và hoàn toàn không dùng làm lời người tham gia hoặc gán nhãn chuẩn. Đề xuất cộng tác không tự là gắn kết đã tăng.",
+      "unit_notes": {
+        "IAC6-P02": "Mức thích tự động hóa/kiến trúc chung, chưa là đo năng lực hay động lực bảo mật.",
+        "IAC6-P03": "Không biết quy trình sửa trong vai trò nghiên cứu; chưa đủ gán thiếu năng lực bảo mật.",
+        "IAC6-P04": "Tán thành công cụ, chưa mô tả lý do tự chủ thực hành bảo mật.",
+        "IAC7-P01": "Có chuyên gia/maillist/checklist về mặt cấu trúc; chưa có lời kể trực tiếp được hỗ trợ hoặc thuộc về."
+      },
+      "evidence": [
+        {
+          "unit": "IAC7-P02",
+          "code": "LEARNING_COLLAB",
+          "anchor": "calling to colleagues",
+          "kind": "indirect_context",
+          "note_vi": "Hỏi đồng nghiệp để dựng lại kiến trúc; không gán thành hỗ trợ nhu cầu về bảo mật."
+        },
+        {
+          "unit": "IAC7-P03",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "the framework doesn't help at all",
+          "kind": "general_view",
+          "note_vi": "Theo người nói, quy tắc phức tạp có thể đòi thiết kế lại mà công cụ không tự sửa; không phải thực nghiệm đã đo tỷ lệ sửa lỗi."
+        },
+        {
+          "unit": "IAC7-P04",
+          "code": "LEARNING_COLLAB",
+          "anchor": "these persons can sit together with experts coding the rules",
+          "kind": "proposed_support",
+          "note_vi": "Đề xuất người hiểu bảo mật cùng chuyên gia lập trình quy tắc; chưa quan sát học hoặc gắn kết tăng."
+        }
+      ],
+      "reviewed_units": [
+        "IAC6-P02",
+        "IAC6-P03",
+        "IAC6-P04",
+        "IAC7-P01",
+        "IAC7-P02",
+        "IAC7-P03",
+        "IAC7-P04"
+      ],
+      "reviewed_text_sha256": "e894263288b604103e9755d108a78f152c480f6096d8768ff25be3c31f694a46"
+    },
+    {
+      "batch": "batch_29.txt",
+      "reviewer": "assistant_single_coder",
+      "summary_vi": "Đã đọc toàn bộ 7 trang cuối và hoàn tất 448 đơn vị đã định nghĩa. P8 kể hỗ trợ về kiến trúc, không tự chuyển thành gắn kết bảo mật. P9 kỳ vọng công cụ nâng nhận thức và muốn dùng không phải nhận thức hoặc động lực đã thay đổi. Bản P9 là bản dịch do nguồn cung cấp.",
+      "unit_notes": {
+        "IAC8-P02": "Ghi chú người phỏng vấn suy diễn mức đồng ý không dùng làm điểm số hoặc lời người tham gia.",
+        "IAC8-P04": "Không định dùng công cụ không có nghĩa không quan tâm bảo mật.",
+        "IAC9-P01": "Câu tự tin đọc kiến trúc và vai trò vá firewall không tự là thang năng lực bảo mật.",
+        "IAC9-P02": "Raising awareness là đánh giá tác dụng kỳ vọng, chưa phải thay đổi đã quan sát; không gán competence tăng."
+      },
+      "evidence": [
+        {
+          "unit": "IAC8-P01",
+          "code": "LEARNING_COLLAB",
+          "anchor": "check with your colleagues",
+          "kind": "indirect_context",
+          "note_vi": "Review kiến trúc nói chung, chưa trực tiếp về kiến thức bảo mật."
+        },
+        {
+          "unit": "IAC8-P03",
+          "code": "LEARNING_COLLAB",
+          "anchor": "ask the human that did that and they explain it to you",
+          "kind": "indirect_context",
+          "note_vi": "Hỏi người làm để hiểu kiến trúc; không phải kết quả tăng kiến thức bảo mật đã đo."
+        },
+        {
+          "unit": "IAC8-P03",
+          "code": "RELATEDNESS_SUPPORT",
+          "anchor": "it's easy to just ask the human",
+          "kind": "indirect_context",
+          "note_vi": "Có người giải thích trong công việc kiến trúc, giữ riêng khỏi bằng chứng gắn kết bảo mật trực tiếp."
+        },
+        {
+          "unit": "IAC9-P02",
+          "code": "CONTEXT_CONSTRAINT",
+          "anchor": "create all of them manually",
+          "kind": "general_view",
+          "note_vi": "Nhập nhiều quy tắc bằng tay là chi phí triển khai công cụ."
+        },
+        {
+          "unit": "IAC9-P03",
+          "code": "LEARNING_KNOWLEDGE",
+          "anchor": "First, we search for solutions",
+          "kind": "self_report",
+          "note_vi": "Tìm hướng dẫn giải pháp trước khi sửa vi phạm."
+        },
+        {
+          "unit": "IAC9-P03",
+          "code": "COMPETENCE_POSITIVE",
+          "anchor": "done individually for each case",
+          "kind": "self_report",
+          "strength": "task_ability_proxy",
+          "note_vi": "Tự thuật thực hiện sửa thủ công theo từng trường hợp; chỉ là đại diện khả năng nhiệm vụ, không đo cảm nhận năng lực."
+        }
+      ],
+      "reviewed_units": [
+        "IAC8-P01",
+        "IAC8-P02",
+        "IAC8-P03",
+        "IAC8-P04",
+        "IAC9-P01",
+        "IAC9-P02",
+        "IAC9-P03"
+      ],
+      "reviewed_text_sha256": "36d22f8b3f7256cf18921cdf2e411f1bee4ef6b8362d733f452b7a3c35a6f709"
+    }
+  ]
+}

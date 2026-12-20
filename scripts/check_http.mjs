@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+const base=process.env.BASE_URL||'http://127.0.0.1:3039';
+const get=async p=>{const r=await fetch(base+p,{signal:AbortSignal.timeout(10000)});assert.equal(r.status,200);return r;};
+assert.equal((await (await get('/api/health')).json()).ready,true);
+assert.equal((await (await get('/api/result')).json()).summary.n,863);
+assert.equal((await (await get('/api/literature')).json()).length,10);
+for(const p of ['/','/app.js','/style.css'])assert.ok((await (await get(p)).text()).length>100);
+const upload=async(name,body)=>fetch(base+'/api/analyze',{method:'POST',headers:{'X-File-Name':encodeURIComponent(name)},body,signal:AbortSignal.timeout(30000)});
+const root=new URL('../',import.meta.url);
+let r=await upload('DSQ_For_Analysis.xlsx',await fs.readFile(new URL('data/raw/DSQ_For_Analysis.xlsx',root)));assert.equal(r.status,200);assert.equal((await r.json()).summary.n,863);
+r=await upload('pilot.csv',await fs.readFile(new URL('data/raw/zenodo_pilot.csv',root)));assert.equal(r.status,200);assert.equal((await r.json()).rows,59);
+r=await upload('invalid.csv','wrong,column\n1,2\n');assert.equal(r.status,400);
+r=await fetch(base+'/api/analyze',{method:'POST',headers:{Origin:'https://example.com'},body:'x'});assert.equal(r.status,403);
+r=await fetch(base+'/not-a-file');assert.equal(r.status,404);
+console.log('HTTP checks passed: health, results, 10 papers, assets, OSF upload, pilot upload, invalid schema, cross-origin rejection, 404.');

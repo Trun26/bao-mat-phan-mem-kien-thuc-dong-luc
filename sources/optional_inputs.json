@@ -1,0 +1,65 @@
+{
+  "scope": "Auxiliary historic pipelines only; the three primary corpora are included.",
+  "files": [
+    {
+      "path": "data/raw/DSQ_For_Analysis.xlsx",
+      "source": "https://osf.io/download/rn4xz/",
+      "reason": "Reuse license not confirmed in the inspected metadata; original input kept locally, not replaced with generated data.",
+      "sha256": "f140cb8b56ca599742b79d4c084fbf5f903311599bde146fbb80f3101d4e7c85"
+    },
+    {
+      "path": "data/raw/zenodo_pilot.csv",
+      "source": "See docs/Bao_cao_ket_qua.md for the auxiliary pilot source",
+      "reason": "Reuse license not confirmed in the inspected metadata; original input kept locally, not replaced with generated data.",
+      "sha256": "3786e83600958ca5c8dba30e65c60ad91abb27f0f8eb459f8b8c5b6f1fa41999"
+    },
+    {
+      "path": "data/external/attack2023/Survey_Questions_and_Responses.xlsx",
+      "source": "https://doi.org/10.6084/m9.figshare.24579100.v1",
+      "reason": "Reuse license not confirmed in the inspected metadata; original input kept locally, not replaced with generated data.",
+      "sha256": "67f7c77174e771ffd71a798b3c77c251dd6d1b056a409ac5c99538251ffc3c62"
+    },
+    {
+      "path": "data/sdt/keller2026_items.csv",
+      "source": "https://osf.io/84xdr/",
+      "reason": "Reuse license not confirmed in the inspected metadata; original input kept locally, not replaced with generated data.",
+      "sha256": "6f0d4264860348afefc87be1a931591dd55bc82a2a2a97e0b3ec95f9edc0bf1b"
+    },
+    {
+      "path": "data/training/motivation_items.csv",
+      "source": "https://osf.io/kwbyr/",
+      "reason": "Reuse license not confirmed in the inspected metadata; original input kept locally, not replaced with generated data.",
+      "sha256": "2a38cab42110985ed52e6777018571bd4f36c323eda1a62b374d8c83e6e42068"
+    },
+    {
+      "path": "data/training/sjt_items.csv",
+      "source": "https://osf.io/kwbyr/",
+      "reason": "Reuse license not confirmed in the inspected metadata; original input kept locally, not replaced with generated data.",
+      "sha256": "9e6952061158f8cc719b37a961ba4446d55399f8bcd97a399a577088697a822f"
+    },
+    {
+      "path": "sources/eligibility/reittinger2025.pdf",
+      "source": "See sources/eligibility/registry.json",
+      "reason": "Reuse license not confirmed in the inspected metadata; original input kept locally, not replaced with generated data.",
+      "sha256": "ed297bc05d2e75a8ceb6ffebbbaeaa57c615abbfd5f82947f1f742e2c1605618"
+    },
+    {
+      "path": "sources/eligibility/reittinger2025.txt",
+      "source": "See sources/eligibility/registry.json",
+      "reason": "Reuse license not confirmed in the inspected metadata; original input kept locally, not replaced with generated data.",
+      "sha256": "8b3a274ea5303c05bb1a3ce28a080e27bf7f0e1606cfe39c39fa3c87f0997667"
+    },
+    {
+      "path": "sources/training/Effectiveness_SJT_R.R",
+      "source": "https://osf.io/kwbyr/",
+      "reason": "Author analysis script from auxiliary study, no explicit reuse license confirmed.",
+      "sha256": "ae9e8601be915ebeb0e91211f537a72fa62f3082f53c87c830c2364d3c906de7"
+    },
+    {
+      "path": "sources/training/Effectiveness_SJT_SPSS.sps",
+      "source": "https://osf.io/kwbyr/",
+      "reason": "Author analysis script from auxiliary study, no explicit reuse license confirmed.",
+      "sha256": "f00f013e3d7e1bc914544d6f78f0574fae40abb41e9440284dfc998e0408a63a"
+    }
+  ]
+}

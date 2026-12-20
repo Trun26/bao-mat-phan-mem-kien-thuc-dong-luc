@@ -1,0 +1,1029 @@
+
+=== PAGE 1 ===
+1/16 
+Arquivo de áudio 
+audio1201526743.m4a 
+Transcrever 
+00:00:02 Interviewer
+Eu vou te pedir para descrever o seu trabalho.
+00:00:07 Interviewer
+Por favor.
+00:00:08 Participant 7
+Bom, é tudo bem seu para mim tudo bem se eu falar o
+nome da empresa, tudo bem para você?
+00:00:13 Interviewer
+Sim.. é, eu removo depois.
+00:00:16 Participant 7
+hoje em dia eu trabalho no Company 7. Eu trabalho há 6
+anos mais ou menos como desenvolvedor ios
+00:00:28 Participant 7
+Ham, muito com a parte, é, trabalhei.
+00:00:32 Participant 7
+Como ios, a gente trabalha mais com front, então, em geral
+boa parte da minha carreira foi com front, tirando algumas
+partes aqui, eu fiz alguns framework, mas em geral que foi
+com front end.
+00:00:43 Participant 7
+Ham e.
+00:00:46 Participant 7
+Em geral, é bem isso. Hoje em dia eu trabalho na Company
+7, nós somos o time grande, em torno de 60-70 pessoas.
+00:00:54 Participant 7
+E mas o meu cluster mesmo tem 5 desenvolvedores.
+00:01:01 Interviewer
+Certo, a quanto tempo que você está nesse trabalho?
+00:01:06 Interviewer 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29 
+front end 
+=== PAGE 2 ===
+2/16
+Quanto tempo você está nesse trabalho?
+00:01:08 Participant 7
+Eu mudei recentemente, eu estou na Company 7
+00:01:10 Participant 7
+Há 5 meses
+00:01:12 Interviewer
+Certo, e como engenheiro de software em geral, quanto
+tempo que você tem de carreira?
+00:01:19 Participant 7
+Ham, eu diria que são os mesmos 6 anos que eu tenho
+como iOS, porque desde o momento que eu saí da
+universidade, eu só tenho trabalhado com ios. Tem alguns
+outros que são estágio.
+00:01:34 Participant 7
+E etc, que eu tenho que eu fiz. Estágio também desde o
+início da universidade.
+00:01:37 Interviewer
+...
+00:01:38 Participant 7
+Mas eu pessoalmente só conto mesmo depois que eu saí da
+universidade. Né que.
+00:01:42 Participant 7
+É outro ritmo.
+00:01:44 Interviewer
+Certo, então eu vou te fazer algumas perguntas, pode ser
+que como você só está a 5 meses nessa empresa, talvez
+você não não tenha tanta.
+00:01:56 Interviewer
+Não tenha uma resposta exata para essa empresa, mas a
+gente pode conversar sobre como.
+00:02:00 Interviewer
+São os seus
+00:02:01 Interviewer
+Normal, assim como é sua experiência em geral, contando
+com as outras empresas também. 
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53 
+=== PAGE 3 ===
+3/16
+00:02:06 Interviewer
+EEA gente vai vendo a medida que a gente for é andando na
+conversa. Quanto de código de revisam de código está
+envolvido no seu trabalho?
+00:02:20 Participant 7
+Bom, eu diria que hoje, em geral, em pelo menos a 20 a 25.
+00:02:29 Participant 7
+Por cento do
+00:02:29 Participant 7
+Meu trabalho é bastante revisão de código.
+00:02:33 Participant 7
+É porque, em geral, Ham.
+00:02:36 Participant 7
+Todas as empresas onde eu trabalhei, todo mundo é um
+pouco responsável por isso, então às vezes eu reviso os
+códigos de outros times, mesmo, não só do meu time e.
+00:02:48 Participant 7
+Eu tento a estar bem por dentro de tudo que está
+acontecendo, está saber pelo menos um pouco de cada
+iniciativa.
+00:02:57 Interviewer
+E por que que vocês
+00:02:58 Interviewer
+Fazem a revisão de código?
+00:03:01 Participant 7
+Bom, é muitas vezes a gente faz, assim...
+00:03:05 Participant 7
+Eu diria que
+00:03:06 Participant 7
+Na Company 7, a gente faz mesmo, porque é um padrão no
+mercado, digamos assim.
+00:03:13 Participant 7
+Mas também eu vejo muito importância por questões de,
+por exemplo, pessoas como eu, que acabaram de chegar.
+Às vezes a gente não está tão por dentro de como funciona 
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79 
+reviews code often
+does cr because it's an industry standard
+learns from cr 
+=== PAGE 4 ===
+4/16
+Às vezes a gente não está tão por dentro de como funciona
+do que é que tem. Às vezes pode ter um caminho melhor
+ser feito.
+00:03:28 Participant 7
+E as vezes, até mesmo você como desenvolvedor. Assim é
+eu vejo que.
+00:03:36 Participant 7
+Tanto no mundo de ios quanto no mundo de
+desenvolvimento em geral.
+00:03:40 Participant 7
+Ham tem bastante coisa, então às vezes as pessoas não
+sabem de alguma coisa que você sabe e você consegue
+sugerir de uma forma que o código fique melhor. Então eu
+vejo que tem sua a importância.
+00:03:54 Interviewer
+Então você acha...
+00:03:56 Interviewer
+Que você tem um sentimento de que você já aprendeu
+00:03:59 Interviewer
+Alguma coisa durante uma revisão de código?
+00:04:02 Participant 7
+Desculpa, não entendi direito.
+00:04:04 Interviewer
+Se você tem um sentimento de que você já aprendeu
+alguma coisa durante uma revisão de código.
+00:04:10 Participant 7
+Sim, bastante, tem coisas, inclusive que eu uso hoje em dia
+que eu já aprendi
+00:04:14 Participant 7
+Durante uma revisão de código
+00:04:16 Interviewer
+Você pode me dar um exemplo, por favor?
+00:04:18 Participant 7
+Ham, por exemplo, eu comecei a minha carreira
+trabalhando com.... isso Eu vou te dar um contexto para
+depois você aqui que chega num ponto. eu Comecei minha
+carreira trabalhando com objective-c em ios e objetive-c é 
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103 
+does cr to share knowledge 
+=== PAGE 5 ===
+5/16
+carreira trabalhando com objective-c em ios e objetive-c é
+uma linguagem um pouco mais antiga.
+00:04:36 Participant 7
+Então, alguns padrões, algumas coisas mais novas, eu não
+tinha noção. Hoje em dia, o mercado de ios tá todo de swift,
+que é uma linguagem mais nova desenvolvida recentemente
+pela Apple e que tem alguns padrões, algumas coisas que
+simplesmente não existiam em objective-c
+00:04:53 Participant 7
+Então estava por fora, então, por exemplo, é padrões de
+programação reactive, hã, alguns eu esqueço o nome
+exatamente que chamam, mas.
+00:05:06 Participant 7
+Mas map, flat map, Compact map, algumas funções assim
+mais modernas que facilitam o nosso trabalho, muito eu
+aprendi com revisão de código de pessoas mais Ham
+atualizadas do que eu que chegaram e disseram, olha isso
+daqui se você fizer desse jeito, você consegue fazer mais
+rápido, ou então só em uma linha.
+00:05:28 Interviewer
+E como é que você acha que o fato de ter acontecido
+durante a revisão de código impactou seu aprendizado?
+00:05:36 Participant 7
+Olha, eu assim.
+00:05:39 Participant 7
+Eu vejo que eu, pessoalmente, não tenho problemas com
+isso. Eu acho que a gente tem sempre a oportunidade de
+aprender.
+00:05:47 Participant 7
+Eu já vi.
+00:05:48 Participant 7
+Gente, eu já trabalhei com pessoas que não levavam bem
+comentários e em reprodução de código.
+00:05:55 Participant 7
+A gente está ali apontando, mostrando alguma coisa, mas
+eu.
+00:06:01 Participant 7
+Somente nunca levo para o lado pessoal. Eu sei que assim é
+em prol do projeto e que eu estou aprendendo que eu levo
+aquilo ali para aprender. 
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123 
+=== PAGE 6 ===
+6/16
+00:06:11 Interviewer
+Certo, e existe alguma coisa que você acha que é difícil de
+aprender ou de passar o conhecimento durante uma
+revisam de código?
+00:06:22 Participant 7
+Acho que talvez a parte mais difícil.
+00:06:26 Participant 7
+Seja, hã, alguma algo que não seja relacionado ao código
+em si mas um lógica de negócio.
+00:06:34 Participant 7
+Que as vezes não é tão Claro, principalmente para pessoas
+mais recém chegadas como eu, como eu sou no momento.
+00:06:42 Participant 7
+Ham, que às vezes você muda uma certa coisa e alguém vai
+lá e diz que não pode mudar isso por causa da regra X,Y e
+Z.
+00:06:50 Participant 7
+e Você fica um pouco.
+00:06:51 Participant 7
+Perdido do tipo OK, então como que eu sigo?
+00:06:56 Interviewer
+E quando você está fazendo uma revisão de código, quais
+são os tipos de problemas que você procura no código?
+00:07:06 Participant 7
+E eu procuro muito Ham, coisas que podem ser melhoradas
+em questão de de desempenho mesmo, do código, coisas
+que eu sei que Ham, se puderem ser alteradas de uma
+forma para outra, vamos fazer o código ser mais rápido ou,
+se melhor, coisas que podem causar crash, coisas que
+podem subir um na red flag para a gente.
+00:07:32 Participant 7
+Ham, eu também procuro muito por erros de digitação.
+Ham, e em geral, é isso que eu não sou tão é tão duro às
+vezes, porque eu acho que se você for muito, quiser impor,
+você meio que vai estar fazendo o código todo do seu jeito
+e aquele código não é seu, entende?
+00:07:58 Interviewer
+Então você diria que... o que você diria que é um tipo de 
+122
+123
+124
+125
+126
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136
+137
+138
+139
+140
+141
+142
+143
+144
+145 
+it is hard to learn business logic during cr
+looks for performance improvements
+looks for bugs/errors
+looks for typos 
+=== PAGE 7 ===
+7/16
+Então você diria que... o que você diria que é um tipo de
+problema é que você não
+00:08:02 Interviewer
+Procura no código, existe algum?
+00:08:05 Participant 7
+A um tipo de problema que eu não procuro no código, eu
+não tento ham... influenciar na lógica da pessoa, a não ser
+que eu realmente veja que aquilo Ham, justamente que
+aquilo iria afetar o desempenho.
+00:08:23 Participant 7
+Ham, porque assim um problema pode ser resolvido de n
+maneiras e não é OA minha forma que está certa, uma
+forma que
+00:08:31 Participant 7
+Eu faria se.
+00:08:31 Participant 7
+Está certo, se a forma que a pessoa fez está certa, funciona,
+Ham. Eu também não sou aquela pessoa chata, do tipo não
+pode abrir chave na mesma.
+00:08:43 Palestrante 3
+É por isto.
+00:08:54 Participant 7
+Ajudar a gente tem.
+00:08:57 Interviewer
+Cortou um pouquinho, eu.
+00:08:58 Interviewer
+Acho que está.
+00:09:00 Participant 7
+E tem uma linha de espaço. Eu não sou esse tipo de pessoa.
+00:09:06 Interviewer
+Eu entendo também a.
+00:09:08 Interviewer
+Como é que você decide o que você vai
+00:09:10 Interviewer
+Analisar durante a revisão de código? 
+144
+145
+146
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+163
+164
+165
+166
+167
+168
+169
+170
+171 
+skips suggestions of just another way of doing the same thing 
+=== PAGE 8 ===
+8/16
+00:09:16 Participant 7
+Hã, eu não vejo isso como uma decisão assim, consciente.
+Deixa eu só ajeitar aqui que a luz não está muito boa. Eu
+não vejo isso como uma decisão consciente. Eu vou, hã,
+alisando o código em geral. Vou vendo tudo que foi feito.
+Eu abro o Merge Request da pessoa e eu vou vendo
+exatamente linha Aline, o que a pessoa fez eu vou
+analisando, pensando se eu chego em algum ponto que eu.
+00:09:43 Participant 7
+Acho que podia.
+00:09:43 Participant 7
+Ou não ser mudado, se eu chegar um ponto um pouco
+confuso eu vejo se vale a pena fazer um comentário ou não.
+00:09:48 Participant 7
+Então, então, assim, eu mesmo é. Analiso tudo a, se eu abro
+um MR eu vou ler ele de ponta a ponta e vou ver o que que
+poderia ser ser feito melhor.
+00:10:00 Interviewer
+E você recebe alguma sugestão
+00:10:02 Interviewer
+Do que olhar no código?
+00:10:05 Interviewer
+Do que revisar?
+00:10:08 Participant 7
+Não, não, não.
+00:10:09
+Para, não para.
+00:10:10 Participant 7
+Recebi uma sugestão em relação a isso.
+00:10:13 Interviewer
+Certo, você tem alguma checklist que você utiliza?
+00:10:18 Participant 7
+Não, não tem uma checklist que eu utilize.
+00:10:21 Interviewer
+Tá, e você é familiar com o Termo, vulnerabilidade de 
+170
+171
+172
+173
+174
+175
+176
+177
+178
+179
+180
+181
+182
+183
+184
+185
+186
+187
+188
+189
+190
+191
+192
+193
+194
+195
+196
+197 
+no suggestion on what to review
+no checklist 
+=== PAGE 9 ===
+9/16
+Tá, e você é familiar com o Termo, vulnerabilidade de
+software?
+00:10:24 Participant 7
+Sim
+00:10:29 Interviewer
+Qual é a sua definição de uma vulnerabilidade?
+00:10:32 Participant 7
+Bom, uma vulnerabilidade é algo.. se for o que eu estou
+pensando, seria alguma coisa do tipo uma brecha de
+segurança, alguma coisa que pode ouvir.
+00:10:43 Participant 7
+A afetar, haam, de repente prejudicar a empresa, algo que
+pode ser utilizado por alguém que queira se aproveitar.
+00:10:53 Interviewer
+OK, e, qual...
+00:10:56 Interviewer
+Até quanto você considera a segurança durante uma
+00:10:58 Interviewer
+Revisão de código?
+00:11:01 Participant 7
+Eu considero muito assim, porque.
+00:11:05 Participant 7
+Eu já passei por empresas em que a gente teve problemas
+em relação a isso. A segurança de dados, empresas
+grandes.
+00:11:15 Participant 7
+E eu tenho assim do nosso lado de de iOS. Isso não é tanto
+uma preocupação, porque a gente mais o front, mas ainda
+chega a ser uma preocupação, porque tem alguns dados
+pessoais que às vezes ficam registrados dentro do do app.
+00:11:31 Participant 7
+Então, assim, sempre é. Tem uns, tem alguns pontos chaves
+que a gente sabe onde olhar. Se a pessoa está salvando
+num lugar x ao invés de utilizar um lugar Y. O que ela está
+fazendo chaves, como estudo é guardado, como isso tudo é
+gerenciado. então sempre que tem algum ponto que mexa
+nisso Eu tento ver. Eu tento analisar com bastante cuidado
+para ver se se pode representar uma brecha. 
+196
+197
+198
+199
+200
+201
+202
+203
+204
+205
+206
+207
+208
+209
+210
+211
+212
+213
+214
+215
+216
+217
+218
+219
+220 
+familiar with software vulnerabilities term
+incomplete vulnerability definition
+considers security during cr
+previous security incidents
+assumes security is of responsibility of other sw components 
+=== PAGE 10 ===
+10/16
+00:11:56 Interviewer
+Certo, então você considera que é importante considerar a
+segurança durante a revisão de código.
+00:12:05 Participant 7
+Bastante.
+00:12:10 Interviewer
+E você acha que é desafiador assegurar segurança durante a
+revisão do código?
+00:12:26 Participant 7
+Bastante porque Ham, principalmente em empresas
+maiores, empresas onde o time é maior. A gente tem que
+ter muito cuidado com isso, porque muita gente mexendo
+no código, então, às vezes você.. Nem olha você. Às vezes o
+código entra e não passou por mim, por exemplo, passou
+só por aquele time, não, viu? Enfim, é muito código, muita
+coisa sendo movimentada todo o tempo.
+00:12:37 Participant 7
+Ham, mas é um grande desafio, porque justamente porque
+às vezes passa e às vezes também, você nem sabe. Muitas
+vezes, Ham, as eu já trabalhei em lugares.
+00:12:51 Participant 7
+Onde a gente
+00:12:53 Participant 7
+Contratou uma consultoria externa para fazer uma
+verificação de segurança no nosso web.
+00:12:58 Participant 7
+E às vezes, coisas bobas, coisas pequenas passam.
+00:13:05 Interviewer
+Certo. Você acha que você tem dificuldades de incluir, de
+revisar o código numa perspectiva de segurança?
+00:13:18 Participant 7
+Sim, muito, porque Ham, apesar de eu saber alguns pontos
+onde, onde eu sei que é crítico A questão da segurança.
+00:13:27 Participant 7
+Ham, eu não sei tudo, então às vezes.
+00:13:31 Participant 7
+Realmente, o que eu falei às vezes passa, porque às vezes 
+218
+219
+220
+221
+222
+223
+224
+225
+226
+227
+228
+229
+230
+231
+232
+233
+234
+235
+236
+237
+238
+239
+240
+241
+242
+243 
+security during cr is important
+security during cr is challenging
+too many changes makes security hard to ensure
+hires external security team to assess sec. of system
+security after finished prototype is important
+struggle to ensure security during cr
+not security expert 
+=== PAGE 11 ===
+11/16
+Realmente, o que eu falei às vezes passa, porque às vezes
+eu nem sei o que, que que é que.
+00:13:36 Participant 7
+É aquilo ali é um ponto
+00:13:38 Participant 7
+X, que pode ser exploitado que podem ver
+00:13:42 Interviewer
+Certo, e você acha que você também tem dificuldades em
+incluir segurança em outras atividades do desenvolvimento?
+Não só durante a revisão de código, mas, por exemplo,
+quando você está codificando ou quando está fazendo o
+design da aplicação.
+00:14:01 Participant 7
+Sim, sim, Ham.
+00:14:06 Participant 7
+Segurança é uma coisa que a gente sempre tenta ter em
+mente, mas às vezes.
+00:14:12 Participant 7
+Ham, não sei, às vezes você precisa entregar para ontem.
+Às vezes tem alguma coisa no meio do caminho. Às vezes
+tem uma certa pressa que acaba.
+00:14:24 Participant 7
+Acaba passando despercebido, então.
+00:14:28 Participant 7
+Ham, sim, às vezes, segurança às eu queria levar mais em
+consideração a questão de segurança.
+00:14:36 Interviewer
+Certo, quais são os fatores que você acha que influencia a
+detecção de vulnerabilidades durante
+00:14:42 Interviewer
+code reviews
+00:14:46 Participant 7
+Como assim você pode elaborar mais um pouco?
+00:14:49 Interviewer
+Sim, Claro
+00:14:50 Interviewer 
+242
+243
+244
+245
+246
+247
+248
+249
+250
+251
+252
+253
+254
+255
+256
+257
+258
+259
+260
+261
+262
+263
+264
+265
+266
+267
+268 
+struggles to ensure security in other dev activites
+security is limited by time constraints (other dev activities) 
+=== PAGE 12 ===
+12/16
+Então, o que você acha que pode contribuir para que um
+desenvolvedor, um revisor de código, venha a detectar ou
+não uma vulnerabilidade durante a revisão?
+00:15:01 Participant 7
+Ham seria muito bom, por exemplo, uma questão de de ter
+mais automatizações nesse campo. Por exemplo, você abriu
+um MR e você ter um linter alguma coisa do estilo de um
+linter vai dizer a lista aqui.
+00:15:19 Participant 7
+Pode caracterizar uma brecha de segurança dentro do seu
+web. Isso daqui, se você, você pode fazer de uma outra
+forma, talvez salvar nesse lugar nesse lugar não seja tão
+seguro.
+00:15:29 Participant 7
+Eu uma coisa assim mais.
+00:15:33 Participant 7
+Automatizada que vá sempre, sempre verificava, sempre
+está de olho nisso. Alguma coisa que esteja te sentinela ali.
+00:15:42 Participant 7
+Talvez ajude, ajudasse bastante.
+00:15:46 Interviewer
+Certo/ E no começo da da entrevista, a gente estava
+conversando sobre como você pode aprender coisas.
+Durante uma revisão de código. Você acha que segurança
+também É uma das coisas que podem ser aprendida?
+00:16:01 Participant 7
+Sim, Claro. Tudo pode ser aprendido, inclusive segurança.
+Se alguém chega para mim e aponta que alguma coisa que
+eu estava fazendo poderia vir abrir uma brecha, é Claro que
+é uma coisa que que eu vou prestar atenção e que eu vou.
+00:16:17 Participant 7
+Aprender para não repetir mais.
+00:16:21 Interviewer
+Já é, já aconteceu de você. Durante uma revisão de código,
+identificar um problema de segurança.
+00:16:26 Participant 7
+Já já é na última empresa que eu passei.
+00:16:33 Participant 7 
+267
+268
+269
+270
+271
+272
+273
+274
+275
+276
+277
+278
+279
+280
+281
+282
+283
+284
+285
+286
+287
+288
+289
+290
+291 
+desire for better automatic id. of sec. issues during cr
+can learn security during cr
+already reported a vulnerability during a cr 
+=== PAGE 13 ===
+13/16
+Era uma coisas, entre aspas bobas, mas que enfim é.
+00:16:39 Participant 7
+A gente tem dentro do iOS um lugar onde a gente salva
+algumas coisas que de certa forma, é público.
+00:16:47 Participant 7
+Qualquer um consegue ir lá e ver, e um rapaz lá. Queria
+salvar algumas chaves de segurança.
+00:16:56 Participant 7
+Olá, isso, gente apontou e disse, não, isso daqui você não
+sabe aqui isso daqui a gente tem um lugar meio safe, bem,
+seguro criptografado e ali que você tem que salvar, não é
+aqui, pelo amor de Deus.
+00:17:09 Interviewer
+Certo, então você acha que quando você identifica um
+problema de segurança, você consegue também propor
+uma solução?
+00:17:17 Participant 7
+Sim, sim
+00:17:20 Interviewer
+É, e agora a minha última pergunta.
+00:17:24 Interviewer
+É quando está revezando o código não só para a
+perspectiva de segurança, assim revezando normalmente. E
+você propõe uma mudança no código, você pensa, qual
+seria o impacto na segurança daquela aplicação? Se a sua
+solução fosse adotada?
+00:17:44 Participant 7
+Olha, eu tento sempre dar, hã.
+00:17:49 Participant 7
+Dá uma sugestão segura. Eu não vou estar sugerindo coisas
+que eu não sei que eu sei que não vão ser.
+00:17:55 Participant 7
+Ham, não vão ser seguras.
+00:17:58 Participant 7
+Se há uma coisa que eu penso ativamente na questão da
+segurança, antes de dar uma sugestão, diria que não, mas o
+que eu digo é que pelo menos, aham de uma forma 
+289
+290
+291
+292
+293
+294
+295
+296
+297
+298
+299
+300
+301
+302
+303
+304
+305
+306
+307
+308
+309
+310
+311
+312
+313 
+can propose solution when reports security issue during cr
+does not consider the security impact of their suggestions 
+=== PAGE 14 ===
+14/16
+que eu digo é que pelo menos, aham de uma forma
+subconsciente, eu não vou. Eu sei que eu não vou sugerir
+uma coisa que eu sei que é insegura.
+00:18:15 Interviewer
+Faz sentido, é na sua nessas empresas que você já passou,
+mas especificamente na anterior, eu acho, porque agora
+está muito recente, mas você notou uma mudança em como
+que a empresa aborda a segurança nos últimos anos?
+00:18:34 Participant 7
+sim, muito, porque.
+00:18:39 Participant 7
+Bom, era, era um app pequeno, apesar de ser uma empresa
+grande, era um app pequeno, era um, é que estava no início
+quando eu entrei.
+00:18:48 Participant 7
+E eu fiquei lá 2 anos e o app expandiu muito e por essa
+questão do app ter expandido, muitas pessoas ficaram mais
+Ham, porque assim que eu posso eu posso falar para você e
+para mim, não tem problema. Se você não quiser,
+anonimizar depois.
+00:19:07 Participant 7
+Eu trabalhei na Company 7.X.
+00:19:10 Participant 7
+E a gente trabalhou num aplicativo relacionado a domótica.
+00:19:14 Participant 7
+automação residencial, isso é todo um esquema de ir para
+automatizar uma casa e no início, é quando justamente
+quando eu falei quando eu entrei.
+00:19:24 Participant 7
+o app suportava pouquíssimos equipamentos que também
+eram equipamentos com vendas muito baixas, então assim,
+não era uma preocupação tão grande, mas a partir do
+momento que a gente incorporou alguns equipamentos
+chaves.
+00:19:38 Participant 7
+A gente tinha um esquentador que era usado por mais de
+60000 pessoas na Alemanha.
+00:19:44 Participant 7
+Então a gente começou a ter um certo cuidado do tipo OKA.
+Gente teve. É questões relativas, adicionar mais segurança 
+312
+313
+314
+315
+316
+317
+318
+319
+320
+321
+322
+323
+324
+325
+326
+327
+328
+329
+330
+331
+332
+333 
+company became more security-aware 
+=== PAGE 15 ===
+15/16
+Gente teve. É questões relativas, adicionar mais segurança
+no app, porque afinal de contas, era a casa das pessoas.
+00:19:58 Participant 7
+E a gente não
+00:19:59 Participant 7
+Queria que ninguém invadisse a casa de ninguém.
+00:20:02 Participant 7
+Então a gente, tanta gente no nosso front quanto algumas
+pessoas do time de back no time de back, teve uma grande
+revisão de segurança para deixar o sistema mais seguro
+para ninguém conseguir invadir aquele sistema.
+00:20:14 Participant 7
+Então é eu vejo que dentro da outra empresa, sim. como a
+expansão do app, a segurança virou uma coisa mais. Ham.
+00:20:25 Participant 7
+Que eles prestavam mais atenção.
+00:20:28 Interviewer
+Certo, é bem interessante nessa mudança.
+00:20:31 Interviewer
+É, então é minhas perguntas. Eu terminei muito obrigada.
+Você tem alguma coisa que você acha que.
+00:20:39 Interviewer
+Importante você me contar sobre a revisão de código ou
+sobre a revisão de código na perspectiva de segurança, mas
+o que a gente não abordou?
+00:20:48 Participant 7
+Não, não sobre segurança em si, eu tenho até alguns casos
+para contar, mas não, não estão relativa AA revisão de
+código mas enfim, já passei por algumas poucas e boas
+relativas a segurança, mas no caso de revisão de código,
+não, nada.
+00:21:07 Participant 7
+Nada que que isso que eu tenho a acrescentar.
+00:21:10 Interviewer
+Certo, obrigado. Depois a gente pode marcar ali você me
+contar porque é bem interessante.
+00:21:52 Interviewer 
+332
+333
+334
+335
+336
+337
+338
+339
+340
+341
+342
+343
+344
+345
+346
+347
+348
+349
+350
+351
+352
+353
+354
+355
+356
+357 
+security after finished prototype is important 
+=== PAGE 16 ===
+16/16
+É. É, então é isso. Você tem alguma pergunta para mim
+sobre o tema, sobre A Entrevista sobre alguma coisa?
+00:21:59 Participant 7
+Não, não, eu estou. Estou bem tranquilo, inclusive eu
+marquei lá que eu queria depois receber o estudo para para
+eu ficar por dentro mesmo, para saber como.
+00:22:08 Participant 7
+É que que vão ser os resultados finais.
+00:22:34 Interviewer
+Está bom. Obrigada, Participant 7.
+00:22:36 Participant 7
+Obrigado, boa tarde.
+00:22:37 Interviewer
+Voltar pra você também. Tchau, tchau. 
+355
+356
+357
+358
+359
+360
+361
+362
+363
+364
+365 

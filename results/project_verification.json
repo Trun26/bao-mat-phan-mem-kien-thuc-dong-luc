@@ -1,0 +1,136 @@
+{
+  "checked_on": "2026-12-15",
+  "node": "v24.14.0",
+  "platform": "win32",
+  "package_lock_sha256": "8df34de73fa282b949a6141ee0b319b4bda62530fa2d89a8c82bd9432d2a053d",
+  "runs": [
+    {
+      "step": "analyze_paper",
+      "exit_code": 0,
+      "elapsed_ms": 225,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "analyze",
+      "exit_code": 0,
+      "elapsed_ms": 3093,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "analyze_external",
+      "exit_code": 0,
+      "elapsed_ms": 564,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "benchmark_all",
+      "exit_code": 0,
+      "elapsed_ms": 1865,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "reproduce_table7",
+      "exit_code": 0,
+      "elapsed_ms": 793,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "write_report",
+      "exit_code": 0,
+      "elapsed_ms": 120,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "analyze_sdt",
+      "exit_code": 0,
+      "elapsed_ms": 6749,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "write_sdt_report",
+      "exit_code": 0,
+      "elapsed_ms": 120,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "assal_extension",
+      "exit_code": 0,
+      "elapsed_ms": 408,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "analyze_training",
+      "exit_code": 0,
+      "elapsed_ms": 248,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "analyze_codereview",
+      "exit_code": 0,
+      "elapsed_ms": 209,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "analyze_framework",
+      "exit_code": 0,
+      "elapsed_ms": 844,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "analyze_gbl",
+      "exit_code": 0,
+      "elapsed_ms": 733,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "analyze_iac",
+      "exit_code": 0,
+      "elapsed_ms": 838,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "evaluate_research",
+      "exit_code": 0,
+      "elapsed_ms": 954,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "analyze_full_corpus",
+      "exit_code": 0,
+      "elapsed_ms": 990,
+      "passed": true,
+      "error": null
+    },
+    {
+      "step": "audit_source_eligibility",
+      "exit_code": 0,
+      "elapsed_ms": 143,
+      "passed": true,
+      "error": null
+    }
+  ],
+  "tests": {
+    "passed": true,
+    "exit_code": 0,
+    "elapsed_ms": 7376,
+    "output": "✔ Needs evaluation: each seed holds out each participant exactly once, with no train/test overlap (4.6081ms)\n✔ Needs fit: preprocessing uses training values only; missing values are never imputed (9.9994ms)\n✔ Needs evaluation: useful signal improves held-out prediction on a controlled analytic fixture (147.4797ms)\n✔ Actual source scoring: complete-case samples agree with audited SDT scores, no Keller fabricated cohort (361.8008ms)\n✔ kNN dùng tập train và ổn định khi predictor không đổi (11.9324ms)\n✔ Bootstrap cặp cho sai khác hằng có khoảng đúng (13.6982ms)\n✔ Ba phương pháp khôi phục đầu ra hằng, đủ mẫu ở từng seed (37.5975ms)\n✔ Public code-review archive: real 202 -> 200 -> 176 mismatch is retained, all source hashes checked (592.3799ms)\n✔ External evidence refuses wrong page, corrupt extraction, invented code and relabeling as independent coding (77.9463ms)\n✔ Review survey: preserve missing and not-applicable; reject duplicate rows and absent consent (0.9497ms)\n✔ Tệp Excel gốc khớp checksum và các mốc lọc công bố (921.5326ms)\n✔ Không biết/không áp dụng không bị mã hóa thành No (3.32ms)\n✔ Từ chối ID trùng và schema không tương thích (362.8973ms)\n✔ Khảo sát 59 người chỉ được mô tả, không giả thành kiểm thử OSF (48.1622ms)\n✔ Mobile: 137 phản hồi, 32 cột, cả sáu bảng gốc khớp từng số đếm (3.3031ms)\n✔ Abertay: đúng sheet responses, 34 người, 32 đủ biến; không gán CA giả (2.7133ms)\n✔ Các seed/fold phủ toàn bộ mỗi mẫu, không sinh NaN hoặc sai số âm (0.3908ms)\n✔ Đánh giá nhỏ được từ chối; baseline hằng cho kết quả đúng; kNN xác định (7.0483ms)\n✔ Downloaded workbooks reconcile with 498 exact source cells and keep study limits (1020.2752ms)\n✔ Author-table count audit separates syntax repairs from semantic mismatch (10.8436ms)\n✔ Curated evidence cannot be moved to another source cell or altered silently (385.7415ms)\n✔ General team context cannot become a security need score, while abstentions and conditional intentions remain visible (9.1325ms)\n✔ full declared corpus covers every included page/cell and keeps nonconfirming findings (1229.6524ms)\n✔ full review rejects unreviewed units and invented evidence anchors (46.0952ms)\n✔ interviewer comments cannot be participant evidence; primary analysis excludes task proxies (203.6087ms)\n✔ GBL preserves missing versus zero and checks labels instead of silently coercing (5.76ms)\n✔ GBL group statistics and tied-rank U agree with an analytic fixture; constant bootstrap is exact (6.2055ms)\n✔ GBL coding audit flags a corrupt numeric duplicate and does not invent participant identity (1.3105ms)\n✔ actual MD5/SHA-verified archive matches its tables but keeps publication mismatch and absent Assal measures (771.4375ms)\n✔ IAC original archive has nine transcript texts and three independent scoped security studies (1059.7023ms)\n✔ IAC selected evidence rejects moving an anchor or changing provenance; empty coding remains unknown (12.8701ms)\n✔ context-only corpora and duplicate cohorts cannot fill three security study slots (2.5468ms)\n✔ Bài Assal: 13 người, tổng 122 năm, trung vị 8; không sửa mất sai khác 9,35 (6.6933ms)\n✔ Bảng B1 giữ P11 lặp; không lẫn lượt nhắc với số người (4.7849ms)\n✔ Bằng chứng gắn với đúng trang, không suy ra năng lực khi chỉ thấy hoạt động học (0.52ms)\n✔ Từ chối đánh tráo trích đoạn công bố thành dữ liệu độc lập và mã lạ (42.3676ms)\n✔ Từ chối bảng có ID trùng hoặc hoạt động chứa người không có trong nguồn (0.6643ms)\n✔ Published tables: all four tables catalogued, source anchors verified, taxonomy matches B1 (163.5486ms)\n✔ Published codes: cannot silently turn unreported frequencies into zero or move a code to a wrong source page (139.1123ms)\n✔ three-source sensitivity preserves unknowns and shows fragile autonomy/relatedness evidence (1115.1795ms)\n✔ scope analysis rejects missing reviews, forged provenance and conflicting rule output (484.034ms)\n✔ SDT: missing stays missing, reverse coding respects endpoints, out-of-scale rejected (13.7782ms)\n✔ SDT: identical varying items have alpha 1; constant totals have undefined alpha (5.349ms)\n✔ SDT: audited files preserve cohort independence and do not claim whole-model validation (6612.7142ms)\n✔ qualitative evidence does not require a fabricated numerical matrix or ML checkpoint (4.3715ms)\n✔ files, waves and treatment arms cannot inflate the number of independent cohorts (4.8759ms)\n✔ unknown coverage, missing data and different domains are not promoted to full compatibility (1.2063ms)\n✔ real registry verifies all available response/reference checksums and preserves blocked candidates (423.0276ms)\n✔ Spearman xử lý hạng đồng hạng theo giá trị trung bình (14.064ms)\n✔ Hiệu chỉnh Holm kiểm soát bảy phép thử, không bỏ null thành 0 (1.4908ms)\n✔ Hồi quy không chuẩn hóa bằng dữ liệu kiểm thử (6.0381ms)\n✔ Poisson khôi phục trung bình với predictor không đổi (4.1713ms)\n✔ Chỉ số hồi quy có kết quả giải tích kiểm tra độc lập (0.6846ms)\n✔ Hoán vị và bootstrap tái lập với seed cố định (46.0214ms)\n✔ Mỗi lượt CV kiểm thử đủ mẫu, kết quả tái lập (38.1046ms)\n✔ Training: missing times stay missing; strict 7.5-minute cutoff, negative/invalid time rejected (2.8026ms)\n✔ Actual training files: published sample and score sums match, no invented independent samples (215.8748ms)\nℹ tests 57\nℹ suites 0\nℹ pass 57\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 7259.1886\n",
+    "stderr": ""
+  },
+  "passed": true,
+  "scope": "Technical reproducibility checks only. Passing does not establish full Assal replication, three compatible security datasets or satisfaction of all teacher requirements."
+}

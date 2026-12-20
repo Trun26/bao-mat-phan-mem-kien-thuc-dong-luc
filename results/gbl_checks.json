@@ -1,0 +1,425 @@
+{
+  "checked_on": "2026-12-15",
+  "source": {
+    "title": "Game-Based Learning for Large-Scale Online Education: Replication Dataset and Materials",
+    "dataset_doi": "10.5281/zenodo.17405933",
+    "paper_doi": "10.1177/00472395261452397",
+    "url": "https://zenodo.org/records/17405933"
+  },
+  "base_paper_doi": "10.1093/cybsec/tyaf005",
+  "whole_assal_model_validated": false,
+  "independent_study_count": 1,
+  "groups": [
+    {
+      "arm": "GBL",
+      "n": 573,
+      "mean": 8.986038394415358,
+      "sd": 1.0103384352621874,
+      "median": 9
+    },
+    {
+      "arm": "CONTROL",
+      "n": 498,
+      "mean": 7.841365461847389,
+      "sd": 2.162636753906668,
+      "median": 8
+    }
+  ],
+  "effect": {
+    "mean_difference": 1.1446729325679685,
+    "welch_t": 10.829186891213109,
+    "welch_df": 682.1080959594378,
+    "cohen_d": 0.693979225442173,
+    "hedges_g_approx": 0.6934922224769505,
+    "mann_whitney_u_gbl": 179999.5
+  },
+  "bootstrap": {
+    "seed": 20261215,
+    "replicates": 3000,
+    "mean_difference_ci95": [
+      0.9374127399650962,
+      1.35610110599466
+    ],
+    "method": "Independent row bootstrap within the supplied arms, conditional on response-row independence and supplied grouping; not proof of randomization or a causal intervention effect."
+  },
+  "motivation": {
+    "items_n": 8,
+    "complete_rows": 1071,
+    "alpha": 0.031128905124966542,
+    "scale_mean": 3.842903828197946,
+    "interpretation_vi": "Độ nhất quán nội tại rất thấp trong gói dữ liệu này; không coi tổng 8 câu là thang động lực đã được xác nhận, không tách tùy ý thành ba nhu cầu."
+  },
+  "activity_post": {
+    "n": 573,
+    "pearson_r": 0.2769242979499888
+  },
+  "data_quality": {
+    "response_rows": 1071,
+    "missing_participant_code_rows": 1071,
+    "distinct_nonempty_participant_codes": 0,
+    "raw_group_nonempty_rows": 0,
+    "identical_original_row_duplicates": 0,
+    "source_score_comparisons": 1071,
+    "source_score_mismatches": 0,
+    "item_code_comparisons": 8568,
+    "item_code_mismatches": 0,
+    "activity_code_comparisons": 573,
+    "activity_code_mismatches": 0,
+    "rows_with_partial_items": 0,
+    "activity_by_supplied_arm": [
+      {
+        "arm": "GBL",
+        "rows": 573,
+        "activity_observed": 573
+      },
+      {
+        "arm": "CONTROL",
+        "rows": 498,
+        "activity_observed": 0
+      }
+    ],
+    "workbook_response_rows": 1071,
+    "workbook_cells_compared": 23562,
+    "workbook_cell_mismatches": 0,
+    "workbook_numeric_representation_differences": 573,
+    "log_rows": 1071,
+    "log_distinct_nonempty_ids": 1071,
+    "log_join_applied": false,
+    "randomization_linkage_verified": false,
+    "unique_participants_verified": false
+  },
+  "archive_reconciliation": {
+    "metrics": [
+      {
+        "metric": "N_total",
+        "archive_reported": 1071,
+        "recomputed": 1071,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "N_GBL",
+        "archive_reported": 573,
+        "recomputed": 573,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "N_CONTROL",
+        "archive_reported": 498,
+        "recomputed": 498,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "Posttest_mean_GBL",
+        "archive_reported": 8.986038394415358,
+        "recomputed": 8.986038394415358,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "Posttest_sd_GBL",
+        "archive_reported": 1.0103384352621883,
+        "recomputed": 1.0103384352621874,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "Posttest_mean_CONTROL",
+        "archive_reported": 7.841365461847389,
+        "recomputed": 7.841365461847389,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "Posttest_sd_CONTROL",
+        "archive_reported": 2.162636753906669,
+        "recomputed": 2.162636753906668,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "Welch_t",
+        "archive_reported": 10.829186891213103,
+        "recomputed": 10.829186891213109,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "Welch_p",
+        "archive_reported": 2.5088944271301283e-25,
+        "recomputed": null,
+        "checked": false,
+        "matches": null
+      },
+      {
+        "metric": "MannWhitney_U",
+        "archive_reported": 179999.5,
+        "recomputed": 179999.5,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "MannWhitney_p",
+        "archive_reported": 1.8854184518349782e-14,
+        "recomputed": null,
+        "checked": false,
+        "matches": null
+      },
+      {
+        "metric": "Cohen_d",
+        "archive_reported": 0.6934922224769503,
+        "recomputed": 0.693979225442173,
+        "checked": true,
+        "matches": false
+      },
+      {
+        "metric": "Motivation_alpha",
+        "archive_reported": 0.031128905124969082,
+        "recomputed": 0.031128905124966542,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "r(Activity,Post) in GBL",
+        "archive_reported": 0.27692429794998835,
+        "recomputed": 0.2769242979499888,
+        "checked": true,
+        "matches": true
+      },
+      {
+        "metric": "r_pvalue(GBL)",
+        "archive_reported": 1.5118060524529747e-11,
+        "recomputed": null,
+        "checked": false,
+        "matches": null
+      }
+    ],
+    "checked": 12,
+    "matched": 11,
+    "not_recomputed": [
+      "Welch_p",
+      "MannWhitney_p",
+      "r_pvalue(GBL)"
+    ],
+    "groups": [
+      {
+        "arm": "CONTROL",
+        "metric": "count",
+        "reported": 498,
+        "recomputed": 498,
+        "matches": true
+      },
+      {
+        "arm": "CONTROL",
+        "metric": "mean",
+        "reported": 7.841365461847389,
+        "recomputed": 7.841365461847389,
+        "matches": true
+      },
+      {
+        "arm": "CONTROL",
+        "metric": "std",
+        "reported": 2.16263675390667,
+        "recomputed": 2.162636753906668,
+        "matches": true
+      },
+      {
+        "arm": "CONTROL",
+        "metric": "median",
+        "reported": 8,
+        "recomputed": 8,
+        "matches": true
+      },
+      {
+        "arm": "GBL",
+        "metric": "count",
+        "reported": 573,
+        "recomputed": 573,
+        "matches": true
+      },
+      {
+        "arm": "GBL",
+        "metric": "mean",
+        "reported": 8.986038394415358,
+        "recomputed": 8.986038394415358,
+        "matches": true
+      },
+      {
+        "arm": "GBL",
+        "metric": "std",
+        "reported": 1.0103384352621883,
+        "recomputed": 1.0103384352621874,
+        "matches": true
+      },
+      {
+        "arm": "GBL",
+        "metric": "median",
+        "reported": 9,
+        "recomputed": 9,
+        "matches": true
+      }
+    ],
+    "group_fields_matched": 8,
+    "archive_labelled_d_matches_hedges_g_approx": true,
+    "effect_size_note": "The archive-labelled Cohen_d differs from uncorrected pooled-SD Cohen d, but numerically matches d multiplied by 1 - 3/(4*(n1+n2-2)-1), a small-sample Hedges g approximation. Original author analysis code was not supplied, so this arithmetic observation does not establish the author implementation."
+  },
+  "paper_comparison": {
+    "source": "https://journals.sagepub.com/doi/abs/10.1177/00472395261452397",
+    "accessed_on": "2026-12-15",
+    "metrics": [
+      {
+        "metric": "mean_gbl",
+        "published": 9.1,
+        "recomputed": 8.986038394415358,
+        "difference": -0.11396160558464175,
+        "matches_at_published_precision": false
+      },
+      {
+        "metric": "sd_gbl",
+        "published": 1.13,
+        "recomputed": 1.0103384352621874,
+        "difference": -0.11966156473781253,
+        "matches_at_published_precision": false
+      },
+      {
+        "metric": "mean_control",
+        "published": 8.12,
+        "recomputed": 7.841365461847389,
+        "difference": -0.27863453815260986,
+        "matches_at_published_precision": false
+      },
+      {
+        "metric": "sd_control",
+        "published": 2.68,
+        "recomputed": 2.162636753906668,
+        "difference": -0.517363246093332,
+        "matches_at_published_precision": false
+      },
+      {
+        "metric": "welch_t",
+        "published": 7.6,
+        "recomputed": 10.829186891213109,
+        "difference": 3.229186891213109,
+        "matches_at_published_precision": false
+      },
+      {
+        "metric": "welch_df",
+        "published": 834,
+        "recomputed": 682.1080959594378,
+        "difference": -151.89190404056217,
+        "matches_at_published_precision": false
+      },
+      {
+        "metric": "cohen_d",
+        "published": 0.48,
+        "recomputed": 0.693979225442173,
+        "difference": 0.21397922544217307,
+        "matches_at_published_precision": false
+      },
+      {
+        "metric": "activity_post_r",
+        "published": 0.29,
+        "recomputed": 0.2769242979499888,
+        "difference": -0.013075702050011184,
+        "matches_at_published_precision": false
+      }
+    ],
+    "all_metrics_match": false,
+    "cause_of_difference": "Unknown; archive and later publication may reflect different processing or versions. Do not edit the data to force agreement."
+  },
+  "item_coverage": [
+    {
+      "id": "M1",
+      "source_column": "Please respond to the following: [I enjoyed participating in this activity.]",
+      "item": "I enjoyed participating in this activity.",
+      "label_vi": "Hứng thú tham gia",
+      "scope_vi": "Trải nghiệm thích thú; không phải thang gắn kết hay tự chủ.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M2",
+      "source_column": "Please respond to the following: [The activity kept me interested from start to finish.]",
+      "item": "The activity kept me interested from start to finish.",
+      "label_vi": "Duy trì chú ý",
+      "scope_vi": "Hứng thú/chú ý trong hoạt động.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M3",
+      "source_column": "Please respond to the following: [I felt confident while answering the questions.]",
+      "item": "I felt confident while answering the questions.",
+      "label_vi": "Tự tin trả lời",
+      "scope_vi": "Một câu tự tin theo tình huống; không đủ làm thang cảm nhận năng lực.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M4",
+      "source_column": "Please respond to the following: [I tried my best to perform well.]",
+      "item": "I tried my best to perform well.",
+      "label_vi": "Nỗ lực thực hiện",
+      "scope_vi": "Mức nỗ lực không cho biết làm tự nguyện hay do áp lực.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M5",
+      "source_column": "Please respond to the following: [I was so involved that I lost track of time.]",
+      "item": "I was so involved that I lost track of time.",
+      "label_vi": "Cuốn vào hoạt động",
+      "scope_vi": "Trải nghiệm tập trung/flow, không phải quyền tự chủ.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M6",
+      "source_column": "Please respond to the following: [The activity was challenging but manageable.]",
+      "item": "The activity was challenging but manageable.",
+      "label_vi": "Thử thách vừa sức",
+      "scope_vi": "Cảm nhận thử thách; chỉ liên quan một phần đến năng lực.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M7",
+      "source_column": "Please respond to the following: [I learned useful things from this activity.]",
+      "item": "I learned useful things from this activity.",
+      "label_vi": "Học được điều hữu ích",
+      "scope_vi": "Lợi ích học tập tự khai, không phải hành vi viết mã an toàn.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    },
+    {
+      "id": "M8",
+      "source_column": "Please respond to the following: [Overall, I am satisfied with this learning experience.]",
+      "item": "Overall, I am satisfied with this learning experience.",
+      "label_vi": "Hài lòng",
+      "scope_vi": "Hài lòng với trải nghiệm học tập.",
+      "assal_relatedness_measure": false,
+      "assal_autonomy_measure": false,
+      "validated_competence_scale": false
+    }
+  ],
+  "license": "CC BY 4.0 stated in repository metadata and README.txt inside the verified archive.",
+  "privacy": "Only aggregate summaries are returned. Raw archive is local reference material; survey codes are blank and no log participant IDs, URLs or timestamps are exposed through the API.",
+  "limits": [
+    "1,071 response rows are not independently verified as 1,071 unique participants.",
+    "Raw participant-code and group fields are blank; supplied arm labels are used descriptively and cannot be joined to log IDs.",
+    "No direct relatedness or autonomy items; one confidence item is not a validated perceived-competence scale.",
+    "Eight-item alpha is extremely low in this archive; engagement questions cannot be relabeled as a validated Assal instrument.",
+    "The archive statistics match recomputation but differ from the publisher abstract; cause is unestablished.",
+    "Quiz performance and learning experience are not observed secure-coding behavior or full security internalization.",
+    "No causal effect, factor-structure replication, original Assal ML model or full feedback-loop validation is claimed."
+  ]
+}

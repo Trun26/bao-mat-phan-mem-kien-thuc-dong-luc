@@ -1,0 +1,156 @@
+{
+  "doi": "10.1093/cybsec/tyaf005",
+  "selection": "Purposive selection of nine published excerpts illustrating components, barriers and insufficient evidence. Not all excerpts and not a representative sample.",
+  "unit": "excerpt, not participant",
+  "coded_by": "Draft interpretation prepared with assistant support; student review required. Not author-provided labels. No second-coder agreement measured.",
+  "cases": [
+    {
+      "id": "E01",
+      "participant_id": "P11",
+      "pdf_page": 8,
+      "section": "Taking courses",
+      "source_anchor_en": "all the types of vulnerabilities",
+      "paraphrase_vi": "P11 thích tự chọn khóa học để biết các loại lỗ hổng cần chú ý khi làm ứng dụng.",
+      "evidence_codes": [
+        "LEARNING_KNOWLEDGE",
+        "AUTONOMY_SELF_INITIATED"
+      ],
+      "statement_type": "self_report",
+      "rationale_vi": "Người tham gia nêu sở thích học và mục đích cá nhân. Chưa có phép đo trước/sau hoặc kết quả kỹ năng.",
+      "coding_origin": "analyst_draft_requires_student_review",
+      "source_kind": "published_excerpt_paraphrase",
+      "independent_data": false
+    },
+    {
+      "id": "E02",
+      "participant_id": "P9",
+      "pdf_page": 8,
+      "section": "Receiving in-context support",
+      "source_anchor_en": "left alone on the issue",
+      "paraphrase_vi": "P9 mô tả mục đích ghép người mới với đồng nghiệp để họ không cảm thấy bị bỏ mặc và có người hướng dẫn từng bước.",
+      "evidence_codes": [
+        "LEARNING_COLLAB",
+        "RELATEDNESS_SUPPORT"
+      ],
+      "statement_type": "reported_support_intent",
+      "rationale_vi": "Nội dung nêu ý định hỗ trợ trong nhóm. Không coi đó là bằng chứng mọi người mới đã cảm thấy gắn kết hơn.",
+      "coding_origin": "analyst_draft_requires_student_review",
+      "source_kind": "published_excerpt_paraphrase",
+      "independent_data": false
+    },
+    {
+      "id": "E03",
+      "participant_id": "P1",
+      "pdf_page": 8,
+      "section": "Using CR as a learning tool",
+      "source_anchor_en": "draw on the board",
+      "paraphrase_vi": "P1 kể người review đến giải thích, vẽ trên bảng và chỉ ra việc nên hoặc không nên làm trong code.",
+      "evidence_codes": [
+        "LEARNING_COLLAB"
+      ],
+      "statement_type": "self_report",
+      "rationale_vi": "Có hoạt động học qua review. Đoạn này chưa trực tiếp thể hiện cảm giác thuộc về nhóm hoặc thay đổi động lực.",
+      "coding_origin": "analyst_draft_requires_student_review",
+      "source_kind": "published_excerpt_paraphrase",
+      "independent_data": false
+    },
+    {
+      "id": "E04",
+      "participant_id": "P4",
+      "pdf_page": 10,
+      "section": "Amotivation: perceived lack of competence",
+      "source_anchor_en": "kinda wish I did",
+      "paraphrase_vi": "P4 muốn biết công cụ bảo mật để dùng nhưng nói mình không biết công cụ nào.",
+      "evidence_codes": [
+        "COMPETENCE_GAP"
+      ],
+      "statement_type": "self_report",
+      "rationale_vi": "Bằng chứng về khoảng trống kiến thức công cụ tự thuật. Không chẩn đoán năng lực tổng thể của P4.",
+      "coding_origin": "analyst_draft_requires_student_review",
+      "source_kind": "published_excerpt_paraphrase",
+      "independent_data": false
+    },
+    {
+      "id": "E05",
+      "participant_id": "P2",
+      "pdf_page": 11,
+      "section": "Externally driven motivations",
+      "source_anchor_en": "lose your certification",
+      "paraphrase_vi": "P2 giải thích công ty cần đáp ứng kiểm toán để giữ chứng chỉ và khách hàng.",
+      "evidence_codes": [
+        "EXTERNAL_PRESSURE"
+      ],
+      "statement_type": "self_report",
+      "rationale_vi": "Động lực tuân thủ bên ngoài. Không tự suy ra tự chủ hay gắn kết từ yêu cầu kiểm toán.",
+      "coding_origin": "analyst_draft_requires_student_review",
+      "source_kind": "published_excerpt_paraphrase",
+      "independent_data": false
+    },
+    {
+      "id": "E06",
+      "participant_id": "P3",
+      "pdf_page": 12,
+      "section": "Internally driven motivations: identified and integrated",
+      "source_anchor_en": "not compromise on that",
+      "paraphrase_vi": "P3 không muốn đưa sản phẩm không an toàn hoặc không tôn trọng riêng tư đến người dùng và cố gắng không thỏa hiệp điều đó.",
+      "evidence_codes": [
+        "AUTONOMY_VALUE"
+      ],
+      "statement_type": "self_report",
+      "rationale_vi": "Bằng chứng giá trị và trách nhiệm cá nhân với người dùng. Chưa chứng minh kỹ năng hoặc hiệu quả bảo mật thực tế.",
+      "coding_origin": "analyst_draft_requires_student_review",
+      "source_kind": "published_excerpt_paraphrase",
+      "independent_data": false
+    },
+    {
+      "id": "E07",
+      "participant_id": "P4",
+      "pdf_page": 12,
+      "section": "Internally driven motivations: identified and integrated",
+      "source_anchor_en": "it changes your focus",
+      "paraphrase_vi": "P4 nói nhận ra hậu quả nghiêm trọng của sai sót hoặc bỏ sót nhỏ làm mình thay đổi sự tập trung.",
+      "evidence_codes": [
+        "COMPETENCE_AWARENESS",
+        "AUTONOMY_VALUE"
+      ],
+      "statement_type": "self_report",
+      "rationale_vi": "Áp dụng định nghĩa nhận thức hậu quả ở phần giải thích mô hình trang 12. Hai nhãn cùng xuất hiện không chứng minh quan hệ nhân quả.",
+      "coding_origin": "analyst_draft_requires_student_review",
+      "source_kind": "published_excerpt_paraphrase",
+      "independent_data": false
+    },
+    {
+      "id": "E08",
+      "participant_id": "P7",
+      "pdf_page": 12,
+      "section": "Internally driven motivations: identified and integrated",
+      "source_anchor_en": "worth spending time on",
+      "paraphrase_vi": "P7 nói khi thấy đồng nghiệp dành thời gian cho bảo mật thì có thể thấy việc đó đáng làm; nếu không ai quan tâm thì động lực có thể thấp hơn.",
+      "evidence_codes": [
+        "RELATEDNESS_SHARED_GOAL",
+        "AUTONOMY_VALUE"
+      ],
+      "statement_type": "conditional_statement",
+      "rationale_vi": "Phát biểu mang điều kiện về ảnh hưởng đồng nghiệp. Giữ cờ điều kiện, không diễn giải như quan sát thay đổi trước/sau.",
+      "coding_origin": "analyst_draft_requires_student_review",
+      "source_kind": "published_excerpt_paraphrase",
+      "independent_data": false
+    },
+    {
+      "id": "E09",
+      "participant_id": "P12",
+      "pdf_page": 14,
+      "section": "Company culture",
+      "source_anchor_en": "possible attack vectors",
+      "paraphrase_vi": "P12 kể CTO giới thiệu các hướng tấn công mình chưa từng gặp và thấy nội dung đó thú vị.",
+      "evidence_codes": [
+        "LEARNING_COLLAB"
+      ],
+      "statement_type": "self_report",
+      "rationale_vi": "Có trao đổi kiến thức với CTO. Đoạn ngắn chưa đủ để suy ra năng lực thực tế tăng hoặc toàn bộ mô hình được xác nhận.",
+      "coding_origin": "analyst_draft_requires_student_review",
+      "source_kind": "published_excerpt_paraphrase",
+      "independent_data": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-12-15",
+  "api_passed": true,
+  "static_routes_passed": true,
+  "csv_exports_checked": 5,
+  "source_archive_not_exposed": true,
+  "frontend_render_and_scenario_unit_interactions_passed": true,
+  "html_escaping_passed": true,
+  "visual_browser_check": false,
+  "reviewed_units": 448,
+  "evidence_records": 247,
+  "analysis_completed": true,
+  "teacher_acceptance_assessed": false
+}

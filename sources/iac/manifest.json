@@ -1,0 +1,213 @@
+{
+  "checked_on": "2026-12-15",
+  "base_paper_doi": "10.1093/cybsec/tyaf005",
+  "source": {
+    "title": "Source Code and Interviews with Industry Experts Regarding Compliance Management of IaC-Based Deployments During Runtime",
+    "dataset_doi": "10.5281/zenodo.8252990",
+    "concept_doi": "10.5281/zenodo.8252989",
+    "url": "https://zenodo.org/records/8252990",
+    "paper_title": "Compliance Management of IaC-Based Cloud Deployments During Runtime",
+    "paper_url": "https://eprints.cs.univie.ac.at/7899/"
+  },
+  "archive_md5": "75d797bc791e8684ff787a471f00b13d",
+  "license": "CC BY-NC 4.0, verified from DataCite record for version DOI 10.5281/zenodo.8252990. Educational noncommercial analysis; attribution retained.",
+  "independent_study_count": 1,
+  "independence": "Nine respondents, transcript and answer PDF variants belong to one study; code repositories and concept/version DOIs are not additional datasets.",
+  "inventory": [
+    {
+      "participant": "P1",
+      "transcript_path": "Repository - Anonymized/Interviews/P1/redacted.txt",
+      "transcript_characters": 25887,
+      "answers_path": "Repository - Anonymized/Interviews/P1/P1 - Answers.pdf",
+      "pages": 5,
+      "answers_characters": 11887
+    },
+    {
+      "participant": "P2",
+      "transcript_path": "Repository - Anonymized/Interviews/P2/redacted.txt",
+      "transcript_characters": 50893,
+      "answers_path": "Repository - Anonymized/Interviews/P2/P2 - Answers.pdf",
+      "pages": 5,
+      "answers_characters": 14494
+    },
+    {
+      "participant": "P3",
+      "transcript_path": "Repository - Anonymized/Interviews/P3/redacted.txt",
+      "transcript_characters": 45228,
+      "answers_path": "Repository - Anonymized/Interviews/P3/P3 - Answers.pdf",
+      "pages": 4,
+      "answers_characters": 6332
+    },
+    {
+      "participant": "P4",
+      "transcript_path": "Repository - Anonymized/Interviews/P4/redacted.txt",
+      "transcript_characters": 48045,
+      "answers_path": "Repository - Anonymized/Interviews/P4/P4 - Answers.pdf",
+      "pages": 5,
+      "answers_characters": 9475
+    },
+    {
+      "participant": "P5",
+      "transcript_path": "Repository - Anonymized/Interviews/P5/redacted.txt",
+      "transcript_characters": 45017,
+      "answers_path": "Repository - Anonymized/Interviews/P5/P5 - Answers.pdf",
+      "pages": 4,
+      "answers_characters": 9395
+    },
+    {
+      "participant": "P6",
+      "transcript_path": "Repository - Anonymized/Interviews/P6/redacted.txt",
+      "transcript_characters": 49068,
+      "answers_path": "Repository - Anonymized/Interviews/P6/P6 - Answers.pdf",
+      "pages": 4,
+      "answers_characters": 7353
+    },
+    {
+      "participant": "P7",
+      "transcript_path": "Repository - Anonymized/Interviews/P7/redacted.txt",
+      "transcript_characters": 73620,
+      "answers_path": "Repository - Anonymized/Interviews/P7/P7 - Answers.pdf",
+      "pages": 4,
+      "answers_characters": 11582
+    },
+    {
+      "participant": "P8",
+      "transcript_path": "Repository - Anonymized/Interviews/P8/redacted.txt",
+      "transcript_characters": 38130,
+      "answers_path": "Repository - Anonymized/Interviews/P8/P8 - Answers.pdf",
+      "pages": 4,
+      "answers_characters": 6094
+    },
+    {
+      "participant": "P9",
+      "transcript_path": "Repository - Anonymized/Interviews/P9/translated+redacted.txt",
+      "transcript_characters": 34435,
+      "answers_path": "Repository - Anonymized/Interviews/P9/P9 - Answers.docx.pdf",
+      "pages": 3,
+      "answers_characters": 6829
+    }
+  ],
+  "files": [
+    {
+      "path": "sources/iac/interviews.zip",
+      "sha256": "14b9bfbb02eb4c5c99bb4357f44dc40856c1a34a037cfb0ec5329376697d9ed7",
+      "bytes": 3651639
+    },
+    {
+      "path": "sources/iac/P1_transcript.txt",
+      "sha256": "992b227cc61c4c511745ed291d585f0c4343e93c064274be24ca908193f27422",
+      "bytes": 25888
+    },
+    {
+      "path": "sources/iac/P1_answers.txt",
+      "sha256": "45b173bb25352e5b2843ec783c4226c6f7f4c39860c35bbe8cc743d375afa0b4",
+      "bytes": 11927
+    },
+    {
+      "path": "sources/iac/P2_transcript.txt",
+      "sha256": "44a2478ecc04ee689012dd55681227c5cc999503d0ce1e9a783f4ff69bfd01cf",
+      "bytes": 50893
+    },
+    {
+      "path": "sources/iac/P2_answers.txt",
+      "sha256": "e0e04f138ccbe81659d3d4747819c1b877566a5a2e2f3e11a371fcdfd5e41623",
+      "bytes": 14512
+    },
+    {
+      "path": "sources/iac/P3_transcript.txt",
+      "sha256": "64e390bee08b5d0cc73d82f58ddda0722eecd85aa46a31093ceedb50e1f15928",
+      "bytes": 45228
+    },
+    {
+      "path": "sources/iac/P3_answers.txt",
+      "sha256": "0121a8af2aeb729bf2154f96c7858b00bd11e8051af9688d2b665bfa4d10e596",
+      "bytes": 6342
+    },
+    {
+      "path": "sources/iac/P4_transcript.txt",
+      "sha256": "8f19ac7614409c9936fcffa64f80ef622df19d5d1c6e74f0097616274c53bdf8",
+      "bytes": 48045
+    },
+    {
+      "path": "sources/iac/P4_answers.txt",
+      "sha256": "3548b8646c3eec2d3bad8de926421bdd31199ed840d08868b683e8a2db55f3b3",
+      "bytes": 9485
+    },
+    {
+      "path": "sources/iac/P5_transcript.txt",
+      "sha256": "6b2387d7e4cc0692eb8bb022e448288907d37b26ea88a0c34f828d6cbb8f10a2",
+      "bytes": 45017
+    },
+    {
+      "path": "sources/iac/P5_answers.txt",
+      "sha256": "f69b3c9395ea2fe17fb636617524412a85d1d27402febd6c16830f35eb2fbad2",
+      "bytes": 9415
+    },
+    {
+      "path": "sources/iac/P6_transcript.txt",
+      "sha256": "4e97c9cb40eac3f424a7b433d4b3ce9425d101d39f2cab13cff6352f61da2e29",
+      "bytes": 49068
+    },
+    {
+      "path": "sources/iac/P6_answers.txt",
+      "sha256": "681e0e22dccfd01b880af3e857f871973b41e2adebd685f386b320a8406e934d",
+      "bytes": 7363
+    },
+    {
+      "path": "sources/iac/P7_transcript.txt",
+      "sha256": "404d21db3f05b2b1d4091cd9bcada48ff431441b3d3d66daf2ed9117310965b2",
+      "bytes": 73620
+    },
+    {
+      "path": "sources/iac/P7_answers.txt",
+      "sha256": "b3f70a5752e4082c1886f898b5f0456aaf1e99ebdc7c811af14f3b63202da242",
+      "bytes": 11632
+    },
+    {
+      "path": "sources/iac/P8_transcript.txt",
+      "sha256": "dbbdc1e131fa52b34e17eaceee3794f2db3df78ccb916b64e7b618fefdc85bea",
+      "bytes": 38130
+    },
+    {
+      "path": "sources/iac/P8_answers.txt",
+      "sha256": "77e10e7f4aa764b2d7df1ee088f56e1437e7efa2c45f5165054f96f79f4bbdab",
+      "bytes": 6104
+    },
+    {
+      "path": "sources/iac/P9_transcript.txt",
+      "sha256": "936f2fadb3949cc1caad14c238db17cabfd6618c669f14e0338d61c73d4f7b1c",
+      "bytes": 34437
+    },
+    {
+      "path": "sources/iac/P9_answers.txt",
+      "sha256": "dbdd6e3b87ca370f716a4a4310af190c055da4effebdafc9ce57036f94280b13",
+      "bytes": 6839
+    },
+    {
+      "path": "sources/iac/protocol.txt",
+      "sha256": "78a4d3c164ac8ea60a6f81208ddfbd59f5c78ca72f5bbfa7f2df7989bb6b1265",
+      "bytes": 16608
+    },
+    {
+      "path": "data/iac/evidence.json",
+      "sha256": "a1c4093a9882ea031c5ec32dc2c88985525297b7b9796c469ff39631856da034",
+      "bytes": 5904
+    }
+  ],
+  "protocol": {
+    "question_numbers": 24,
+    "focus": [
+      "effort",
+      "complexity",
+      "uncertainty",
+      "novelty",
+      "conditional adoption"
+    ],
+    "numbering_anomalies": "Several answer PDFs skip question 19 and shift later labels up to 25. Sources are anchored by participant, PDF page and exact text; no alignment by question number alone.",
+    "direct_sdt_need_instrument": false,
+    "temporal_security_internalization_measurement": false
+  },
+  "population": "Mixed industry roles in cloud/IaC development, architecture, management and administration; not identical to the Assal developer sample.",
+  "translation": "P9 has an author-supplied translated+redacted transcript; the translation method is not established here.",
+  "execution_policy": "Original Java/Angular/tool scripts in the archive are reference material only and are never executed by this analysis."
+}

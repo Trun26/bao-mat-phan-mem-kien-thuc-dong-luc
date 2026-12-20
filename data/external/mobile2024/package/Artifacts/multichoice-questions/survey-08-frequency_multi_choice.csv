@@ -1,0 +1,16 @@
+AnswerOption,Count,Percentage
+"Apple Appstore,Google Play",50,36.50%
+Apple Appstore,44,32.12%
+Google Play,28,20.44%
+"Google Play,Other",3,2.19%
+"Apple Appstore,Other",2,1.46%
+"Amazon Appstore,Google Play",2,1.46%
+None,1,0.73%
+"Apple Appstore,Google Play,Microsoft Store,Other",1,0.73%
+"Amazon Appstore,Apple Appstore",1,0.73%
+Amazon Appstore,1,0.73%
+"Amazon Appstore,Apple Appstore,Google Play",1,0.73%
+"Apple Appstore,Google Play,Other",1,0.73%
+"Apple Appstore,Google Play,Microsoft Store",1,0.73%
+Other,1,0.73%
+Total,137,100.00%

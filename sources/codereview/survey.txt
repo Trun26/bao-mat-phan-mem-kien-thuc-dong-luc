@@ -1,0 +1,287 @@
+
+=== PAGE 1 ===
+Welcome 
+Welcome! 
+We are researchers investigating ways to improve code review. By participating in this 
+survey, you help us push code review research forward. 
+Code   review   is   a   valuable   part   of   the   software   development   cycle   for   reducing 
+software defects and improving the quality of software projects. 
+We   are   looking   for   participants   with   software   development   and   code   review 
+experience. In this survey, we would like to ask you questions about your expectations, 
+practices, and experiences during code reviews. 
+The survey lasts approximately 10 minutes and has a total of 8 pages (22 questions, of 
+which 3 ask you to rate a total of 22 statements on a scale). 
+Donation for your participation 
+To thank you for your participation in the survey, we are going to donate 2 USD to a 
+non-profit organization of your choice. 
+We will make the donations at the end of the study for all participants whose survey is 
+valid   and   complete.   The   completed   donations   will   be   announced   on   this   Twitter 
+Account . 
+Please select the organization you prefer for the donation: 
+(*) We reserve the right to not accept the organization you specify, in case the organization's mission does not align with 
+the ethical values of our research team or if it is not possible to make a credit card donation to this organization. In this 
+case, we will donate the amount to one of the other organizations. 
+You can withdraw from the study at any moment. 
+Other (*) - Write-in: 
+=== PAGE 2 ===
+Please keep a copy of the following unique code. You can use this code to request the 
+removal of your responses from this survey at any time, whether you completed the 
+questionnaire or not. 
+This is the ID assigned to you:   ${e://Field/ResponseID} 
+Please, do not share this ID with anyone besides people responsible for the study 
+(Larissa Braz and Prof. Dr. Alberto Bacchelli). Email us with your ID if you decide to 
+delete your data. We will not check your answers under any circumstances. 
+Thank you and we hope you will enjoy participating in our survey! 
+Larissa Braz and Alberto Bacchelli 
+Please contact Larissa Braz ( larissa@ifi.uzh.ch ) if you encounter any problem with the survey. 
+Qualifications 
+Qualification questions 
+As a first step, we would like to ask you two questions to confirm you qualify for this 
+survey. 
+Which of these websites do you most frequently use as an aid when 
+programming? 
+I agree with the   data handling policy 
+Your answers are anonymized to the best of our capabilities. 
+Please do not share personal and/or sensitive information in any open question you will 
+find in the survey. Should this happen, we are going to remove your answer from the 
+final dataset. 
+We will archive the data of this survey on servers hosted at the University of Zurich after 
+the study is completed. 
+Therefore, your data is only stored internally at the University of Zurich and is protected 
+by strict privacy laws. 
+All the data is used only for research purposes; the data will not be sold or privately 
+shared to third parties. 
+The data handling is under the responsibility of Larissa Barbosa and Alberto Bacchelli. 
+Wikipedia 
+MemoryAlpha 
+Linkedin 
+Stack Overflow 
+I have not used any of the websites for programming 
+=== PAGE 3 ===
+Which of these values would be the most fitting for a Boolean? 
+Choose the answer that best fits the definition of a recursive function. 
+CR job 
+Do you review code as part of your work? 
+General CR 
+Please select your three most important motivations for code reviews: 
+Most important motivation 
+Second most important motivation 
+Third most important motivation 
+Do you have other motivations for code review that are in the top three but are 
+not listed above? If so, please list them here. 
+What types of issues do you focus on during your code review sessions? 
+Please specify one type per line 
+True 
+Red 
+Small 
+Solid 
+Quadratic 
+I don't know 
+A function that runs for an infinite time 
+A function that calls itself 
+A function that does not have a return value 
+A function that does not require any inputs 
+A function that can be called from other functions 
+I don't know 
+Yes, because I was told to do so 
+Yes, because I see value in code review 
+No 
+=== PAGE 4 ===
+Do you get any suggestions on what or how you should review? 
+Security specifics 
+Are you familiar with the term   software vulnerability ? 
+A software vulnerability is   “a design flaw or an implementation bug that allows an 
+attacker to cause harm to the stakeholders of an application.   Stakeholders include the 
+application owner, application users, and other entities that rely on the application.   ” 
+-   OWASP 
+Have you ever spotted a vulnerability during a code review? 
+Please rate the following statements about your code review practices: 
+No 
+Yes, from the change author 
+Yes, from a tool 
+Yes - Write-in: 
+Yes 
+I'm not sure 
+No 
+Yes 
+I'm not sure 
+No 
+Strongly 
+disagree   Disagree 
+Neither 
+agree nor 
+disagree   Agree 
+Strongly 
+agree 
+Not 
+applicable 
+It is my responsibility to 
+look for vulnerabilities 
+during code reviews 
+Security experts review my 
+code changes 
+I always consider security 
+during code reviews 
+The application I mainly 
+develop is security- 
+sensitive 
+I can decide what 
+aspects/issues I want to 
+inspect during code 
+reviews 
+=== PAGE 5 ===
+Please rate the following statements about the company/project you mainly 
+develop for : 
+Please rate the following statements based on your experience: 
+Strongly 
+disagree   Disagree 
+Neither 
+agree nor 
+disagree   Agree 
+Strongly 
+agree 
+Not 
+applicable 
+The code changes I review 
+might be affected by 
+vulnerabilities 
+When I suggest 
+something, I think about its 
+security implications 
+I look for specific types of 
+security issues during 
+code reviews 
+Strongly 
+disagree   Disagree 
+Neither 
+agree nor 
+disagree   Agree 
+Strongly 
+agree 
+Not 
+applicable 
+Developers who perform 
+secure code reviews are 
+acknowledged by the 
+company/project leaders 
+The company/project 
+allows developers to 
+acquire security skills by 
+themselves during work 
+hours 
+The security of the 
+application is one of the 
+company/project's main 
+concerns 
+The company/project has 
+a security team 
+The company/project has 
+become more security- 
+aware over the past years 
+The company/project 
+provides security trainings 
+Developers are 
+responsible for ensuring 
+security during code 
+reviews 
+Strongly 
+disagree   Disagree 
+Neither 
+agree nor 
+disagree   Agree 
+Strongly 
+agree 
+Not 
+applicable 
+It is challenging to include 
+security in code reviews 
+Companies need to 
+support more secure 
+practices during the 
+development process 
+It is challenging to include 
+security in   development 
+activities other than code 
+review 
+=== PAGE 6 ===
+What are the challenges you face concerning security during code reviews? 
+What are the challenges of including security in development activities? 
+What would you do/recommend to mitigate these challenges? 
+Demo 
+The following are the last questions of this survey. 
+What is your highest achieved level of education? 
+What is your current employment status? 
+What is your current position related to? 
+What are the programming languages you use the most? 
+Strongly 
+disagree   Disagree 
+Neither 
+agree nor 
+disagree   Agree 
+Strongly 
+agree 
+Not 
+applicable 
+It is part of the developer's 
+job to ensure the security 
+of the application 
+Student 
+Intern 
+Employed 
+Independent contractor, freelancer, or self-employed 
+Unemployed 
+Retired 
+JavaScript 
+Python 
+Rust 
+Java 
+PHP 
+C# 
+C 
+=== PAGE 7 ===
+How many employees does your company have? 
+For how many years have you performed the following activities? 
+In the last three months, how often have you performed the following 
+activities? 
+Feedback 
+Final Feedback 
+Thank you for taking part in our survey! Our goal was to better understand the security 
+code review practices of developers. 
+All your data is anonymous. In addition to analyzing it, may we also include and share it 
+in a public research dataset? 
+Do you have any comments on the survey? 
+C++ 
+TypeScript 
+Other - Write-in: 
+None   1 year or less   2 years   3-5 years 
+6 years or 
+more 
+Developed software in a 
+professional setting (e.g., 
+as employee of an IT- 
+company) 
+Contributed to open- 
+source software 
+Reviewed code 
+Less than once a 
+month 
+About once a 
+month   About once a week 
+Several times per 
+week or daily 
+Designed code 
+Reviewed code 
+Developed code 
+Yes 
+No 
+=== PAGE 8 ===
+Powered by Qualtrics 
+Would you like to receive the results of this study? If so, please specify your email 
+address. 
+Results are used anonymously. Your email will never be shared with anyone and you will not receive any other emails than the results of this 
+study. After we email the study results to you, we will delete your email. 
+Would you like to be interviewed in the context of this study? If so, please specify your 
+email address. 
+Results are used anonymously. Your email will never be shared with anyone and you will not receive any other emails than the ones related to 
+this study. 
+Page 1 of 8 

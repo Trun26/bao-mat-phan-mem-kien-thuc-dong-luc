@@ -1,0 +1,210 @@
+{
+  "source": "https://cora.ucc.ie/server/api/core/bitstreams/f7cbcb4f-e1bd-4383-80af-f6e811604ec1/content",
+  "doi": "10.1109/ICSE-SEIP66354.2025.00054",
+  "table": "VII",
+  "paperPage": 8,
+  "pdfPageIncludingCover": 9,
+  "method": "Spearman coefficients only; pairwise valid rows; comparison at 2 decimals. Significance tests and factor analysis are not claimed reproduced.",
+  "comparisons": [
+    {
+      "a": "SecurityDevInterest_13",
+      "b": "SecurityDevKnowledge_12",
+      "labelA": "Quan tâm đến bảo mật",
+      "labelB": "Kiến thức tự đánh giá",
+      "n": 862,
+      "published": 0.46,
+      "calculated": 0.45884425950503466,
+      "difference": -0.0011557404949653627,
+      "roundingMatch": true
+    },
+    {
+      "a": "SecurityDevInterest_13",
+      "b": "SecurityDevEnjoy_15",
+      "labelA": "Quan tâm đến bảo mật",
+      "labelB": "Thích thú khi lập trình bảo mật",
+      "n": 813,
+      "published": 0.44,
+      "calculated": 0.4415526723660597,
+      "difference": 0.0015526723660597153,
+      "roundingMatch": true
+    },
+    {
+      "a": "SecurityDevKnowledge_12",
+      "b": "SecurityDevEnjoy_15",
+      "labelA": "Kiến thức tự đánh giá",
+      "labelB": "Thích thú khi lập trình bảo mật",
+      "n": 814,
+      "published": 0.25,
+      "calculated": 0.2453839809720126,
+      "difference": -0.004616019027987389,
+      "roundingMatch": true
+    },
+    {
+      "a": "CA",
+      "b": "SecurityDevInterest_13",
+      "labelA": "CA score",
+      "labelB": "Quan tâm đến bảo mật",
+      "n": 862,
+      "published": 0.2,
+      "calculated": 0.20046604547302505,
+      "difference": 0.0004660454730250341,
+      "roundingMatch": true
+    },
+    {
+      "a": "CA",
+      "b": "SecurityDevKnowledge_12",
+      "labelA": "CA score",
+      "labelB": "Kiến thức tự đánh giá",
+      "n": 863,
+      "published": 0.31,
+      "calculated": 0.31197012384267436,
+      "difference": 0.001970123842674365,
+      "roundingMatch": true
+    },
+    {
+      "a": "CA",
+      "b": "SecurityDevEnjoy_15",
+      "labelA": "CA score",
+      "labelB": "Thích thú khi lập trình bảo mật",
+      "n": 814,
+      "published": 0.11,
+      "calculated": 0.10621812869202467,
+      "difference": -0.003781871307975332,
+      "roundingMatch": true
+    },
+    {
+      "a": "OrgSize_20",
+      "b": "SecurityDevInterest_13",
+      "labelA": "Quy mô tổ chức",
+      "labelB": "Quan tâm đến bảo mật",
+      "n": 862,
+      "published": 0.03,
+      "calculated": 0.027513499399333244,
+      "difference": -0.002486500600666755,
+      "roundingMatch": true
+    },
+    {
+      "a": "OrgSize_20",
+      "b": "SecurityDevKnowledge_12",
+      "labelA": "Quy mô tổ chức",
+      "labelB": "Kiến thức tự đánh giá",
+      "n": 863,
+      "published": 0.08,
+      "calculated": 0.08174427559678539,
+      "difference": 0.0017442755967853885,
+      "roundingMatch": true
+    },
+    {
+      "a": "OrgSize_20",
+      "b": "SecurityDevEnjoy_15",
+      "labelA": "Quy mô tổ chức",
+      "labelB": "Thích thú khi lập trình bảo mật",
+      "n": 814,
+      "published": -0.03,
+      "calculated": -0.029454927032032636,
+      "difference": 0.0005450729679673631,
+      "roundingMatch": true
+    },
+    {
+      "a": "OrgSize_20",
+      "b": "CA",
+      "labelA": "Quy mô tổ chức",
+      "labelB": "CA score",
+      "n": 863,
+      "published": 0.28,
+      "calculated": 0.28041639760772996,
+      "difference": 0.0004163976077299347,
+      "roundingMatch": true
+    },
+    {
+      "a": "OrgNumDevs_21",
+      "b": "SecurityDevInterest_13",
+      "labelA": "Số lập trình viên trong tổ chức",
+      "labelB": "Quan tâm đến bảo mật",
+      "n": 860,
+      "published": 0.03,
+      "calculated": 0.03123872696767189,
+      "difference": 0.0012387269676718896,
+      "roundingMatch": true
+    },
+    {
+      "a": "OrgNumDevs_21",
+      "b": "SecurityDevKnowledge_12",
+      "labelA": "Số lập trình viên trong tổ chức",
+      "labelB": "Kiến thức tự đánh giá",
+      "n": 861,
+      "published": 0.09,
+      "calculated": 0.09156733657768444,
+      "difference": 0.0015673365776844445,
+      "roundingMatch": true
+    },
+    {
+      "a": "OrgNumDevs_21",
+      "b": "SecurityDevEnjoy_15",
+      "labelA": "Số lập trình viên trong tổ chức",
+      "labelB": "Thích thú khi lập trình bảo mật",
+      "n": 812,
+      "published": 0.01,
+      "calculated": 0.014117367969448786,
+      "difference": 0.004117367969448785,
+      "roundingMatch": true
+    },
+    {
+      "a": "OrgNumDevs_21",
+      "b": "CA",
+      "labelA": "Số lập trình viên trong tổ chức",
+      "labelB": "CA score",
+      "n": 861,
+      "published": 0.32,
+      "calculated": 0.31798831641454717,
+      "difference": -0.002011683585452839,
+      "roundingMatch": true
+    },
+    {
+      "a": "AloneOrTeam_19",
+      "b": "SecurityDevInterest_13",
+      "labelA": "Quy mô nhóm",
+      "labelB": "Quan tâm đến bảo mật",
+      "n": 862,
+      "published": 0.02,
+      "calculated": 0.01586613095380798,
+      "difference": -0.004133869046192021,
+      "roundingMatch": true
+    },
+    {
+      "a": "AloneOrTeam_19",
+      "b": "SecurityDevKnowledge_12",
+      "labelA": "Quy mô nhóm",
+      "labelB": "Kiến thức tự đánh giá",
+      "n": 863,
+      "published": 0.12,
+      "calculated": 0.11530691974742323,
+      "difference": -0.004693080252576767,
+      "roundingMatch": true
+    },
+    {
+      "a": "AloneOrTeam_19",
+      "b": "SecurityDevEnjoy_15",
+      "labelA": "Quy mô nhóm",
+      "labelB": "Thích thú khi lập trình bảo mật",
+      "n": 814,
+      "published": 0.01,
+      "calculated": 0.013597838018270603,
+      "difference": 0.003597838018270603,
+      "roundingMatch": true
+    },
+    {
+      "a": "AloneOrTeam_19",
+      "b": "CA",
+      "labelA": "Quy mô nhóm",
+      "labelB": "CA score",
+      "n": 863,
+      "published": 0.29,
+      "calculated": 0.28992345106739176,
+      "difference": -0.00007654893260822249,
+      "roundingMatch": true
+    }
+  ],
+  "matches": 18,
+  "total": 18
+}

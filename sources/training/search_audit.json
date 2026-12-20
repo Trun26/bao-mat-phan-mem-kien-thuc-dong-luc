@@ -1,0 +1,58 @@
+{
+  "checked_on": "2026-12-14",
+  "osf_metadata_nodes_screened": 1191,
+  "metadata_screen_is_not_1191_eligible_datasets": true,
+  "official_davis_supplement": {
+    "sha256": "33c3a4a44350c0ce8cd855f5ac2613d41d834c5e0fd720bd1537b802aef4f8b6",
+    "md5": "2e77d4ac0df115144480cf8f7e0d4b7e",
+    "raw_response_matrix_found": false
+  },
+  "new_full_assal_datasets": 0,
+  "new_partial_training_study": 1,
+  "source_decisions": [
+    {
+      "id": "joy2025_remote",
+      "title": "Intrinsic Motivation and ISP Compliance: A Factor Analytic Study in Remote Work Using Self-Determination Theory",
+      "paper_doi": "10.1109/AIIoT65859.2025.11105330",
+      "source": "https://ieeexplore.ieee.org/abstract/document/11105330",
+      "reported_n": 114,
+      "file_status": "IEEE metadata and public dissertation located. DataCite record resolves to a ResearchGate dissertation DOI, not a participant-level dataset. No raw response matrix downloaded.",
+      "decision": "Thematically relevant autonomy/competence/relatedness and ISP study. Not an available third dataset; derivative publications and the dissertation must not be counted as independent cohorts.",
+      "file_status_vi": "Xác minh bài IEEE 114 người và luận án liên quan. Bản ghi DataCite là luận án, chưa phải tệp phản hồi từng người đã tải.",
+      "decision_vi": "Gần mô hình cần tìm; không tính luận án và các bài cùng mẫu thành nhiều bộ độc lập."
+    },
+    {
+      "id": "training2026_osf",
+      "title": "Enhancing self-determined motivation for cybersecurity behavior through game-based learning; companion situational-judgment study",
+      "source": "https://osf.io/kwbyr/",
+      "companion": "https://osf.io/urmsh/",
+      "paper_doi": "10.1016/j.cose.2026.105120",
+      "raw_n_each_file": 184,
+      "file_status": "Downloaded and verified SHA-256 for two SAV files and the companion R/SPSS scripts. Numeric-only extracts created. SJT author time filter reproduces n=154 and group counts 70/84; 402 stored total scores match their component sums.",
+      "decision": "New real secondary data for a partial learning/motivation extension. Treat the two files conservatively as one study, do not join by row order. No perceived-competence, relatedness or autonomy-need scales; not a complete Assal validation.",
+      "file_status_vi": "Đã tải hai SAV và mã R/SPSS, khớp SHA-256. Bộ lọc SJT cho 154 người, nhóm 70/84; 402 tổng điểm khớp phép cộng thành phần.",
+      "decision_vi": "Dữ liệu mới dùng kiểm tra nhánh học/động lực; hai tệp tính bảo thủ là một nghiên cứu, thiếu các thang nhu cầu để kiểm chứng toàn bộ Assal."
+    },
+    {
+      "id": "makarudze2026_interviews",
+      "title": "Vulnerabilities in Open-Source Dependencies: A Developer's Perspective",
+      "source": "https://zenodo.org/records/20576332",
+      "data_doi": "10.5281/zenodo.20576332",
+      "reported_n": 21,
+      "file_status": "Repository page advertises interview PDFs, a participant-profile workbook, an interview guide and thematic analysis. The inspected interview download returned HTTP 403; no transcript file was obtained.",
+      "decision": "Potential qualitative secondary-analysis corpus, not an obtained dataset. Do not code unobserved interviews or claim whole-model validation.",
+      "file_status_vi": "Kho công bố phỏng vấn và bảng phân tích chủ đề; liên kết tệp kiểm tra trả HTTP 403, chưa tải được transcript.",
+      "decision_vi": "Ứng viên đối chiếu định tính; chưa đọc được tệp nên chưa gán nhãn hay tính kết quả."
+    },
+    {
+      "id": "santana2026_psychsafety",
+      "title": "Psychological Safety in Software Development: Interview Transcripts, Coding Schema, and Empirical Dataset",
+      "source": "https://zenodo.org/records/18483236",
+      "data_doi": "10.5281/zenodo.18483236",
+      "file_status": "Repository advertises anonymized interview transcripts and codebook workbook, CC BY 4.0. Direct workbook download returned HTTP 403; no workbook was obtained.",
+      "decision": "Potential software-team context corpus, not necessarily security behavior. Concept and scope must be reviewed after file access; not a complete Assal dataset.",
+      "file_status_vi": "Kho mô tả transcript đã khử định danh và codebook, giấy phép CC BY 4.0. Tải workbook trả HTTP 403.",
+      "decision_vi": "Có thể hỗ trợ bối cảnh nhóm phát triển; chưa đủ căn cứ về thực hành bảo mật và chưa lấy được tệp để phân tích."
+    }
+  ]
+}

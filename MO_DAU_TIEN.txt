@@ -1,0 +1,2 @@
+Mo README.md. Can Node.js 24. Chay npm ci, npm run verify, npm start.
+Mo http://127.0.0.1:3039/#corpus-review.

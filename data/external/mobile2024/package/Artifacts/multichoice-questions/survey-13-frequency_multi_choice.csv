@@ -1,0 +1,18 @@
+AnswerOption,Count,Percentage
+"Regularly updating libraries/frameworks to their latest versions,Using only well-established and trusted libraries/frameworks",38,27.74%
+Using only well-established and trusted libraries/frameworks,23,16.79%
+"Regularly updating libraries/frameworks to their latest versions,Using only well-established and trusted libraries/frameworks,Using vulnerability/security scanners",15,10.95%
+"Regularly updating libraries/frameworks to their latest versions,Using only well-established and trusted libraries/frameworks,Rely on security reviews conducted by others on the libraries/framework",15,10.95%
+Regularly updating libraries/frameworks to their latest versions,14,10.22%
+Other,8,5.84%
+"Regularly updating libraries/frameworks to their latest versions,Using only well-established and trusted libraries/frameworks,Using vulnerability/security scanners,Rely on security reviews conducted by others on the libraries/framework",6,4.38%
+"Using only well-established and trusted libraries/frameworks,Using vulnerability/security scanners",4,2.92%
+"Regularly updating libraries/frameworks to their latest versions,Using vulnerability/security scanners",3,2.19%
+Using vulnerability/security scanners,2,1.46%
+"Using only well-established and trusted libraries/frameworks,Using vulnerability/security scanners,Rely on security reviews conducted by others on the libraries/framework",2,1.46%
+"Using only well-established and trusted libraries/frameworks,Rely on security reviews conducted by others on the libraries/framework",2,1.46%
+Rely on security reviews conducted by others on the libraries/framework,2,1.46%
+"Regularly updating libraries/frameworks to their latest versions,Rely on security reviews conducted by others on the libraries/framework",1,0.73%
+"Using vulnerability/security scanners,Rely on security reviews conducted by others on the libraries/framework",1,0.73%
+"Using only well-established and trusted libraries/frameworks,Rely on security reviews conducted by others on the libraries/framework,Other",1,0.73%
+Total,137,100.00%

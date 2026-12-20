@@ -1,0 +1,690 @@
+{
+  "checked_on": "2026-12-14",
+  "base_paper_doi": "10.1093/cybsec/tyaf005",
+  "whole_assal_model_validated": false,
+  "independent_study_count": 1,
+  "independence": "Two files from an apparently shared 184-row training study; count conservatively as one cohort. Do not join files by row order or treat waves/groups as independent datasets.",
+  "privacy": "Only numeric scale items, scored test components, group indicator and completion times retained. Names, response IDs, participant codewords, dates, demographics, school/class identifiers and free text excluded.",
+  "license": "No explicit reuse license in inspected OSF node metadata. Local research only; do not redistribute respondent extracts without clarifying terms.",
+  "motivation": {
+    "source": "https://osf.io/kwbyr/",
+    "raw_n": 184,
+    "range": [
+      1,
+      6
+    ],
+    "waves": [
+      "",
+      "Post_",
+      "Follow_"
+    ],
+    "groups": {
+      "amotivation": [
+        "AMO_1",
+        "AMO_2",
+        "AMO_3"
+      ],
+      "external_regulation": [
+        "EXT_4",
+        "EXT_5",
+        "EXT_6",
+        "EXT_7",
+        "EXT_8",
+        "EXT_9"
+      ],
+      "introjected_regulation": [
+        "INTRO_10",
+        "INTRO_11",
+        "INTRO_12",
+        "INTRO_13"
+      ],
+      "identified_regulation": [
+        "IDN_14",
+        "IDN_15",
+        "IDN_16"
+      ],
+      "intrinsic_regulation": [
+        "INTRI_17",
+        "INTRI_18",
+        "INTRI_19"
+      ]
+    },
+    "coverage": "Security-specific motivational regulations at three times, not competence/relatedness/autonomy-need scales. No full Assal validation. Composite calculations below require all items; these are our descriptive checks, not reproduction of an unavailable motivation-model analysis.",
+    "variables": [
+      {
+        "field": "control",
+        "label": "control"
+      },
+      {
+        "field": "AMO_1",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn ich habe das Gefühl, bei solchen Tätigkeiten meine Zeit zu verschwenden."
+      },
+      {
+        "field": "AMO_2",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn diese Tätigkeiten sind die Anstrengung nicht wert."
+      },
+      {
+        "field": "AMO_3",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn diese Tätigkeiten sind sinnlos."
+      },
+      {
+        "field": "EXT_4",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, um von meinen Vorgesetzten und Kollegen Anerkennung zu erhalten."
+      },
+      {
+        "field": "EXT_5",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil meine Vorgesetzten und Kollegen mich dann stärker respektieren."
+      },
+      {
+        "field": "EXT_6",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, um zu vermeiden, dass ich von meinen Vorgesetzten und Kollegen kritisiert werde."
+      },
+      {
+        "field": "EXT_7",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich stregene mich an, weil mein Arbeitgeber oder meine Vorgesetzten mich nur dann finanziell belohnen."
+      },
+      {
+        "field": "EXT_8",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil mein Arbeitgeber oder meine Vorgesetzten mir größere Job-Sicherheit bieten."
+      },
+      {
+        "field": "EXT_9",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich sonst riskiere, meinen Arbeit zu verlieren."
+      },
+      {
+        "field": "INTRO_10",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mir beweisen muss, dass ich dazu in der Lage bin."
+      },
+      {
+        "field": "INTRO_11",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich dann stolz auf mich bin."
+      },
+      {
+        "field": "INTRO_12",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mich sonst dafür schämen würde."
+      },
+      {
+        "field": "INTRO_13",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mich sonst schlecht fühlen würde."
+      },
+      {
+        "field": "IDN_14",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es mir persönlich wichtig ist."
+      },
+      {
+        "field": "IDN_15",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es meinen Wertvorstellungen entspricht."
+      },
+      {
+        "field": "IDN_16",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es mir persönlich etwas bedeutet."
+      },
+      {
+        "field": "INTRI_17",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich Spaß daran habe."
+      },
+      {
+        "field": "INTRI_18",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil die Ausübung für mich spannend ist."
+      },
+      {
+        "field": "INTRI_19",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil die Ausübung für mich interessant ist."
+      },
+      {
+        "field": "Post_AMO_1",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn ich habe das Gefühl, bei solchen Tätigkeiten meine Zeit zu verschwenden."
+      },
+      {
+        "field": "Post_AMO_2",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn diese Tätigkeiten sind die Anstrengung nicht wert."
+      },
+      {
+        "field": "Post_AMO_3",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn diese Tätigkeiten sind sinnlos."
+      },
+      {
+        "field": "Post_EXT_4",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, um von meinen Vorgesetzten und Kollegen Anerkennung zu erhalten."
+      },
+      {
+        "field": "Post_EXT_5",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil meine Vorgesetzten und Kollegen mich dann stärker respektieren."
+      },
+      {
+        "field": "Post_EXT_6",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, um zu vermeiden, dass ich von meinen Vorgesetzten und Kollegen kritisiert werde."
+      },
+      {
+        "field": "Post_EXT_7",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich stregene mich an, weil mein Arbeitgeber oder meine Vorgesetzten mich nur dann finanziell belohnen."
+      },
+      {
+        "field": "Post_EXT_8",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil mein Arbeitgeber oder meine Vorgesetzten mir größere Job-Sicherheit bieten."
+      },
+      {
+        "field": "Post_EXT_9",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich sonst riskiere, meinen Arbeit zu verlieren."
+      },
+      {
+        "field": "Post_INTRO_10",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mir beweisen muss, dass ich dazu in der Lage bin."
+      },
+      {
+        "field": "Post_INTRO_11",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich dann stolz auf mich bin."
+      },
+      {
+        "field": "Post_INTRO_12",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mich sonst dafür schämen würde."
+      },
+      {
+        "field": "Post_INTRO_13",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mich sonst schlecht fühlen würde."
+      },
+      {
+        "field": "Post_IDN_14",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es mir persönlich wichtig ist."
+      },
+      {
+        "field": "Post_IDN_15",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es meinen Wertvorstellungen entspricht."
+      },
+      {
+        "field": "Post_IDN_16",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es mir persönlich etwas bedeutet."
+      },
+      {
+        "field": "Post_INTRI_17",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich Spaß daran habe."
+      },
+      {
+        "field": "Post_INTRI_18",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil die Ausübung für mich spannend ist."
+      },
+      {
+        "field": "Post_INTRI_19",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil die Ausübung für mich interessant ist."
+      },
+      {
+        "field": "Follow_AMO_1",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn ich habe das Gefühl, bei solchen Tätigkeiten meine Zeit zu verschwenden."
+      },
+      {
+        "field": "Follow_AMO_2",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn diese Tätigkeiten sind die Anstrengung nicht wert."
+      },
+      {
+        "field": "Follow_AMO_3",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich nicht an, denn diese Tätigkeiten sind sinnlos."
+      },
+      {
+        "field": "Follow_EXT_4",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, um von meinen Vorgesetzten und Kollegen Anerkennung zu erhalten."
+      },
+      {
+        "field": "Follow_EXT_5",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil meine Vorgesetzten und Kollegen mich dann stärker respektieren."
+      },
+      {
+        "field": "Follow_EXT_6",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, um zu vermeiden, dass ich von meinen Vorgesetzten und Kollegen kritisiert werde."
+      },
+      {
+        "field": "Follow_EXT_7",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich stregene mich an, weil mein Arbeitgeber oder meine Vorgesetzten mich nur dann finanziell belohnen."
+      },
+      {
+        "field": "Follow_EXT_8",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil mein Arbeitgeber oder meine Vorgesetzten mir größere Job-Sicherheit bieten."
+      },
+      {
+        "field": "Follow_EXT_9",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich sonst riskiere, meinen Arbeit zu verlieren."
+      },
+      {
+        "field": "Follow_INTRO_10",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mir beweisen muss, dass ich dazu in der Lage bin."
+      },
+      {
+        "field": "Follow_INTRO_11",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich dann stolz auf mich bin."
+      },
+      {
+        "field": "Follow_INTRO_12",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mich sonst dafür schämen würde."
+      },
+      {
+        "field": "Follow_INTRO_13",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich mich sonst schlecht fühlen würde."
+      },
+      {
+        "field": "Follow_IDN_14",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es mir persönlich wichtig ist."
+      },
+      {
+        "field": "Follow_IDN_15",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es meinen Wertvorstellungen entspricht."
+      },
+      {
+        "field": "Follow_IDN_16",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil es mir persönlich etwas bedeutet."
+      },
+      {
+        "field": "Follow_INTRI_17",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil ich Spaß daran habe."
+      },
+      {
+        "field": "Follow_INTRI_18",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil die Ausübung für mich spannend ist."
+      },
+      {
+        "field": "Follow_INTRI_19",
+        "label": "WICHTIG: Bitte sorgfältig und ehrlich beantworten :)\n\n\n\nEs gibt verschiedene Gründe, warum Sie sich bei der Erledigung Ihrer täglichen Aufgaben in Ihrer Organisation informationssicher verhalten – oder auch nicht.\n\n\n\nDas liegt daran, dass Tätigkeiten zum Schutz sensibler Daten vor unbefugtem Zugriff, Verlust, Diebstahl oder Beschädigung oft zeitaufwendig und herausfordernd sein kann.\n\n\n\nBitte geben Sie für jeden der folgenden Gründe an, inwieweit Sie der jeweiligen Aussage zustimmen. - Ich strenge mich an, weil die Ausübung für mich interessant ist."
+      },
+      {
+        "field": "Minuten_Pretest",
+        "label": null
+      },
+      {
+        "field": "Minuten_Posttest",
+        "label": null
+      },
+      {
+        "field": "Minuten_FollowUp",
+        "label": null
+      }
+    ]
+  },
+  "sjt": {
+    "source": "https://osf.io/urmsh/",
+    "paper_doi": "10.1016/j.cose.2026.105120",
+    "raw_n": 184,
+    "reported_screened_n": 154,
+    "reported_groups": {
+      "0": 70,
+      "1": 84
+    },
+    "group_labels": {
+      "0": "Control",
+      "1": "Intervention"
+    },
+    "range": [
+      0,
+      42
+    ],
+    "screen": "All observed pre/post/follow completion times >7.5 minutes; missing wave times retained. Matches first filter in authors R script.",
+    "coverage": "Performance-based cybersecurity competence, not perceived competence-need in Assal. Recompute stored component sums and describe samples; no latent change score model or causal estimate reproduced.",
+    "variables": [
+      {
+        "field": "control",
+        "label": "control"
+      },
+      {
+        "field": "A1.01_TA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.01_TI_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.01_TIA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.01_TC_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.01_TJ_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.01_TM_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.01_TCFU_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.01_TA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.01_TI_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.01_TIA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.01_TC_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.01_TJ_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.01_TM_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.01_TCFU_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.01_TA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.01_TI_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.01_TIA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.01_TC_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.01_TJ_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.01_TM_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.01_TCFU_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.02_TA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.02_TI_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.02_TIA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.02_TC_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.02_TJ_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.02_TM_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.02_TCFU_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.02_TA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.02_TI_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.02_TIA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.02_TC_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.02_TJ_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.02_TM_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.02_TCFU_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.02_TA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.02_TI_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.02_TIA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.02_TC_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.02_TJ_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.02_TM_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.02_TCFU_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.03_TA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.03_TI_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.03_TIA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.03_TC_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.03_TJ_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.03_TM_Scoring",
+        "label": null
+      },
+      {
+        "field": "A1.03_TCFU_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.03_TA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.03_TI_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.03_TIA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.03_TC_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.03_TJ_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.03_TM_Scoring",
+        "label": null
+      },
+      {
+        "field": "A2.03_TCFU_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.03_TA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.03_TI_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.03_TIA_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.03_TC_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.03_TJ_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.03_TM_Scoring",
+        "label": null
+      },
+      {
+        "field": "A3.03_TCFU_Scoring",
+        "label": null
+      },
+      {
+        "field": "Total_A1_01_Score",
+        "label": null
+      },
+      {
+        "field": "Total_A2_01_Score",
+        "label": null
+      },
+      {
+        "field": "Total_A3_01_Score",
+        "label": null
+      },
+      {
+        "field": "Total_A1_02_Score",
+        "label": null
+      },
+      {
+        "field": "Total_A2_02_Score",
+        "label": null
+      },
+      {
+        "field": "Total_A3_02_Score",
+        "label": null
+      },
+      {
+        "field": "Total_A1_03_Score",
+        "label": null
+      },
+      {
+        "field": "Total_A2_03_Score",
+        "label": null
+      },
+      {
+        "field": "Total_A3_03_Score",
+        "label": null
+      },
+      {
+        "field": "Pretest_Gesamt",
+        "label": null
+      },
+      {
+        "field": "Posttest_Gesamt",
+        "label": null
+      },
+      {
+        "field": "FollowUp_Gesamt",
+        "label": null
+      },
+      {
+        "field": "Minuten_Pretest",
+        "label": null
+      },
+      {
+        "field": "Minuten_Posttest",
+        "label": null
+      },
+      {
+        "field": "Minuten_FollowUp",
+        "label": null
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "data/training/motivation_items.csv",
+      "sha256": "2a38cab42110985ed52e6777018571bd4f36c323eda1a62b374d8c83e6e42068",
+      "raw_sha256": "63a21cb0fcff0fc1997afde69c378fddaff476547c0ee740b8d49172c1a7be1b",
+      "source": "https://osf.io/kwbyr/",
+      "raw_n": 184,
+      "columns": 61
+    },
+    {
+      "path": "data/training/sjt_items.csv",
+      "sha256": "9e6952061158f8cc719b37a961ba4446d55399f8bcd97a399a577088697a822f",
+      "raw_sha256": "308a8d9af33c0b46485b9f56a08dc7313a17f215ff29c4f1bc4cba961c06a0fa",
+      "source": "https://osf.io/urmsh/",
+      "raw_n": 184,
+      "columns": 79
+    }
+  ],
+  "downloads": [
+    {
+      "source": "https://osf.io/kwbyr/",
+      "name": "Effectiveness_Motivation.sav",
+      "url": "https://osf.io/download/69df22ca1f3dabf233e46b7e/",
+      "sha256": "63a21cb0fcff0fc1997afde69c378fddaff476547c0ee740b8d49172c1a7be1b",
+      "bytes": 1500975,
+      "verified": true
+    },
+    {
+      "source": "https://osf.io/urmsh/",
+      "name": "Effectiveness_SJT.sav",
+      "url": "https://osf.io/download/69663443a8601b3a0d745b7c/",
+      "sha256": "308a8d9af33c0b46485b9f56a08dc7313a17f215ff29c4f1bc4cba961c06a0fa",
+      "bytes": 511173,
+      "verified": true
+    },
+    {
+      "source": "https://osf.io/urmsh/",
+      "name": "Effectiveness_SJT_R.R",
+      "url": "https://osf.io/download/tx96p/",
+      "sha256": "ae9e8601be915ebeb0e91211f537a72fa62f3082f53c87c830c2364d3c906de7",
+      "bytes": 37870,
+      "verified": true
+    },
+    {
+      "source": "https://osf.io/urmsh/",
+      "name": "Effectiveness_SJT_SPSS.sps",
+      "url": "https://osf.io/download/6992d4982f6f1510b7d16773/",
+      "sha256": "f00f013e3d7e1bc914544d6f78f0574fae40abb41e9440284dfc998e0408a63a",
+      "bytes": 19938,
+      "verified": true
+    }
+  ]
+}

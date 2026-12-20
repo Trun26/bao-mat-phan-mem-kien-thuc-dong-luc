@@ -1,0 +1,7 @@
+﻿scenario,study,selected_excerpts,competence_support,competence_barrier,relatedness_support,autonomy_support,scope
+"selected_draft","codereview","6","0","3","0","1","Selected draft examples only; no prevalence or causal estimates"
+"selected_draft","dependencies","6","1","1","1","1","Selected draft examples only; no prevalence or causal estimates"
+"selected_draft","iac","9","0","2","1","0","Selected draft examples only; no prevalence or causal estimates"
+"strict_security_self_report","codereview","4","0","3","0","1","Selected draft examples only; no prevalence or causal estimates"
+"strict_security_self_report","dependencies","5","1","1","1","0","Selected draft examples only; no prevalence or causal estimates"
+"strict_security_self_report","iac","2","0","2","0","0","Selected draft examples only; no prevalence or causal estimates"

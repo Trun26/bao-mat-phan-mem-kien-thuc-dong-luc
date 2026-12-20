@@ -1,0 +1,1019 @@
+{
+  "checked_on": "2026-12-15",
+  "source": {
+    "title": "Source Code and Interviews with Industry Experts Regarding Compliance Management of IaC-Based Deployments During Runtime",
+    "dataset_doi": "10.5281/zenodo.8252990",
+    "concept_doi": "10.5281/zenodo.8252989",
+    "url": "https://zenodo.org/records/8252990",
+    "paper_title": "Compliance Management of IaC-Based Cloud Deployments During Runtime",
+    "paper_url": "https://eprints.cs.univie.ac.at/7899/"
+  },
+  "license": "CC BY-NC 4.0, verified from DataCite record for version DOI 10.5281/zenodo.8252990. Educational noncommercial analysis; attribution retained.",
+  "source_files_verified": 21,
+  "source_archive_md5_verified": true,
+  "original_transcripts_verified": 9,
+  "canonical_answer_documents": 9,
+  "extra_pdf_versions_not_new_participants": 1,
+  "translation": "P9 has an author-supplied translated+redacted transcript; the translation method is not established here.",
+  "protocol": {
+    "question_numbers": 24,
+    "focus": [
+      "effort",
+      "complexity",
+      "uncertainty",
+      "novelty",
+      "conditional adoption"
+    ],
+    "numbering_anomalies": "Several answer PDFs skip question 19 and shift later labels up to 25. Sources are anchored by participant, PDF page and exact text; no alignment by question number alone.",
+    "direct_sdt_need_instrument": false,
+    "temporal_security_internalization_measurement": false
+  },
+  "population": "Mixed industry roles in cloud/IaC development, architecture, management and administration; not identical to the Assal developer sample.",
+  "applications": [
+    {
+      "id": "IAC-E01",
+      "participant": "P1",
+      "page": 2,
+      "anchor": "I don't know how to deal with, with such compliance rules",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "P1 chưa biết xử lý một số quy tắc tuân thủ cho dịch vụ đám mây. Đây là thiếu hiểu biết về nhiệm vụ được nêu, không phải điểm năng lực đo khách quan.",
+      "basis": "current_task_knowledge_gap",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P1",
+        "page": 2
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+    },
+    {
+      "id": "IAC-E02",
+      "participant": "P2",
+      "page": 3,
+      "anchor": "You need a community who creates those plugins",
+      "codes": [],
+      "paraphrase_vi": "P2 đề xuất cộng đồng xây dựng plugin. Đề xuất có thư viện dùng chung chưa chứng minh cảm giác gắn kết đã trải nghiệm.",
+      "basis": "hypothetical_resource_support",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P2",
+        "page": 3
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+    },
+    {
+      "id": "IAC-E03",
+      "participant": "P3",
+      "page": 4,
+      "anchor": "The tooling is good and mature enough",
+      "codes": [],
+      "paraphrase_vi": "P3 cân nhắc dùng công cụ nếu đủ trưởng thành. Chấp nhận công cụ có điều kiện không đồng nghĩa tự nguyện nội tâm hóa giá trị bảo mật.",
+      "basis": "conditional_tool_adoption",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P3",
+        "page": 4
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+    },
+    {
+      "id": "IAC-E04",
+      "participant": "P4",
+      "page": 3,
+      "anchor": "we know what we need to achieve, but we do not know how",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "P4 nói nhóm biết mục tiêu bảo mật nhưng chưa biết cách triển khai hướng dẫn thành thay đổi kỹ thuật.",
+      "basis": "current_collective_task_knowledge_gap",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P4",
+        "page": 3
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+    },
+    {
+      "id": "IAC-E05",
+      "participant": "P5",
+      "page": 2,
+      "anchor": "We did this by asking around and by going into Docker",
+      "codes": [
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "P5 đã hỏi người khác để tìm hiểu các thành phần Docker. Có trao đổi thông tin về kiến trúc, chưa đủ suy ra tăng cảm nhận năng lực hay gắn kết về bảo mật.",
+      "basis": "reported_architecture_information_exchange",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P5",
+        "page": 2
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+    },
+    {
+      "id": "IAC-E06",
+      "participant": "P6",
+      "page": 3,
+      "anchor": "also something I haven't no idea",
+      "codes": [],
+      "paraphrase_vi": "P6 không biết cách tổ chức xử lý vi phạm. Vì việc này có thể ngoài vai trò của người trả lời, không suy ra người đó thiếu năng lực bảo mật.",
+      "basis": "role_knowledge_limit",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P6",
+        "page": 3
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+    },
+    {
+      "id": "IAC-E07",
+      "participant": "P7",
+      "page": 4,
+      "anchor": "these persons can sit together with experts coding the rules",
+      "codes": [
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "P7 hình dung chuyên gia bảo mật và người viết mã cùng làm quy tắc. Đây là cách phối hợp được đề xuất, chưa phải thay đổi gắn kết đã quan sát.",
+      "basis": "proposed_collaboration",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P7",
+        "page": 4
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+    },
+    {
+      "id": "IAC-E08",
+      "participant": "P8",
+      "page": 3,
+      "anchor": "it's easy to just ask the human that did that and they explain it to you",
+      "codes": [
+        "LEARNING_COLLAB",
+        "RELATEDNESS_SUPPORT"
+      ],
+      "paraphrase_vi": "P8 mô tả có thể hỏi người đã làm hệ thống và được họ giải thích. Bằng chứng về hỗ trợ trong công việc kiến trúc; chưa chứng minh quan hệ dẫn tới tự chủ bảo mật.",
+      "basis": "reported_colleague_explanation",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "supporting_evidence",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P8",
+        "page": 3
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+    },
+    {
+      "id": "IAC-E09",
+      "participant": "P9",
+      "page": 2,
+      "anchor": "it's also raising awareness",
+      "codes": [],
+      "paraphrase_vi": "P9 kỳ vọng công cụ giúp nâng nhận thức. Không biến kỳ vọng sau xem video thành mức nhận thức đã tăng hoặc hành vi bảo mật đã thay đổi.",
+      "basis": "anticipated_awareness",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P9",
+        "page": 2
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+    }
+  ],
+  "selection": "One purposefully selected example per participant from the author-prepared answer documents; full source transcripts are retained separately. Not exhaustive Assal re-coding, population prevalence or independent labels.",
+  "three_study_application": {
+    "independent_security_related_studies": 3,
+    "same_operational_framework": "TYAF005_FIGURE5_APPLICATION_V1",
+    "full_model_validated": false,
+    "causal_feedback_validated": false,
+    "studies": [
+      {
+        "id": "codereview",
+        "cohort": "braz2022_codereview",
+        "title": "Review code và bảo mật",
+        "doi": "10.1145/3540250.3549135",
+        "url": "https://zenodo.org/records/6969369",
+        "security_related": true,
+        "available_people": 6,
+        "available_unit": "Readable full interview texts; four other PDFs have extraction limitations",
+        "cases": [
+          {
+            "id": "CR-E01",
+            "participant": "CR5",
+            "page": 12,
+            "timestamp": "00:12:47",
+            "anchor": "I think this will put me in some sort of difficult position",
+            "codes": [
+              "COMPETENCE_GAP"
+            ],
+            "paraphrase_vi": "Khi được yêu cầu tìm vấn đề bảo mật trong PR, người tham gia không biết bắt đầu ở đâu hoặc cần tìm loại lỗi nào.",
+            "rationale_vi": "Khó khăn tự báo cáo về kiến thức nhận diện lỗi; không suy ra năng lực thực tế từ một phát biểu.",
+            "context": "security",
+            "states": {
+              "competence": "barrier_evidence",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source_anchor_verified": true,
+            "pdf": "sources/codereview/interviews/participant5.pdf",
+            "review_status": "draft_requires_independent_coding",
+            "causal_validation": false,
+            "dataset": "codereview",
+            "basis": "self_report_or_proposed_support",
+            "source": {
+              "pdf": "sources/codereview/interviews/participant5.pdf",
+              "page": 12
+            },
+            "security_model_validation": false,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "scope": "partial_security_framework_application"
+          },
+          {
+            "id": "CR-E02",
+            "participant": "CR6",
+            "page": 7,
+            "timestamp": "00:07:47",
+            "anchor": "Não sou uma expert em segurança",
+            "codes": [
+              "COMPETENCE_GAP"
+            ],
+            "paraphrase_vi": "Người tham gia nói thiếu chuyên môn bảo mật nên khó nhận ra lỗi có thể gây lỗ hổng.",
+            "rationale_vi": "Bằng chứng về cảm nhận thiếu chuyên môn trong ngữ cảnh bảo mật.",
+            "context": "security",
+            "states": {
+              "competence": "barrier_evidence",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source_anchor_verified": true,
+            "pdf": "sources/codereview/interviews/participant6.pdf",
+            "review_status": "draft_requires_independent_coding",
+            "causal_validation": false,
+            "dataset": "codereview",
+            "basis": "self_report_or_proposed_support",
+            "source": {
+              "pdf": "sources/codereview/interviews/participant6.pdf",
+              "page": 7
+            },
+            "security_model_validation": false,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "scope": "partial_security_framework_application"
+          },
+          {
+            "id": "CR-E03",
+            "participant": "CR7",
+            "page": 12,
+            "timestamp": "00:16:01",
+            "anchor": "Tudo pode ser aprendido, inclusive segurança",
+            "codes": [
+              "LEARNING_KNOWLEDGE",
+              "LEARNING_COLLAB"
+            ],
+            "paraphrase_vi": "Người tham gia cho rằng phản hồi chỉ ra lỗi bảo mật trong review có thể giúp học để tránh lặp lại.",
+            "rationale_vi": "Đây là khả năng học được người nói nêu ra, chưa chứng minh năng lực tăng hoặc nhu cầu gắn kết đã được đáp ứng.",
+            "context": "security",
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source_anchor_verified": true,
+            "pdf": "sources/codereview/interviews/participant7.pdf",
+            "review_status": "draft_requires_independent_coding",
+            "causal_validation": false,
+            "dataset": "codereview",
+            "basis": "self_report_or_proposed_support",
+            "source": {
+              "pdf": "sources/codereview/interviews/participant7.pdf",
+              "page": 12
+            },
+            "security_model_validation": false,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "scope": "partial_security_framework_application"
+          },
+          {
+            "id": "CR-E04",
+            "participant": "CR8",
+            "page": 9,
+            "timestamp": "00:09:27–00:09:36",
+            "anchor": "porque eu entendo que realmente é uma boa prática",
+            "codes": [
+              "AUTONOMY_VALUE"
+            ],
+            "paraphrase_vi": "Người tham gia mô tả áp dụng kiến thức hạn chế về làm sạch dữ liệu biểu mẫu vì coi đó là thực hành tốt giúp giảm vấn đề tấn công.",
+            "rationale_vi": "Có lý do cá nhân coi trọng bảo mật. Chưa mô tả rõ nhận thức đã thay đổi nên không gán COMPETENCE_AWARENESS; nhãn tự chủ vẫn là dự thảo, không phải điểm thang đo.",
+            "context": "security",
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "supporting_evidence"
+            },
+            "source_anchor_verified": true,
+            "pdf": "sources/codereview/interviews/participant8.pdf",
+            "review_status": "draft_requires_independent_coding",
+            "causal_validation": false,
+            "dataset": "codereview",
+            "basis": "self_report_or_proposed_support",
+            "source": {
+              "pdf": "sources/codereview/interviews/participant8.pdf",
+              "page": 9
+            },
+            "security_model_validation": false,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "scope": "partial_security_framework_application"
+          },
+          {
+            "id": "CR-E05",
+            "participant": "CR9",
+            "page": 9,
+            "timestamp": "00:09:43–00:09:47",
+            "anchor": "Porque eu não tenho muita expertise",
+            "codes": [
+              "COMPETENCE_GAP"
+            ],
+            "paraphrase_vi": "Người tham gia liên hệ khó khăn khi review bảo mật với việc bản thân thiếu chuyên môn trong lĩnh vực này.",
+            "rationale_vi": "Phát biểu trực tiếp về cảm nhận thiếu chuyên môn; không tự suy ra thiếu động lực.",
+            "context": "security",
+            "states": {
+              "competence": "barrier_evidence",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source_anchor_verified": true,
+            "pdf": "sources/codereview/interviews/participant9.pdf",
+            "review_status": "draft_requires_independent_coding",
+            "causal_validation": false,
+            "dataset": "codereview",
+            "basis": "self_report_or_proposed_support",
+            "source": {
+              "pdf": "sources/codereview/interviews/participant9.pdf",
+              "page": 9
+            },
+            "security_model_validation": false,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "scope": "partial_security_framework_application"
+          },
+          {
+            "id": "CR-E06",
+            "participant": "CR10",
+            "page": 23,
+            "timestamp": "00:28:25–00:28:45",
+            "anchor": "fazerem para fazerem uso deste knowledge sharing para",
+            "codes": [
+              "LEARNING_KNOWLEDGE",
+              "LEARNING_COLLAB"
+            ],
+            "paraphrase_vi": "Người tham gia đề xuất chuyên gia chia sẻ kiến thức và hướng dẫn người mới, cùng công cụ nhắc chú ý đến lỗi bảo mật.",
+            "rationale_vi": "Đề xuất hỗ trợ học từ chuyên gia; chưa phải quan sát cho thấy cảm giác gắn kết đã tăng. Không gán RELATEDNESS_SUPPORT chỉ vì có từ chia sẻ.",
+            "context": "security",
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source_anchor_verified": true,
+            "pdf": "sources/codereview/interviews/participant10.pdf",
+            "review_status": "draft_requires_independent_coding",
+            "causal_validation": false,
+            "dataset": "codereview",
+            "basis": "self_report_or_proposed_support",
+            "source": {
+              "pdf": "sources/codereview/interviews/participant10.pdf",
+              "page": 23
+            },
+            "security_model_validation": false,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "scope": "partial_security_framework_application"
+          }
+        ],
+        "component_counts": {
+          "competence": {
+            "supporting_evidence": 0,
+            "barrier_evidence": 3,
+            "mixed_evidence": 0,
+            "not_established": 3
+          },
+          "relatedness": {
+            "supporting_evidence": 0,
+            "barrier_evidence": 0,
+            "mixed_evidence": 0,
+            "not_established": 6
+          },
+          "autonomy": {
+            "supporting_evidence": 1,
+            "barrier_evidence": 0,
+            "mixed_evidence": 0,
+            "not_established": 5
+          }
+        }
+      },
+      {
+        "id": "dependencies",
+        "cohort": "makarudze2026_dependencies",
+        "title": "Thư viện nguồn mở",
+        "doi": "10.5281/zenodo.20576332",
+        "url": "https://zenodo.org/records/20576332",
+        "security_related": true,
+        "available_people": 21,
+        "available_unit": "296 security-question response cells; not all original transcript PDFs obtained",
+        "cases": [
+          {
+            "id": "DEP-E01",
+            "dataset": "dependencies",
+            "unit_id": "DEP-R5-Q11",
+            "anchor": "So I haven't heard about that one",
+            "codes": [
+              "COMPETENCE_GAP"
+            ],
+            "context": "security",
+            "basis": "self_report",
+            "paraphrase_vi": "R5 nói chưa từng nghe về tấn công chuỗi cung ứng.",
+            "rationale_vi": "Tự thuật một khoảng trống kiến thức cụ thể; không đo kỹ năng khách quan hoặc toàn bộ năng lực.",
+            "participant": "R5",
+            "source": {
+              "sheet": "R5 Codes",
+              "cell": "B12"
+            },
+            "states": {
+              "competence": "barrier_evidence",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source_anchor_verified": true,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_model_validation": false,
+            "causal_validation": false,
+            "observed_behavior": false,
+            "scope": "partial_security_framework_application"
+          },
+          {
+            "id": "DEP-E02",
+            "dataset": "dependencies",
+            "unit_id": "DEP-R19-Q11",
+            "anchor": "my knowledge, it has grown a bit in the past few weeks",
+            "codes": [
+              "COMPETENCE_AWARENESS"
+            ],
+            "context": "security",
+            "basis": "self_report",
+            "paraphrase_vi": "R19 mô tả hiểu biết về tấn công chuỗi cung ứng tăng sau khi biết các vụ tấn công, và thận trọng hơn khi cài gói.",
+            "rationale_vi": "Có lời mô tả thay đổi nhận thức, đúng điều kiện của mã COMPETENCE_AWARENESS; chưa phải thay đổi kỹ năng đã kiểm tra.",
+            "participant": "R19",
+            "source": {
+              "sheet": "R19 Codes",
+              "cell": "B12"
+            },
+            "states": {
+              "competence": "supporting_evidence",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source_anchor_verified": true,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_model_validation": false,
+            "causal_validation": false,
+            "observed_behavior": false,
+            "scope": "partial_security_framework_application"
+          },
+          {
+            "id": "DEP-E03",
+            "dataset": "dependencies",
+            "unit_id": "DEP-R11-Q21",
+            "anchor": "us just having good communication between the security team and ask the dev team",
+            "codes": [
+              "RELATEDNESS_SUPPORT"
+            ],
+            "context": "security",
+            "basis": "self_report",
+            "paraphrase_vi": "R11 cho biết giao tiếp tốt giữa nhóm bảo mật và nhóm phát triển giúp nắm tình trạng bảo mật của mã.",
+            "rationale_vi": "Có sự hỗ trợ thực tế được mô tả giữa hai nhóm; vẫn là diễn giải dự thảo về hỗ trợ, không phải điểm gắn kết đã kiểm định.",
+            "participant": "R11",
+            "source": {
+              "sheet": "R11 Codes",
+              "cell": "B22"
+            },
+            "states": {
+              "competence": "not_established",
+              "relatedness": "supporting_evidence",
+              "autonomy": "not_established"
+            },
+            "source_anchor_verified": true,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_model_validation": false,
+            "causal_validation": false,
+            "observed_behavior": false,
+            "scope": "partial_security_framework_application"
+          },
+          {
+            "id": "DEP-E04",
+            "dataset": "dependencies",
+            "unit_id": "DEP-R1-Q10",
+            "anchor": "In my own projects, I'm very conscious of",
+            "codes": [],
+            "context": "security",
+            "basis": "self_report",
+            "paraphrase_vi": "R1 mô tả cân nhắc độ tin cậy trước khi dùng một thư viện trong sản phẩm.",
+            "rationale_vi": "Thận trọng và hiểu rủi ro chưa tự chứng minh động lực tự chủ hoặc cảm nhận năng lực đã thay đổi; để chưa xác lập thay vì ép nhãn.",
+            "participant": "R1",
+            "source": {
+              "sheet": "R1 Codes",
+              "cell": "B11"
+            },
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source_anchor_verified": true,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_model_validation": false,
+            "causal_validation": false,
+            "observed_behavior": false,
+            "scope": "partial_security_framework_application"
+          },
+          {
+            "id": "DEP-E05",
+            "dataset": "dependencies",
+            "unit_id": "DEP-R7-Q18",
+            "anchor": "because I'm an open source person, so my first reaction",
+            "codes": [
+              "AUTONOMY_VALUE"
+            ],
+            "context": "security",
+            "basis": "conditional_intention",
+            "paraphrase_vi": "R7 liên hệ vai trò người tham gia nguồn mở với ý định chủ động liên hệ và giúp bên duy trì bỏ thư viện có lỗ hổng.",
+            "rationale_vi": "Lý do gắn với giá trị/vai trò cá nhân; câu trả lời là ý định trong tình huống giả định, không tính là hành vi đã quan sát.",
+            "participant": "R7",
+            "source": {
+              "sheet": "R7 Codes",
+              "cell": "B19"
+            },
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "supporting_evidence"
+            },
+            "source_anchor_verified": true,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_model_validation": false,
+            "causal_validation": false,
+            "observed_behavior": false,
+            "scope": "partial_security_framework_application"
+          },
+          {
+            "id": "DEP-E06",
+            "dataset": "dependencies",
+            "unit_id": "DEP-R15-Q22",
+            "anchor": "Resources amongst the maintainers - time and knowledge",
+            "codes": [],
+            "context": "security",
+            "basis": "contextual_constraint",
+            "paraphrase_vi": "R15 nêu thời gian và kiến thức của nhóm duy trì là nguồn lực còn hạn chế.",
+            "rationale_vi": "Rào cản nguồn lực tập thể không tự cho biết điểm nhu cầu hay động lực của từng người.",
+            "participant": "R15",
+            "source": {
+              "sheet": "R15 Codes",
+              "cell": "B23"
+            },
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source_anchor_verified": true,
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_model_validation": false,
+            "causal_validation": false,
+            "observed_behavior": false,
+            "scope": "partial_security_framework_application"
+          }
+        ],
+        "component_counts": {
+          "competence": {
+            "supporting_evidence": 1,
+            "barrier_evidence": 1,
+            "mixed_evidence": 0,
+            "not_established": 4
+          },
+          "relatedness": {
+            "supporting_evidence": 1,
+            "barrier_evidence": 0,
+            "mixed_evidence": 0,
+            "not_established": 5
+          },
+          "autonomy": {
+            "supporting_evidence": 1,
+            "barrier_evidence": 0,
+            "mixed_evidence": 0,
+            "not_established": 5
+          }
+        }
+      },
+      {
+        "id": "iac",
+        "cohort": "falazi2023_iac",
+        "title": "Tuân thủ bảo mật IaC",
+        "doi": "10.5281/zenodo.8252990",
+        "url": "https://zenodo.org/records/8252990",
+        "security_related": true,
+        "available_people": 9,
+        "available_unit": "Nine transcript texts and nine canonical author-prepared answer documents; mixed industry roles",
+        "cases": [
+          {
+            "id": "IAC-E01",
+            "participant": "P1",
+            "page": 2,
+            "anchor": "I don't know how to deal with, with such compliance rules",
+            "codes": [
+              "COMPETENCE_GAP"
+            ],
+            "paraphrase_vi": "P1 chưa biết xử lý một số quy tắc tuân thủ cho dịch vụ đám mây. Đây là thiếu hiểu biết về nhiệm vụ được nêu, không phải điểm năng lực đo khách quan.",
+            "basis": "current_task_knowledge_gap",
+            "source_kind": "author_prepared_answer_document",
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_internalization_established": false,
+            "dataset": "iac",
+            "states": {
+              "competence": "barrier_evidence",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source": {
+              "participant": "P1",
+              "page": 2
+            },
+            "source_anchor_verified": true,
+            "independent_coding": false,
+            "causal_validation": false,
+            "observed_internalization": false,
+            "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+          },
+          {
+            "id": "IAC-E02",
+            "participant": "P2",
+            "page": 3,
+            "anchor": "You need a community who creates those plugins",
+            "codes": [],
+            "paraphrase_vi": "P2 đề xuất cộng đồng xây dựng plugin. Đề xuất có thư viện dùng chung chưa chứng minh cảm giác gắn kết đã trải nghiệm.",
+            "basis": "hypothetical_resource_support",
+            "source_kind": "author_prepared_answer_document",
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_internalization_established": false,
+            "dataset": "iac",
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source": {
+              "participant": "P2",
+              "page": 3
+            },
+            "source_anchor_verified": true,
+            "independent_coding": false,
+            "causal_validation": false,
+            "observed_internalization": false,
+            "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+          },
+          {
+            "id": "IAC-E03",
+            "participant": "P3",
+            "page": 4,
+            "anchor": "The tooling is good and mature enough",
+            "codes": [],
+            "paraphrase_vi": "P3 cân nhắc dùng công cụ nếu đủ trưởng thành. Chấp nhận công cụ có điều kiện không đồng nghĩa tự nguyện nội tâm hóa giá trị bảo mật.",
+            "basis": "conditional_tool_adoption",
+            "source_kind": "author_prepared_answer_document",
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_internalization_established": false,
+            "dataset": "iac",
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source": {
+              "participant": "P3",
+              "page": 4
+            },
+            "source_anchor_verified": true,
+            "independent_coding": false,
+            "causal_validation": false,
+            "observed_internalization": false,
+            "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+          },
+          {
+            "id": "IAC-E04",
+            "participant": "P4",
+            "page": 3,
+            "anchor": "we know what we need to achieve, but we do not know how",
+            "codes": [
+              "COMPETENCE_GAP"
+            ],
+            "paraphrase_vi": "P4 nói nhóm biết mục tiêu bảo mật nhưng chưa biết cách triển khai hướng dẫn thành thay đổi kỹ thuật.",
+            "basis": "current_collective_task_knowledge_gap",
+            "source_kind": "author_prepared_answer_document",
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_internalization_established": false,
+            "dataset": "iac",
+            "states": {
+              "competence": "barrier_evidence",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source": {
+              "participant": "P4",
+              "page": 3
+            },
+            "source_anchor_verified": true,
+            "independent_coding": false,
+            "causal_validation": false,
+            "observed_internalization": false,
+            "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+          },
+          {
+            "id": "IAC-E05",
+            "participant": "P5",
+            "page": 2,
+            "anchor": "We did this by asking around and by going into Docker",
+            "codes": [
+              "LEARNING_COLLAB"
+            ],
+            "paraphrase_vi": "P5 đã hỏi người khác để tìm hiểu các thành phần Docker. Có trao đổi thông tin về kiến trúc, chưa đủ suy ra tăng cảm nhận năng lực hay gắn kết về bảo mật.",
+            "basis": "reported_architecture_information_exchange",
+            "source_kind": "author_prepared_answer_document",
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_internalization_established": false,
+            "dataset": "iac",
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source": {
+              "participant": "P5",
+              "page": 2
+            },
+            "source_anchor_verified": true,
+            "independent_coding": false,
+            "causal_validation": false,
+            "observed_internalization": false,
+            "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+          },
+          {
+            "id": "IAC-E06",
+            "participant": "P6",
+            "page": 3,
+            "anchor": "also something I haven't no idea",
+            "codes": [],
+            "paraphrase_vi": "P6 không biết cách tổ chức xử lý vi phạm. Vì việc này có thể ngoài vai trò của người trả lời, không suy ra người đó thiếu năng lực bảo mật.",
+            "basis": "role_knowledge_limit",
+            "source_kind": "author_prepared_answer_document",
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_internalization_established": false,
+            "dataset": "iac",
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source": {
+              "participant": "P6",
+              "page": 3
+            },
+            "source_anchor_verified": true,
+            "independent_coding": false,
+            "causal_validation": false,
+            "observed_internalization": false,
+            "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+          },
+          {
+            "id": "IAC-E07",
+            "participant": "P7",
+            "page": 4,
+            "anchor": "these persons can sit together with experts coding the rules",
+            "codes": [
+              "LEARNING_COLLAB"
+            ],
+            "paraphrase_vi": "P7 hình dung chuyên gia bảo mật và người viết mã cùng làm quy tắc. Đây là cách phối hợp được đề xuất, chưa phải thay đổi gắn kết đã quan sát.",
+            "basis": "proposed_collaboration",
+            "source_kind": "author_prepared_answer_document",
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_internalization_established": false,
+            "dataset": "iac",
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source": {
+              "participant": "P7",
+              "page": 4
+            },
+            "source_anchor_verified": true,
+            "independent_coding": false,
+            "causal_validation": false,
+            "observed_internalization": false,
+            "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+          },
+          {
+            "id": "IAC-E08",
+            "participant": "P8",
+            "page": 3,
+            "anchor": "it's easy to just ask the human that did that and they explain it to you",
+            "codes": [
+              "LEARNING_COLLAB",
+              "RELATEDNESS_SUPPORT"
+            ],
+            "paraphrase_vi": "P8 mô tả có thể hỏi người đã làm hệ thống và được họ giải thích. Bằng chứng về hỗ trợ trong công việc kiến trúc; chưa chứng minh quan hệ dẫn tới tự chủ bảo mật.",
+            "basis": "reported_colleague_explanation",
+            "source_kind": "author_prepared_answer_document",
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_internalization_established": false,
+            "dataset": "iac",
+            "states": {
+              "competence": "not_established",
+              "relatedness": "supporting_evidence",
+              "autonomy": "not_established"
+            },
+            "source": {
+              "participant": "P8",
+              "page": 3
+            },
+            "source_anchor_verified": true,
+            "independent_coding": false,
+            "causal_validation": false,
+            "observed_internalization": false,
+            "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+          },
+          {
+            "id": "IAC-E09",
+            "participant": "P9",
+            "page": 2,
+            "anchor": "it's also raising awareness",
+            "codes": [],
+            "paraphrase_vi": "P9 kỳ vọng công cụ giúp nâng nhận thức. Không biến kỳ vọng sau xem video thành mức nhận thức đã tăng hoặc hành vi bảo mật đã thay đổi.",
+            "basis": "anticipated_awareness",
+            "source_kind": "author_prepared_answer_document",
+            "coding_status": "assistant_draft_not_independent_rater",
+            "security_internalization_established": false,
+            "dataset": "iac",
+            "states": {
+              "competence": "not_established",
+              "relatedness": "not_established",
+              "autonomy": "not_established"
+            },
+            "source": {
+              "participant": "P9",
+              "page": 2
+            },
+            "source_anchor_verified": true,
+            "independent_coding": false,
+            "causal_validation": false,
+            "observed_internalization": false,
+            "scope": "Selected author-prepared answer excerpt; conceptual framework application only"
+          }
+        ],
+        "component_counts": {
+          "competence": {
+            "supporting_evidence": 0,
+            "barrier_evidence": 2,
+            "mixed_evidence": 0,
+            "not_established": 7
+          },
+          "relatedness": {
+            "supporting_evidence": 1,
+            "barrier_evidence": 0,
+            "mixed_evidence": 0,
+            "not_established": 8
+          },
+          "autonomy": {
+            "supporting_evidence": 0,
+            "barrier_evidence": 0,
+            "mixed_evidence": 0,
+            "not_established": 9
+          }
+        }
+      }
+    ],
+    "count_scope": "Counts describe deliberately selected draft examples, not prevalence, all interview statements, accuracy or participants lacking a psychological need."
+  },
+  "framework_sha256": "893464956a92ea0ea1815fc31e5ca208c9929b9b8729ef8f2c294a396c05d458",
+  "independent_study_count": 1,
+  "whole_assal_model_validated": false,
+  "interrater_agreement": null,
+  "temporal_security_internalization_observed": false,
+  "limits": [
+    "Three security-related studies are now available for a common scoped framework application, not three complete confirmations of Assal.",
+    "The IACMF study evaluates usefulness/effort/complexity/uncertainty after a tutorial, not autonomous security internalization over time.",
+    "Nine selected examples are draft coding, not exhaustive coding of all nine transcripts or an independently reviewed label set.",
+    "Autonomy is not established in the selected IAC examples; absence of evidence does not show that participants lack autonomy or refute Assal.",
+    "Cooperation or tool adoption is not automatically relatedness or autonomous motivation.",
+    "Author-prepared answer PDFs contain interviewer comments and numbering variations; they are distinct from raw transcripts. No ratings are inferred from ambiguous answers."
+  ]
+}

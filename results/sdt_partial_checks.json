@@ -1,0 +1,1410 @@
+{
+  "checked_on": "2026-12-14",
+  "original_paper": "10.1093/cybsec/tyaf005",
+  "fully_eligible_independent_assal_security_datasets": 0,
+  "target": 3,
+  "whole_assal_model_validated": false,
+  "russo": {
+    "source": "10.5281/zenodo.10778925",
+    "raw_rows": 192,
+    "independent_cohorts": 1,
+    "primary_wave": 1,
+    "waves": [
+      {
+        "wave": 1,
+        "scales": [
+          {
+            "construct": "relatedness",
+            "available_n": 192,
+            "complete_n": 192,
+            "complete_mean": 3.4973958333333317,
+            "alpha": 0.7944054099501142
+          },
+          {
+            "construct": "competence",
+            "available_n": 192,
+            "complete_n": 192,
+            "complete_mean": 3.5720486111111103,
+            "alpha": 0.7705048937710676
+          },
+          {
+            "construct": "autonomy",
+            "available_n": 192,
+            "complete_n": 192,
+            "complete_mean": 3.4826388888888875,
+            "alpha": 0.7179073879506956
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 192,
+            "rho": 0.5365048415926765,
+            "p": 0.0002,
+            "ci": [
+              0.4196520803054692,
+              0.6364768453110509
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 192,
+            "rho": 0.6388974227942567,
+            "p": 0.0002,
+            "ci": [
+              0.5463012441946045,
+              0.7226495375757283
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 192,
+            "rho": 0.5794618703266928,
+            "p": 0.0002,
+            "ci": [
+              0.4679225092770884,
+              0.6682211658008423
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          }
+        ],
+        "three_scales_complete_n": 192
+      },
+      {
+        "wave": 2,
+        "scales": [
+          {
+            "construct": "relatedness",
+            "available_n": 184,
+            "complete_n": 184,
+            "complete_mean": 3.5588768115942,
+            "alpha": 0.7833208477877535
+          },
+          {
+            "construct": "competence",
+            "available_n": 184,
+            "complete_n": 184,
+            "complete_mean": 3.582427536231885,
+            "alpha": 0.768626265586083
+          },
+          {
+            "construct": "autonomy",
+            "available_n": 184,
+            "complete_n": 184,
+            "complete_mean": 3.510869565217392,
+            "alpha": 0.7557359680678061
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 184,
+            "rho": 0.5490959942222859,
+            "p": 0.0002,
+            "ci": [
+              0.43320619296016133,
+              0.6462318946342275
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 184,
+            "rho": 0.5438089208763128,
+            "p": 0.0002,
+            "ci": [
+              0.4120089442454316,
+              0.6520770679380448
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 184,
+            "rho": 0.5205899428621797,
+            "p": 0.0002,
+            "ci": [
+              0.39077215372721036,
+              0.6394752676763701
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          }
+        ],
+        "three_scales_complete_n": 184
+      },
+      {
+        "wave": 3,
+        "scales": [
+          {
+            "construct": "relatedness",
+            "available_n": 144,
+            "complete_n": 144,
+            "complete_mean": 3.480324074074073,
+            "alpha": 0.7787977683885822
+          },
+          {
+            "construct": "competence",
+            "available_n": 144,
+            "complete_n": 144,
+            "complete_mean": 3.618055555555555,
+            "alpha": 0.7663651987715887
+          },
+          {
+            "construct": "autonomy",
+            "available_n": 144,
+            "complete_n": 144,
+            "complete_mean": 3.4166666666666665,
+            "alpha": 0.7668972332015807
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 144,
+            "rho": 0.5946604553958097,
+            "p": 0.0002,
+            "ci": [
+              0.461169079141321,
+              0.6989302613976979
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 144,
+            "rho": 0.6905155348292024,
+            "p": 0.0002,
+            "ci": [
+              0.5945625571815604,
+              0.7702311782980842
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 144,
+            "rho": 0.6504678343779253,
+            "p": 0.0002,
+            "ci": [
+              0.5350243722890728,
+              0.740511505694375
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          }
+        ],
+        "three_scales_complete_n": 144
+      },
+      {
+        "wave": 4,
+        "scales": [
+          {
+            "construct": "relatedness",
+            "available_n": 124,
+            "complete_n": 124,
+            "complete_mean": 3.5927419354838706,
+            "alpha": 0.8041849741391577
+          },
+          {
+            "construct": "competence",
+            "available_n": 124,
+            "complete_n": 124,
+            "complete_mean": 3.6653225806451624,
+            "alpha": 0.7861461602723905
+          },
+          {
+            "construct": "autonomy",
+            "available_n": 124,
+            "complete_n": 124,
+            "complete_mean": 3.5147849462365586,
+            "alpha": 0.776013328645889
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 124,
+            "rho": 0.555280048938224,
+            "p": 0.0002,
+            "ci": [
+              0.4296854176582196,
+              0.6599495534186179
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 124,
+            "rho": 0.6263187755234779,
+            "p": 0.0002,
+            "ci": [
+              0.4980049185034382,
+              0.7345152675475002
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 124,
+            "rho": 0.5676966328726288,
+            "p": 0.0002,
+            "ci": [
+              0.4350267535394128,
+              0.6789327046863035
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          }
+        ],
+        "three_scales_complete_n": 124
+      },
+      {
+        "wave": 5,
+        "scales": [
+          {
+            "construct": "relatedness",
+            "available_n": 113,
+            "complete_n": 113,
+            "complete_mean": 3.5117994100294987,
+            "alpha": 0.7691285503707123
+          },
+          {
+            "construct": "competence",
+            "available_n": 113,
+            "complete_n": 113,
+            "complete_mean": 3.6283185840707968,
+            "alpha": 0.7662992371435747
+          },
+          {
+            "construct": "autonomy",
+            "available_n": 113,
+            "complete_n": 113,
+            "complete_mean": 3.4380530973451315,
+            "alpha": 0.7770115636149681
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 113,
+            "rho": 0.6655505722274349,
+            "p": 0.0002,
+            "ci": [
+              0.537857479678415,
+              0.7692895918200253
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 113,
+            "rho": 0.5187327178518869,
+            "p": 0.0002,
+            "ci": [
+              0.3775528589365194,
+              0.648614258300697
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 113,
+            "rho": 0.5192604142365732,
+            "p": 0.0002,
+            "ci": [
+              0.358738814721127,
+              0.6552469323019605
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          }
+        ],
+        "three_scales_complete_n": 113
+      },
+      {
+        "wave": 6,
+        "scales": [
+          {
+            "construct": "relatedness",
+            "available_n": 100,
+            "complete_n": 100,
+            "complete_mean": 3.5383333333333344,
+            "alpha": 0.8035930311359549
+          },
+          {
+            "construct": "competence",
+            "available_n": 100,
+            "complete_n": 100,
+            "complete_mean": 3.758333333333334,
+            "alpha": 0.8359628114540724
+          },
+          {
+            "construct": "autonomy",
+            "available_n": 100,
+            "complete_n": 100,
+            "complete_mean": 3.4616666666666673,
+            "alpha": 0.7888068569830781
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 100,
+            "rho": 0.5294696474853043,
+            "p": 0.0002,
+            "ci": [
+              0.3641654234825242,
+              0.676993246362052
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 100,
+            "rho": 0.6728109786730307,
+            "p": 0.0002,
+            "ci": [
+              0.5441917967429457,
+              0.761365609096283
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 100,
+            "rho": 0.5356073478202381,
+            "p": 0.0002,
+            "ci": [
+              0.3828566724182234,
+              0.674660639821318
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_wave": 0.0006000000000000001
+          }
+        ],
+        "three_scales_complete_n": 100
+      }
+    ],
+    "scope": "General psychological needs in software engineers; no security-specific behavior, learning or motivation outcome.",
+    "method": "Primary analysis: wave 1, complete six-item scales. Other waves are descriptive sensitivity checks of the same cohort. Spearman, participant bootstrap percentile CI (1,000), 4,999 permutations, Holm within each wave. No cross-wave pooled inference; no causal or security-validation claim."
+  },
+  "keller": {
+    "raw_n": 268,
+    "after_attention_and_duration_n": 228,
+    "excluded_first_stage": 40,
+    "reported_final_n": 218,
+    "final_author_sample_reproduced": false,
+    "scales": [
+      {
+        "construct": "amotivation",
+        "items": 3,
+        "complete_n": 228,
+        "mean": 2.0160818713450293,
+        "alpha": 0.8866441854589793
+      },
+      {
+        "construct": "external_regulation",
+        "items": 6,
+        "complete_n": 228,
+        "mean": 3.613304093567252,
+        "alpha": 0.8108436144541021
+      },
+      {
+        "construct": "introjected_regulation",
+        "items": 4,
+        "complete_n": 228,
+        "mean": 3.9923245614035086,
+        "alpha": 0.7571373739996503
+      },
+      {
+        "construct": "identified_regulation",
+        "items": 3,
+        "complete_n": 228,
+        "mean": 4.453216374269005,
+        "alpha": 0.8677474612528568
+      },
+      {
+        "construct": "intrinsic_regulation",
+        "items": 3,
+        "complete_n": 228,
+        "mean": 3.89766081871345,
+        "alpha": 0.899176997265516
+      },
+      {
+        "construct": "security_intention",
+        "items": 4,
+        "complete_n": 228,
+        "mean": 5.019736842105263,
+        "alpha": 0.9167389796320617
+      }
+    ],
+    "pairs": [
+      {
+        "a": "amotivation",
+        "b": "security_intention",
+        "n": 228,
+        "rho": -0.4974319129180188,
+        "p": 0.0002,
+        "ci": [
+          -0.5987643118236509,
+          -0.3956041765408812
+        ],
+        "permutations": 4999,
+        "bootstraps": 1000,
+        "p_holm": 0.001
+      },
+      {
+        "a": "external_regulation",
+        "b": "security_intention",
+        "n": 228,
+        "rho": 0.18702298210814144,
+        "p": 0.005,
+        "ci": [
+          0.05617062336844537,
+          0.31435684127774594
+        ],
+        "permutations": 4999,
+        "bootstraps": 1000,
+        "p_holm": 0.005
+      },
+      {
+        "a": "introjected_regulation",
+        "b": "security_intention",
+        "n": 228,
+        "rho": 0.3485431239976832,
+        "p": 0.0002,
+        "ci": [
+          0.22969343319550484,
+          0.4602911057002442
+        ],
+        "permutations": 4999,
+        "bootstraps": 1000,
+        "p_holm": 0.001
+      },
+      {
+        "a": "identified_regulation",
+        "b": "security_intention",
+        "n": 228,
+        "rho": 0.37773072750445236,
+        "p": 0.0002,
+        "ci": [
+          0.26151190854030826,
+          0.49095658080423643
+        ],
+        "permutations": 4999,
+        "bootstraps": 1000,
+        "p_holm": 0.001
+      },
+      {
+        "a": "intrinsic_regulation",
+        "b": "security_intention",
+        "n": 228,
+        "rho": 0.2097562535970818,
+        "p": 0.0014,
+        "ci": [
+          0.08001381571317866,
+          0.33211127517832423
+        ],
+        "permutations": 4999,
+        "bootstraps": 1000,
+        "p_holm": 0.0028
+      }
+    ],
+    "scope": "Availability and first-stage quality-screen audit only. Later IRV and multivariate exclusions, CFA, latent profiles and final n=218 analysis have not been reproduced here.",
+    "association_scope": "Exploratory motivation–intention associations on first-stage-screened responses only; not reproduction of the authors final latent profiles/regression, not Assal whole-model validation."
+  },
+  "russo_confirmatory": {
+    "raw_n": 300,
+    "screened_n": 290,
+    "primary_task": 1,
+    "tasks": [
+      {
+        "task": 1,
+        "name": "Coding",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 187,
+            "mean": 5.278074866310161,
+            "alpha": 0.5258420121997667
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 160,
+            "mean": 4.725,
+            "alpha": 0.7301112213091532
+          },
+          {
+            "construct": "competence",
+            "complete_n": 183,
+            "mean": 4.9143897996357,
+            "alpha": 0.6188338384899317
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 178,
+            "rho": 0.32691329090896915,
+            "p": 0.0002,
+            "ci": [
+              0.17419748325185605,
+              0.46576244578591336
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0006000000000000001
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 155,
+            "rho": 0.44231101945093276,
+            "p": 0.0002,
+            "ci": [
+              0.30484848784243584,
+              0.5686822806345699
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0006000000000000001
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 152,
+            "rho": 0.20684728097505942,
+            "p": 0.0114,
+            "ci": [
+              0.029629860599699926,
+              0.36041169294930747
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0114
+          }
+        ],
+        "three_scales_complete_n": 148
+      },
+      {
+        "task": 2,
+        "name": "Bugfixing",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 110,
+            "mean": 4.736363636363636,
+            "alpha": 0.2737759965337936
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 88,
+            "mean": 4.545454545454546,
+            "alpha": 0.6929129055867282
+          },
+          {
+            "construct": "competence",
+            "complete_n": 109,
+            "mean": 4.721712538226299,
+            "alpha": 0.6739087774382555
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 106,
+            "rho": 0.3392412734507439,
+            "p": 0.0008,
+            "ci": [
+              0.13616015868874073,
+              0.5338911264712525
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0016
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 85,
+            "rho": 0.45449905613609726,
+            "p": 0.0004,
+            "ci": [
+              0.2539120509611789,
+              0.6191630726974382
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0012000000000000001
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 83,
+            "rho": 0.32443140096102263,
+            "p": 0.0038,
+            "ci": [
+              0.10024271688333264,
+              0.527218138174529
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0038
+          }
+        ],
+        "three_scales_complete_n": 82
+      },
+      {
+        "task": 3,
+        "name": "Testing",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 95,
+            "mean": 4.889473684210526,
+            "alpha": 0.518526881477634
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 83,
+            "mean": 4.445783132530121,
+            "alpha": 0.8490817005167037
+          },
+          {
+            "construct": "competence",
+            "complete_n": 91,
+            "mean": 5.113553113553113,
+            "alpha": 0.5696285458476186
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 90,
+            "rho": 0.24480105043985145,
+            "p": 0.0188,
+            "ci": [
+              0.009913421566898352,
+              0.46648575586410834
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0376
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 81,
+            "rho": 0.49236443397956287,
+            "p": 0.0002,
+            "ci": [
+              0.28241670152981174,
+              0.6747595004804967
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0006000000000000001
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 78,
+            "rho": 0.1132956964350409,
+            "p": 0.3164,
+            "ci": [
+              -0.12961196567362085,
+              0.3563545999114101
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.3164
+          }
+        ],
+        "three_scales_complete_n": 77
+      },
+      {
+        "task": 4,
+        "name": "Specification",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 23,
+            "mean": 5.239130434782608,
+            "alpha": 0.1908339594290005
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 19,
+            "mean": 5.078947368421052,
+            "alpha": 0.839378238341969
+          },
+          {
+            "construct": "competence",
+            "complete_n": 23,
+            "mean": 5.231884057971015,
+            "alpha": 0.6181754138781261
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 22,
+            "rho": 0.6196269097848968,
+            "p": 0.0018,
+            "ci": [
+              0.18235428681610935,
+              0.9165578998466001
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0054
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 18,
+            "rho": 0.5605500519382624,
+            "p": 0.016,
+            "ci": [
+              0.10609604909583932,
+              0.8205268747785365
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.032
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 18,
+            "rho": 0.30214834834872334,
+            "p": 0.2244,
+            "ci": [
+              -0.2412816886293708,
+              0.72902409406855
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.2244
+          }
+        ],
+        "three_scales_complete_n": 17
+      },
+      {
+        "task": 5,
+        "name": "Reviewing",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 89,
+            "mean": 4.893258426966292,
+            "alpha": 0.44769833174295015
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 78,
+            "mean": 4.647435897435898,
+            "alpha": 0.6543070398014559
+          },
+          {
+            "construct": "competence",
+            "complete_n": 89,
+            "mean": 5.228464419475655,
+            "alpha": 0.7106387306753456
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 86,
+            "rho": 0.1981585890153459,
+            "p": 0.0678,
+            "ci": [
+              -0.02799911534600802,
+              0.4114118454628845
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.1356
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 75,
+            "rho": 0.42929851159926696,
+            "p": 0.0006,
+            "ci": [
+              0.19897824326078328,
+              0.6263431998914445
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0018
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 76,
+            "rho": 0.05599845381920052,
+            "p": 0.6318,
+            "ci": [
+              -0.19678264299728007,
+              0.31724177430911543
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.6318
+          }
+        ],
+        "three_scales_complete_n": 73
+      },
+      {
+        "task": 6,
+        "name": "Documenting",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 41,
+            "mean": 4.390243902439025,
+            "alpha": 0.4774535809018583
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 34,
+            "mean": 4.764705882352941,
+            "alpha": 0.5925266903914597
+          },
+          {
+            "construct": "competence",
+            "complete_n": 39,
+            "mean": 5.316239316239317,
+            "alpha": 0.29188376753506995
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 38,
+            "rho": 0.35090352778760514,
+            "p": 0.0326,
+            "ci": [
+              0.028336909614568712,
+              0.6272695694881546
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0652
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 33,
+            "rho": 0.5286888890275223,
+            "p": 0.0016,
+            "ci": [
+              0.1950401361194992,
+              0.7733186650369138
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0048000000000000004
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 33,
+            "rho": 0.2809447767084687,
+            "p": 0.1096,
+            "ci": [
+              -0.07777935832410154,
+              0.5873686030639141
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.1096
+          }
+        ],
+        "three_scales_complete_n": 32
+      },
+      {
+        "task": 7,
+        "name": "Meetings",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 87,
+            "mean": 4.350574712643678,
+            "alpha": 0.5458677946840071
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 88,
+            "mean": 4.954545454545454,
+            "alpha": 0.6665703553886158
+          },
+          {
+            "construct": "competence",
+            "complete_n": 86,
+            "mean": 5.228682170542638,
+            "alpha": 0.39800111383716946
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 83,
+            "rho": 0.17775994628441216,
+            "p": 0.113,
+            "ci": [
+              -0.04603264281747775,
+              0.38038621633403935
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.113
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 85,
+            "rho": 0.5097340156843988,
+            "p": 0.0002,
+            "ci": [
+              0.3334876802847388,
+              0.6576939272608726
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0006000000000000001
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 85,
+            "rho": 0.3637872212467555,
+            "p": 0.0012,
+            "ci": [
+              0.14721695086492845,
+              0.5442581044851929
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0024
+          }
+        ],
+        "three_scales_complete_n": 82
+      },
+      {
+        "task": 8,
+        "name": "Emails",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 50,
+            "mean": 4.08,
+            "alpha": 0.5701044826424
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 42,
+            "mean": 3.9523809523809526,
+            "alpha": 0.7610077167498872
+          },
+          {
+            "construct": "competence",
+            "complete_n": 45,
+            "mean": 5.370370370370371,
+            "alpha": 0.4323529411764702
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 45,
+            "rho": 0.011153037038308108,
+            "p": 0.9448,
+            "ci": [
+              -0.31659938232891593,
+              0.3074268343541199
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 1
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 41,
+            "rho": 0.3861266379410281,
+            "p": 0.012,
+            "ci": [
+              0.058328041006270995,
+              0.6249405330294873
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.036000000000000004
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 38,
+            "rho": 0.07360382890709588,
+            "p": 0.6506,
+            "ci": [
+              -0.2840084871112576,
+              0.45359700377399903
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 1
+          }
+        ],
+        "three_scales_complete_n": 38
+      },
+      {
+        "task": 10,
+        "name": "Helping",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 35,
+            "mean": 5.2,
+            "alpha": 0.07780013413816311
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 33,
+            "mean": 5.590909090909091,
+            "alpha": 0.6421814134668893
+          },
+          {
+            "construct": "competence",
+            "complete_n": 34,
+            "mean": 5.7254901960784315,
+            "alpha": 0.44826086956521816
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 34,
+            "rho": 0.30016392021936217,
+            "p": 0.0912,
+            "ci": [
+              -0.04131697656366171,
+              0.5910377980475767
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.1168
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 32,
+            "rho": 0.4103336794970362,
+            "p": 0.0236,
+            "ci": [
+              0.07330116615558686,
+              0.6513608680378291
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0708
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 31,
+            "rho": 0.34267187196159354,
+            "p": 0.0584,
+            "ci": [
+              -0.07286444270580278,
+              0.6698094734490936
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.1168
+          }
+        ],
+        "three_scales_complete_n": 31
+      },
+      {
+        "task": 11,
+        "name": "Networking",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 10,
+            "mean": 5.35,
+            "alpha": 0.8950086058519797
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 9,
+            "mean": 5.333333333333333,
+            "alpha": 0.7777777777777777
+          },
+          {
+            "construct": "competence",
+            "complete_n": 11,
+            "mean": 4.9393939393939394,
+            "alpha": -0.395705521472393
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 9,
+            "rho": 0.736678798509848,
+            "p": null,
+            "ci": [
+              null,
+              null
+            ],
+            "p_holm_within_task": null
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 9,
+            "rho": 0.755742181606458,
+            "p": null,
+            "ci": [
+              null,
+              null
+            ],
+            "p_holm_within_task": null
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 8,
+            "rho": 0.5218297302439476,
+            "p": null,
+            "ci": [
+              null,
+              null
+            ],
+            "p_holm_within_task": null
+          }
+        ],
+        "three_scales_complete_n": 8
+      },
+      {
+        "task": 12,
+        "name": "Learning",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 95,
+            "mean": 5.221052631578948,
+            "alpha": 0.2841314617815993
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 70,
+            "mean": 4.185714285714286,
+            "alpha": 0.7092610519522429
+          },
+          {
+            "construct": "competence",
+            "complete_n": 92,
+            "mean": 4.960144927536232,
+            "alpha": 0.7363767671904415
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 91,
+            "rho": 0.524165277003661,
+            "p": 0.0002,
+            "ci": [
+              0.33431908748123546,
+              0.6736121397486083
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0006000000000000001
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 69,
+            "rho": 0.12820040378283304,
+            "p": 0.288,
+            "ci": [
+              -0.10192727905033627,
+              0.3676020352716525
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.576
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 68,
+            "rho": 0.0973871505846006,
+            "p": 0.439,
+            "ci": [
+              -0.17052899145019954,
+              0.36888783936253183
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.576
+          }
+        ],
+        "three_scales_complete_n": 67
+      },
+      {
+        "task": 13,
+        "name": "Administration",
+        "scales": [
+          {
+            "construct": "autonomy",
+            "complete_n": 16,
+            "mean": 4.28125,
+            "alpha": 0.7851068719834522
+          },
+          {
+            "construct": "relatedness",
+            "complete_n": 13,
+            "mean": 3.8076923076923075,
+            "alpha": 0.7787878787878788
+          },
+          {
+            "construct": "competence",
+            "complete_n": 15,
+            "mean": 4.555555555555556,
+            "alpha": 0.41821192052980116
+          }
+        ],
+        "pairs": [
+          {
+            "a": "competence",
+            "b": "autonomy",
+            "n": 15,
+            "rho": 0.7048164220948394,
+            "p": 0.0032,
+            "ci": [
+              0.30873747824882813,
+              0.8983711925818575
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0078
+          },
+          {
+            "a": "relatedness",
+            "b": "autonomy",
+            "n": 13,
+            "rho": 0.7988826815642458,
+            "p": 0.0026,
+            "ci": [
+              0.46501625353628184,
+              0.9192762921632797
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0078
+          },
+          {
+            "a": "competence",
+            "b": "relatedness",
+            "n": 13,
+            "rho": 0.5702337179367724,
+            "p": 0.0418,
+            "ci": [
+              -0.037298717842652644,
+              0.9283926274351186
+            ],
+            "permutations": 4999,
+            "bootstraps": 1000,
+            "p_holm_within_task": 0.0418
+          }
+        ],
+        "three_scales_complete_n": 13
+      }
+    ],
+    "independence": {
+      "exact_recruitment_id_matches_with_russo2024": 0,
+      "explanation": "Only the 300-person confirmatory sample is used. The 192-person exploratory file in this ZIP is excluded because it overlaps the Russo longitudinal study. Zero exact matches in inspected recruitment ID fields is supporting evidence, not proof against all possible undisclosed overlap."
+    },
+    "scope": "Task-specific needs in software developers, not security-specific behavior. Uses adapted two/two/three-item scales, unlike the six-item general scales in the longitudinal study.",
+    "method": "Author screening and task-specific scale composition; reverse item 9 as 8-x. Complete items required for each scale. Coding task predeclared as primary; other tasks describe the same people and are not independent datasets. No pooled task-row inference."
+  },
+  "missing": [
+    "Three independent datasets with compatible security-context measures on the same individuals.",
+    "Direct competence, relatedness and autonomy measures together with security learning, collaboration, autonomous motivation and security practice outcomes.",
+    "Longitudinal or experimental observations if testing directionality and feedback loops.",
+    "Full Assal interviews and independent coding if attempting the original qualitative reconstruction."
+  ],
+  "note": "These are three downloaded candidate samples with partial construct coverage. They are not three completed validations of Assal. Fields missing in one dataset cannot be filled by unrelated respondents in another dataset."
+}

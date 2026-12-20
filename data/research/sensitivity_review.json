@@ -1,0 +1,30 @@
+{
+  "version": "ASSAL_SECONDARY_SCOPE_REVIEW_20261215",
+  "framework_doi": "10.1093/cybsec/tyaf005",
+  "status": "assistant_scope_review_not_independent_coding",
+  "design": "Post-hoc conservative sensitivity analysis of the existing 21 purposefully selected examples. This is not preregistered, exhaustive coding, author gold labels or an independent second rating.",
+  "strict_rule": "Keep only a selected participant statement about present/past security-specific experience or a stated current security knowledge gap. Exclude hypothetical future effects, proposed interventions and architecture-only support. Keep the original code list unchanged; exclusion means unassessed in this analysis, not a negative score.",
+  "cases": [
+    {"id":"CR-E01","retain_strict":true,"reason_vi":"Khó khăn hiện tại khi nhận diện lỗi bảo mật trong review."},
+    {"id":"CR-E02","retain_strict":true,"reason_vi":"Tự thuật thiếu chuyên môn bảo mật."},
+    {"id":"CR-E03","retain_strict":false,"reason_vi":"Khả năng học từ review được nêu có tính giả định; không có thay đổi đã quan sát."},
+    {"id":"CR-E04","retain_strict":true,"reason_vi":"Mô tả đã áp dụng thực hành làm sạch dữ liệu và lý do cá nhân coi trọng việc đó."},
+    {"id":"CR-E05","retain_strict":true,"reason_vi":"Tự thuật thiếu chuyên môn trong nhiệm vụ review bảo mật."},
+    {"id":"CR-E06","retain_strict":false,"reason_vi":"Đề xuất chia sẻ kiến thức, chưa phải hiệu quả hỗ trợ đã trải nghiệm."},
+    {"id":"DEP-E01","retain_strict":true,"reason_vi":"Khoảng trống kiến thức tấn công chuỗi cung ứng được tự thuật."},
+    {"id":"DEP-E02","retain_strict":true,"reason_vi":"Tự thuật hiểu biết và sự thận trọng đã thay đổi; không phải phép đo khách quan."},
+    {"id":"DEP-E03","retain_strict":true,"reason_vi":"Giao tiếp thực tế giữa nhóm bảo mật và nhóm phát triển được mô tả."},
+    {"id":"DEP-E04","retain_strict":true,"reason_vi":"Thực hành cân nhắc thư viện được mô tả; vẫn giữ nhãn chưa xác lập."},
+    {"id":"DEP-E05","retain_strict":false,"reason_vi":"Lý do mang giá trị cá nhân nhưng hành động nằm trong tình huống giả định."},
+    {"id":"DEP-E06","retain_strict":true,"reason_vi":"Nguồn lực bảo trì hiện tại được mô tả; vẫn không suy ra điểm nhu cầu của cá nhân."},
+    {"id":"IAC-E01","retain_strict":true,"reason_vi":"Thiếu hiểu biết hiện tại về quy tắc tuân thủ được nói trực tiếp."},
+    {"id":"IAC-E02","retain_strict":false,"reason_vi":"Cộng đồng tạo plugin là đề xuất, chưa phải hỗ trợ đã trải nghiệm."},
+    {"id":"IAC-E03","retain_strict":false,"reason_vi":"Ý định dùng công cụ có điều kiện, không phải nội tâm hóa bảo mật."},
+    {"id":"IAC-E04","retain_strict":true,"reason_vi":"Nhóm mô tả hiện biết mục tiêu bảo mật nhưng chưa biết cách triển khai."},
+    {"id":"IAC-E05","retain_strict":false,"reason_vi":"Trao đổi kiến trúc Docker không trực tiếp chứng minh hỗ trợ nhu cầu trong bảo mật."},
+    {"id":"IAC-E06","retain_strict":false,"reason_vi":"Giới hạn biết quy trình ngoài vai trò; không coi là thiếu năng lực bảo mật."},
+    {"id":"IAC-E07","retain_strict":false,"reason_vi":"Phối hợp chuyên gia là đề xuất tương lai."},
+    {"id":"IAC-E08","retain_strict":false,"reason_vi":"Hỗ trợ giải thích kiến trúc; loại khi chỉ giữ trải nghiệm trực tiếp về bảo mật."},
+    {"id":"IAC-E09","retain_strict":false,"reason_vi":"Kỳ vọng tăng nhận thức sau xem hướng dẫn; chưa phải thay đổi đã đo."}
+  ]
+}

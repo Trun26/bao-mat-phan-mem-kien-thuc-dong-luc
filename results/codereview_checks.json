@@ -1,0 +1,708 @@
+{
+  "created_utc": "2026-12-15T06:40:08.151Z",
+  "source": {
+    "title": "Software Security during Modern Code Review: The Developer’s Perspective",
+    "paper_doi": "10.1145/3540250.3549135",
+    "dataset_doi": "10.5281/zenodo.6969369",
+    "url": "https://zenodo.org/records/6969369",
+    "version": "v3",
+    "archive_md5": "e815aa6b4c414171e97fafaff055c60f",
+    "license": "CC-BY-4.0 (Zenodo record)"
+  },
+  "source_files_verified": 23,
+  "independent_study_count": 1,
+  "whole_assal_model_validated": false,
+  "survey": {
+    "raw_n": 202,
+    "qualifying_excluded_n": 2,
+    "qualified_n": 200,
+    "nonreviewers_n": 24,
+    "reviewers_n": 176,
+    "published_n": 182,
+    "delta_from_published_n": -6,
+    "matches_published_n": false,
+    "method": "Remove the two author-flagged qualifying responses, then exclude Q10=No. Qualtrics has one header plus two metadata rows, not respondent rows. No imputation.",
+    "sample_mismatch_cause": "Unknown; do not insert missing respondents or silently replace the published n.",
+    "direct_validated_need_scales": [],
+    "items": [
+      {
+        "id": "Q42_1",
+        "source_question": "Please rate the following statements about your code review practices: - I can decide what aspects/issues I want to inspect during code reviews",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Quyền lựa chọn nội dung review",
+        "n": 176,
+        "valid_rating_n": 173,
+        "agree_n": 145,
+        "agree_pct_of_all": 82.38636363636364,
+        "agree_pct_of_valid_ratings": 83.81502890173411,
+        "distribution": {
+          "Strongly disagree": 6,
+          "Disagree": 6,
+          "Neither agree nor disagree": 16,
+          "Agree": 65,
+          "Strongly agree": 80,
+          "Not applicable": 3,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q42_2",
+        "source_question": "Please rate the following statements about your code review practices: - I always consider security during code reviews",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Luôn cân nhắc bảo mật khi review",
+        "n": 176,
+        "valid_rating_n": 175,
+        "agree_n": 108,
+        "agree_pct_of_all": 61.36363636363637,
+        "agree_pct_of_valid_ratings": 61.714285714285715,
+        "distribution": {
+          "Strongly disagree": 3,
+          "Disagree": 29,
+          "Neither agree nor disagree": 35,
+          "Agree": 67,
+          "Strongly agree": 41,
+          "Not applicable": 1,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q42_3",
+        "source_question": "Please rate the following statements about your code review practices: - When I suggest something, I think about its security implications",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Cân nhắc tác động bảo mật của đề xuất",
+        "n": 176,
+        "valid_rating_n": 173,
+        "agree_n": 127,
+        "agree_pct_of_all": 72.1590909090909,
+        "agree_pct_of_valid_ratings": 73.41040462427746,
+        "distribution": {
+          "Strongly disagree": 2,
+          "Disagree": 9,
+          "Neither agree nor disagree": 35,
+          "Agree": 87,
+          "Strongly agree": 40,
+          "Not applicable": 3,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q42_4",
+        "source_question": "Please rate the following statements about your code review practices: - It is my responsibility to look for vulnerabilities during code reviews",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Trách nhiệm tìm lỗ hổng khi review",
+        "n": 176,
+        "valid_rating_n": 173,
+        "agree_n": 119,
+        "agree_pct_of_all": 67.61363636363636,
+        "agree_pct_of_valid_ratings": 68.78612716763006,
+        "distribution": {
+          "Strongly disagree": 4,
+          "Disagree": 24,
+          "Neither agree nor disagree": 26,
+          "Agree": 78,
+          "Strongly agree": 41,
+          "Not applicable": 3,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q42_5",
+        "source_question": "Please rate the following statements about your code review practices: - I look for specific types of security issues during code reviews",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Tìm loại lỗi bảo mật cụ thể",
+        "n": 176,
+        "valid_rating_n": 172,
+        "agree_n": 70,
+        "agree_pct_of_all": 39.77272727272727,
+        "agree_pct_of_valid_ratings": 40.69767441860465,
+        "distribution": {
+          "Strongly disagree": 12,
+          "Disagree": 47,
+          "Neither agree nor disagree": 43,
+          "Agree": 53,
+          "Strongly agree": 17,
+          "Not applicable": 4,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q42_6",
+        "source_question": "Please rate the following statements about your code review practices: - The code changes I review might be affected by vulnerabilities",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Thay đổi mã có thể chịu lỗ hổng",
+        "n": 176,
+        "valid_rating_n": 173,
+        "agree_n": 136,
+        "agree_pct_of_all": 77.27272727272727,
+        "agree_pct_of_valid_ratings": 78.61271676300578,
+        "distribution": {
+          "Strongly disagree": 2,
+          "Disagree": 12,
+          "Neither agree nor disagree": 23,
+          "Agree": 105,
+          "Strongly agree": 31,
+          "Not applicable": 3,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q42_7",
+        "source_question": "Please rate the following statements about your code review practices: - Security experts review my code changes",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Chuyên gia bảo mật review thay đổi mã",
+        "n": 176,
+        "valid_rating_n": 162,
+        "agree_n": 19,
+        "agree_pct_of_all": 10.795454545454545,
+        "agree_pct_of_valid_ratings": 11.728395061728396,
+        "distribution": {
+          "Strongly disagree": 68,
+          "Disagree": 64,
+          "Neither agree nor disagree": 11,
+          "Agree": 13,
+          "Strongly agree": 6,
+          "Not applicable": 14,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q42_8",
+        "source_question": "Please rate the following statements about your code review practices: - The application I mainly develop is security-sensitive",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Ứng dụng đang phát triển nhạy cảm về bảo mật",
+        "n": 176,
+        "valid_rating_n": 173,
+        "agree_n": 102,
+        "agree_pct_of_all": 57.95454545454545,
+        "agree_pct_of_valid_ratings": 58.959537572254334,
+        "distribution": {
+          "Strongly disagree": 12,
+          "Disagree": 31,
+          "Neither agree nor disagree": 28,
+          "Agree": 63,
+          "Strongly agree": 39,
+          "Not applicable": 3,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q44_1",
+        "source_question": "Please rate the following statements about the company/project you mainly develop for: - The company/project has become more security-aware over the past years",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Tổ chức nâng nhận thức bảo mật",
+        "n": 176,
+        "valid_rating_n": 171,
+        "agree_n": 115,
+        "agree_pct_of_all": 65.3409090909091,
+        "agree_pct_of_valid_ratings": 67.25146198830409,
+        "distribution": {
+          "Strongly disagree": 7,
+          "Disagree": 14,
+          "Neither agree nor disagree": 35,
+          "Agree": 69,
+          "Strongly agree": 46,
+          "Not applicable": 5,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q44_2",
+        "source_question": "Please rate the following statements about the company/project you mainly develop for: - The security of the application is one of the company/project's main concerns",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Bảo mật là mối quan tâm chính",
+        "n": 176,
+        "valid_rating_n": 173,
+        "agree_n": 78,
+        "agree_pct_of_all": 44.31818181818182,
+        "agree_pct_of_valid_ratings": 45.08670520231214,
+        "distribution": {
+          "Strongly disagree": 15,
+          "Disagree": 40,
+          "Neither agree nor disagree": 40,
+          "Agree": 49,
+          "Strongly agree": 29,
+          "Not applicable": 3,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q44_3",
+        "source_question": "Please rate the following statements about the company/project you mainly develop for: - Developers are responsible for ensuring security during code reviews",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Lập trình viên có trách nhiệm bảo mật khi review",
+        "n": 176,
+        "valid_rating_n": 172,
+        "agree_n": 121,
+        "agree_pct_of_all": 68.75,
+        "agree_pct_of_valid_ratings": 70.34883720930233,
+        "distribution": {
+          "Strongly disagree": 5,
+          "Disagree": 13,
+          "Neither agree nor disagree": 33,
+          "Agree": 84,
+          "Strongly agree": 37,
+          "Not applicable": 4,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q44_4",
+        "source_question": "Please rate the following statements about the company/project you mainly develop for: - The company/project has a security team",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Tổ chức có nhóm bảo mật",
+        "n": 176,
+        "valid_rating_n": 170,
+        "agree_n": 83,
+        "agree_pct_of_all": 47.15909090909091,
+        "agree_pct_of_valid_ratings": 48.8235294117647,
+        "distribution": {
+          "Strongly disagree": 39,
+          "Disagree": 35,
+          "Neither agree nor disagree": 13,
+          "Agree": 43,
+          "Strongly agree": 40,
+          "Not applicable": 6,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q44_5",
+        "source_question": "Please rate the following statements about the company/project you mainly develop for: - Developers who perform secure code reviews are acknowledged by the company/project leaders",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Lãnh đạo ghi nhận review bảo mật",
+        "n": 176,
+        "valid_rating_n": 159,
+        "agree_n": 42,
+        "agree_pct_of_all": 23.863636363636363,
+        "agree_pct_of_valid_ratings": 26.41509433962264,
+        "distribution": {
+          "Strongly disagree": 26,
+          "Disagree": 47,
+          "Neither agree nor disagree": 44,
+          "Agree": 32,
+          "Strongly agree": 10,
+          "Not applicable": 17,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q44_6",
+        "source_question": "Please rate the following statements about the company/project you mainly develop for: - The company/project provides security trainings",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Tổ chức cung cấp đào tạo bảo mật",
+        "n": 176,
+        "valid_rating_n": 171,
+        "agree_n": 70,
+        "agree_pct_of_all": 39.77272727272727,
+        "agree_pct_of_valid_ratings": 40.93567251461988,
+        "distribution": {
+          "Strongly disagree": 32,
+          "Disagree": 47,
+          "Neither agree nor disagree": 22,
+          "Agree": 52,
+          "Strongly agree": 18,
+          "Not applicable": 5,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q44_7",
+        "source_question": "Please rate the following statements about the company/project you mainly develop for: - The company/project allows developers to acquire security skills by themselves during work hours",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Được tự học bảo mật trong giờ làm",
+        "n": 176,
+        "valid_rating_n": 172,
+        "agree_n": 93,
+        "agree_pct_of_all": 52.84090909090909,
+        "agree_pct_of_valid_ratings": 54.06976744186046,
+        "distribution": {
+          "Strongly disagree": 13,
+          "Disagree": 31,
+          "Neither agree nor disagree": 35,
+          "Agree": 69,
+          "Strongly agree": 24,
+          "Not applicable": 4,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q25_1",
+        "source_question": "Please rate the following statements based on your experience: - It is challenging to include security in code reviews",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Khó đưa bảo mật vào review",
+        "n": 176,
+        "valid_rating_n": 173,
+        "agree_n": 89,
+        "agree_pct_of_all": 50.56818181818182,
+        "agree_pct_of_valid_ratings": 51.445086705202314,
+        "distribution": {
+          "Strongly disagree": 7,
+          "Disagree": 35,
+          "Neither agree nor disagree": 42,
+          "Agree": 61,
+          "Strongly agree": 28,
+          "Not applicable": 3,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q25_2",
+        "source_question": "Please rate the following statements based on your experience: - It is challenging to include security in  development activities other than code review",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Khó đưa bảo mật vào hoạt động phát triển khác",
+        "n": 176,
+        "valid_rating_n": 171,
+        "agree_n": 65,
+        "agree_pct_of_all": 36.93181818181818,
+        "agree_pct_of_valid_ratings": 38.01169590643275,
+        "distribution": {
+          "Strongly disagree": 16,
+          "Disagree": 51,
+          "Neither agree nor disagree": 39,
+          "Agree": 44,
+          "Strongly agree": 21,
+          "Not applicable": 5,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q25_3",
+        "source_question": "Please rate the following statements based on your experience: - Companies need to support more secure practices during the development process",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Tổ chức cần hỗ trợ thêm thực hành bảo mật",
+        "n": 176,
+        "valid_rating_n": 173,
+        "agree_n": 143,
+        "agree_pct_of_all": 81.25,
+        "agree_pct_of_valid_ratings": 82.65895953757226,
+        "distribution": {
+          "Strongly disagree": 0,
+          "Disagree": 5,
+          "Neither agree nor disagree": 25,
+          "Agree": 73,
+          "Strongly agree": 70,
+          "Not applicable": 3,
+          "Missing": 0
+        }
+      },
+      {
+        "id": "Q25_4",
+        "source_question": "Please rate the following statements based on your experience: - It is part of the developer's job to ensure the security of the application",
+        "response_type": "ordinal_single_item",
+        "assal_measurement": "contextual_item_not_validated_need_scale",
+        "label_vi": "Bảo mật là một phần công việc của lập trình viên",
+        "n": 176,
+        "valid_rating_n": 174,
+        "agree_n": 162,
+        "agree_pct_of_all": 92.04545454545455,
+        "agree_pct_of_valid_ratings": 93.10344827586206,
+        "distribution": {
+          "Strongly disagree": 0,
+          "Disagree": 3,
+          "Neither agree nor disagree": 9,
+          "Agree": 85,
+          "Strongly agree": 77,
+          "Not applicable": 2,
+          "Missing": 0
+        }
+      }
+    ]
+  },
+  "interviews": {
+    "files_n": 10,
+    "pages_n": 201,
+    "text_readable_n": 6,
+    "extraction_blocked_n": 4,
+    "inventory": [
+      {
+        "participant": "CR1",
+        "file_participant_number": 1,
+        "pdf": "sources/codereview/interviews/participant1.pdf",
+        "pdf_sha256": "85e9fed681fac204a88e26f96ce0d423f88d5cba075f81b6f9e70921a41171ec",
+        "pages": 31,
+        "text": null,
+        "text_readable": false,
+        "invalid_control_characters": 27043,
+        "language": "not_assessed_from_corrupt_text",
+        "status": "PDF visually readable; extraction font encoding broken, excluded from text-based evidence"
+      },
+      {
+        "participant": "CR2",
+        "file_participant_number": 2,
+        "pdf": "sources/codereview/interviews/participant2.pdf",
+        "pdf_sha256": "cc6bcae80a4dffa7f454aa86f11bc0a9c60f048292655fe9553d65368ee1f360",
+        "pages": 18,
+        "text": null,
+        "text_readable": false,
+        "invalid_control_characters": 13610,
+        "language": "not_assessed_from_corrupt_text",
+        "status": "PDF visually readable; extraction font encoding broken, excluded from text-based evidence"
+      },
+      {
+        "participant": "CR3",
+        "file_participant_number": 3,
+        "pdf": "sources/codereview/interviews/participant3.pdf",
+        "pdf_sha256": "1a826b4631a02a6f9df255e1139888cf5fc66c5954edfc3ec3f038721225a9dc",
+        "pages": 22,
+        "text": null,
+        "text_readable": false,
+        "invalid_control_characters": 13105,
+        "language": "not_assessed_from_corrupt_text",
+        "status": "PDF visually readable; extraction font encoding broken, excluded from text-based evidence"
+      },
+      {
+        "participant": "CR4",
+        "file_participant_number": 4,
+        "pdf": "sources/codereview/interviews/participant4.pdf",
+        "pdf_sha256": "fb7412a26bba48c7597a847924d2d8a0946bb91f57a559ed04dbb877498456a0",
+        "pages": 16,
+        "text": null,
+        "text_readable": false,
+        "invalid_control_characters": 11823,
+        "language": "not_assessed_from_corrupt_text",
+        "status": "PDF visually readable; extraction font encoding broken, excluded from text-based evidence"
+      },
+      {
+        "participant": "CR5",
+        "file_participant_number": 5,
+        "pdf": "sources/codereview/interviews/participant5.pdf",
+        "pdf_sha256": "cc30e16afb4bf69c014301a7484fc3204de9c2b6f82bc13a64c1927d14beb9ae",
+        "pages": 18,
+        "text": "sources/codereview/interviews/participant5.txt",
+        "text_readable": true,
+        "invalid_control_characters": 0,
+        "language": "en",
+        "status": "available_for_targeted_reading"
+      },
+      {
+        "participant": "CR6",
+        "file_participant_number": 6,
+        "pdf": "sources/codereview/interviews/participant6.pdf",
+        "pdf_sha256": "d32d5777cc3bed69a695a67a97d6150ce61b09f7a2fb90efa4080d6bebdc88a5",
+        "pages": 25,
+        "text": "sources/codereview/interviews/participant6.txt",
+        "text_readable": true,
+        "invalid_control_characters": 0,
+        "language": "pt",
+        "status": "available_for_targeted_reading"
+      },
+      {
+        "participant": "CR7",
+        "file_participant_number": 7,
+        "pdf": "sources/codereview/interviews/participant7.pdf",
+        "pdf_sha256": "7682b6b7e84ad3e397dbe5246348a66fb95dbcf33fd7e9db879229920e4382b2",
+        "pages": 16,
+        "text": "sources/codereview/interviews/participant7.txt",
+        "text_readable": true,
+        "invalid_control_characters": 0,
+        "language": "pt",
+        "status": "available_for_targeted_reading"
+      },
+      {
+        "participant": "CR8",
+        "file_participant_number": 8,
+        "pdf": "sources/codereview/interviews/participant8.pdf",
+        "pdf_sha256": "bed1fdaaa024fd5639cdf2da32ef233624c103b0fcc79661e8da6546a19cf95d",
+        "pages": 13,
+        "text": "sources/codereview/interviews/participant8.txt",
+        "text_readable": true,
+        "invalid_control_characters": 0,
+        "language": "pt",
+        "status": "available_for_targeted_reading"
+      },
+      {
+        "participant": "CR9",
+        "file_participant_number": 9,
+        "pdf": "sources/codereview/interviews/participant9.pdf",
+        "pdf_sha256": "c8a06edf35616f80e55a91f1752685048b12dc413aac4276782eb523a3fc4de4",
+        "pages": 12,
+        "text": "sources/codereview/interviews/participant9.txt",
+        "text_readable": true,
+        "invalid_control_characters": 0,
+        "language": "pt",
+        "status": "available_for_targeted_reading"
+      },
+      {
+        "participant": "CR10",
+        "file_participant_number": 10,
+        "pdf": "sources/codereview/interviews/participant10.pdf",
+        "pdf_sha256": "977b5d2bc984680d42292a035861cb3eef93b6ef18ea327ba33df71a37f20335",
+        "pages": 30,
+        "text": "sources/codereview/interviews/participant10.txt",
+        "text_readable": true,
+        "invalid_control_characters": 0,
+        "language": "pt",
+        "status": "available_for_targeted_reading"
+      }
+    ],
+    "selected_excerpts_n": 6,
+    "selected_participants_n": 6,
+    "selection": "One purposefully selected excerpt for each of the six text-readable transcripts (5–10), after targeted contextual reading. Not exhaustive transcript coding. Four encoding-damaged text extractions excluded.",
+    "coding_status": "assistant_draft_not_independent_rater",
+    "applications": [
+      {
+        "id": "CR-E01",
+        "participant": "CR5",
+        "page": 12,
+        "timestamp": "00:12:47",
+        "anchor": "I think this will put me in some sort of difficult position",
+        "codes": [
+          "COMPETENCE_GAP"
+        ],
+        "paraphrase_vi": "Khi được yêu cầu tìm vấn đề bảo mật trong PR, người tham gia không biết bắt đầu ở đâu hoặc cần tìm loại lỗi nào.",
+        "rationale_vi": "Khó khăn tự báo cáo về kiến thức nhận diện lỗi; không suy ra năng lực thực tế từ một phát biểu.",
+        "context": "experienced_barrier",
+        "states": {
+          "competence": "barrier_evidence",
+          "relatedness": "not_established",
+          "autonomy": "not_established"
+        },
+        "source_anchor_verified": true,
+        "pdf": "sources/codereview/interviews/participant5.pdf",
+        "review_status": "draft_requires_independent_coding",
+        "causal_validation": false
+      },
+      {
+        "id": "CR-E02",
+        "participant": "CR6",
+        "page": 7,
+        "timestamp": "00:07:47",
+        "anchor": "Não sou uma expert em segurança",
+        "codes": [
+          "COMPETENCE_GAP"
+        ],
+        "paraphrase_vi": "Người tham gia nói thiếu chuyên môn bảo mật nên khó nhận ra lỗi có thể gây lỗ hổng.",
+        "rationale_vi": "Bằng chứng về cảm nhận thiếu chuyên môn trong ngữ cảnh bảo mật.",
+        "context": "experienced_barrier",
+        "states": {
+          "competence": "barrier_evidence",
+          "relatedness": "not_established",
+          "autonomy": "not_established"
+        },
+        "source_anchor_verified": true,
+        "pdf": "sources/codereview/interviews/participant6.pdf",
+        "review_status": "draft_requires_independent_coding",
+        "causal_validation": false
+      },
+      {
+        "id": "CR-E03",
+        "participant": "CR7",
+        "page": 12,
+        "timestamp": "00:16:01",
+        "anchor": "Tudo pode ser aprendido, inclusive segurança",
+        "codes": [
+          "LEARNING_KNOWLEDGE",
+          "LEARNING_COLLAB"
+        ],
+        "paraphrase_vi": "Người tham gia cho rằng phản hồi chỉ ra lỗi bảo mật trong review có thể giúp học để tránh lặp lại.",
+        "rationale_vi": "Đây là khả năng học được người nói nêu ra, chưa chứng minh năng lực tăng hoặc nhu cầu gắn kết đã được đáp ứng.",
+        "context": "proposed_learning_mechanism",
+        "states": {
+          "competence": "not_established",
+          "relatedness": "not_established",
+          "autonomy": "not_established"
+        },
+        "source_anchor_verified": true,
+        "pdf": "sources/codereview/interviews/participant7.pdf",
+        "review_status": "draft_requires_independent_coding",
+        "causal_validation": false
+      },
+      {
+        "id": "CR-E04",
+        "participant": "CR8",
+        "page": 9,
+        "timestamp": "00:09:27–00:09:36",
+        "anchor": "porque eu entendo que realmente é uma boa prática",
+        "codes": [
+          "AUTONOMY_VALUE"
+        ],
+        "paraphrase_vi": "Người tham gia mô tả áp dụng kiến thức hạn chế về làm sạch dữ liệu biểu mẫu vì coi đó là thực hành tốt giúp giảm vấn đề tấn công.",
+        "rationale_vi": "Có lý do cá nhân coi trọng bảo mật. Chưa mô tả rõ nhận thức đã thay đổi nên không gán COMPETENCE_AWARENESS; nhãn tự chủ vẫn là dự thảo, không phải điểm thang đo.",
+        "context": "self_reported_practice_and_value",
+        "states": {
+          "competence": "not_established",
+          "relatedness": "not_established",
+          "autonomy": "supporting_evidence"
+        },
+        "source_anchor_verified": true,
+        "pdf": "sources/codereview/interviews/participant8.pdf",
+        "review_status": "draft_requires_independent_coding",
+        "causal_validation": false
+      },
+      {
+        "id": "CR-E05",
+        "participant": "CR9",
+        "page": 9,
+        "timestamp": "00:09:43–00:09:47",
+        "anchor": "Porque eu não tenho muita expertise",
+        "codes": [
+          "COMPETENCE_GAP"
+        ],
+        "paraphrase_vi": "Người tham gia liên hệ khó khăn khi review bảo mật với việc bản thân thiếu chuyên môn trong lĩnh vực này.",
+        "rationale_vi": "Phát biểu trực tiếp về cảm nhận thiếu chuyên môn; không tự suy ra thiếu động lực.",
+        "context": "experienced_barrier",
+        "states": {
+          "competence": "barrier_evidence",
+          "relatedness": "not_established",
+          "autonomy": "not_established"
+        },
+        "source_anchor_verified": true,
+        "pdf": "sources/codereview/interviews/participant9.pdf",
+        "review_status": "draft_requires_independent_coding",
+        "causal_validation": false
+      },
+      {
+        "id": "CR-E06",
+        "participant": "CR10",
+        "page": 23,
+        "timestamp": "00:28:25–00:28:45",
+        "anchor": "fazerem para fazerem uso deste knowledge sharing para",
+        "codes": [
+          "LEARNING_KNOWLEDGE",
+          "LEARNING_COLLAB"
+        ],
+        "paraphrase_vi": "Người tham gia đề xuất chuyên gia chia sẻ kiến thức và hướng dẫn người mới, cùng công cụ nhắc chú ý đến lỗi bảo mật.",
+        "rationale_vi": "Đề xuất hỗ trợ học từ chuyên gia; chưa phải quan sát cho thấy cảm giác gắn kết đã tăng. Không gán RELATEDNESS_SUPPORT chỉ vì có từ chia sẻ.",
+        "context": "proposed_support",
+        "states": {
+          "competence": "not_established",
+          "relatedness": "not_established",
+          "autonomy": "not_established"
+        },
+        "source_anchor_verified": true,
+        "pdf": "sources/codereview/interviews/participant10.pdf",
+        "review_status": "draft_requires_independent_coding",
+        "causal_validation": false
+      }
+    ],
+    "exhaustive_coding": false,
+    "independent_second_coder": false,
+    "agreement": null
+  },
+  "limits": [
+    "Not Assal original transcripts.",
+    "Survey does not contain validated direct scales jointly measuring competence, relatedness and autonomy.",
+    "Archive data yield a different sample count than the paper/script comments. Cause unresolved.",
+    "Interview transcript PDFs include author annotations; analyst should distinguish participant speech, interviewer prompts and existing code labels.",
+    "Assistant labels are drafts on selected excerpts; no second coder, agreement statistic, causal validation or classification accuracy."
+  ],
+  "scope": "A new independent security-related study, with survey descriptive checks and draft, source-anchored qualitative framework application. This is neither a complete Assal replication nor proof that the full model has been validated on three datasets."
+}

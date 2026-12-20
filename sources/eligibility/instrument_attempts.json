@@ -1,0 +1,18 @@
+[
+  {
+    "name": "gbl_zenodo_api.json",
+    "url": "https://zenodo.org/api/records/17405933",
+    "http_status": 403,
+    "bytes": 763,
+    "sha256": "fe2596749b5b1eeeb70cf99ef8b05d89873bd9c52a7f5b46df8f2a7dc3b00ae7",
+    "verified_format": false
+  },
+  {
+    "name": "gbl_supplement.docx",
+    "url": "https://journals.sagepub.com/doi/suppl/10.1177/00472395261452397/suppl_file/sj-docx-1-ets-10.1177_00472395261452397.docx",
+    "http_status": 403,
+    "bytes": 5487,
+    "sha256": "09b89c1faa490573255871f5264a867ff8edb7c4641cf26bc658f6fcceb463bd",
+    "verified_format": false
+  }
+]

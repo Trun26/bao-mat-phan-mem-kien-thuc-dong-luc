@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Chạy tái dựng bài Assal",
+      "type": "shell",
+      "command": "npm.cmd run paper",
+      "problemMatcher": []
+    },
+    {
+      "label": "Mở web phân tích",
+      "type": "shell",
+      "command": "npm.cmd start",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Chạy lại OSF và hai dataset bổ sung",
+      "type": "shell",
+      "command": "npm.cmd run analyze:all",
+      "problemMatcher": []
+    },
+    {
+      "label": "Kiểm thử dự án",
+      "type": "shell",
+      "command": "npm.cmd test",
+      "problemMatcher": []
+    }
+  ]
+}

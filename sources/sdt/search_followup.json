@@ -1,0 +1,250 @@
+{
+  "checked_on": "2026-12-15",
+  "base_paper_doi": "10.1093/cybsec/tyaf005",
+  "new_eligible_complete_datasets_obtained": 0,
+  "whole_model_validation_complete": false,
+  "sources": [
+    {
+      "id": "yang2020_open_data",
+      "title": "Open Data: A Replication Study of User Motivation in Protecting Information Security using Protection Motivation Theory and Self-Determination Theory",
+      "data_doi": "10.17705/1atrr.00055",
+      "study_doi": "10.17705/1atrr.00053",
+      "source": "https://aisel.aisnet.org/trr/vol6/iss1/12/",
+      "download_url_observed": "https://aisel.aisnet.org/cgi/viewcontent.cgi?filename=0&article=1061&context=trr&type=additional",
+      "reported_files": [
+        {
+          "name": "PMT_CLEAN",
+          "reported_n": 157
+        },
+        {
+          "name": "SDT_CLEAN",
+          "reported_n": 156
+        },
+        {
+          "name": "INTEGRATED_CLEAN",
+          "reported_n": 153
+        }
+      ],
+      "file_status": "Landing page retrieved. ZIP request returned HTTP 403 with a browser-verification page. No ZIP, participant rows or computed results obtained.",
+      "instrument_evidence": {
+        "source": "https://fileserver-az.core.ac.uk/download/pdf/351022310.pdf",
+        "sections": [
+          "Section 3.2, page 6",
+          "Appendix A, pages 16–17"
+        ],
+        "competence": "Perceived learning about password-manager software.",
+        "autonomy": "Preference and choice concerning installing the described software.",
+        "relatedness": "Attachment to one's digital information and personal impact of account compromise; not interpersonal relatedness to a development team.",
+        "outcome": "Intention to install password-manager software; not observed secure development practices.",
+        "group_coverage": "The methods say the PMT group received PMT antecedent measures, the SDT group SDT antecedent measures, and the integrated group both. Do not assume every named variable exists in every file before inspecting the files."
+      },
+      "decision": "Not a direct replacement for Assal's full model. At most a separate security-adoption extension after download, item review and scope declaration. No need to obtain it solely to claim three Assal datasets.",
+      "independence": "Three experimental arms from one replication study, not three independently conducted replications of Assal. No user data have been split or manufactured."
+    },
+    {
+      "id": "davis2023_engagement",
+      "title": "Enhancing users’ security engagement through cultivating commitment: the role of psychological needs fulfilment",
+      "paper_doi": "10.1080/0960085X.2021.1927866",
+      "source": "https://www.tandfonline.com/doi/full/10.1080/0960085X.2021.1927866",
+      "population": "Non-IS/IT business end users in US organizations, not professional software developers.",
+      "reported_n": 993,
+      "instrument_evidence": "Methods sections 6.1–6.2 describe perceived behavioural control, IT competence, user-IS exchange, InfoSec commitment, compliance intention and volunteering intention. Some constructs are formative/proxies, not an identical three-need instrument.",
+      "file_status": "Official Figshare supplement downloaded and MD5-verified: tjis_a_1927866_sm6746.docx, 59,472 bytes. Appendices cover prior research, measurement items, exclusion criteria, loadings/cross-loadings and common-method analysis; no participant-by-item response matrix found in this supplement.",
+      "decision": "Relevant related research and a possible data request. Do not relabel the published proxies as verified Assal constructs or claim a dataset was downloaded.",
+      "file_status_vi": "Đã tải tệp bổ sung chính thức và khớp MD5. Có bảng hỏi, tiêu chí loại và kết quả đo lường; không có ma trận câu trả lời từng người trong tệp này.",
+      "supplement": {
+        "source": "https://api.figshare.com/v2/articles/14686763",
+        "url": "https://ndownloader.figshare.com/files/28207586",
+        "file": "tjis_a_1927866_sm6746.docx",
+        "md5": "2e77d4ac0df115144480cf8f7e0d4b7e",
+        "bytes": 59472,
+        "respondent_matrix_obtained": false
+      }
+    },
+    {
+      "id": "kam2020_learning",
+      "title": "Cultivating cybersecurity learning: An integration of self-determination and flow",
+      "paper_doi": "10.1016/j.cose.2020.101875",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0167404820301486",
+      "metadata_source": "https://researchworks.creighton.edu/esploro/outputs/journalArticle/Cultivating-cybersecurity-learning-An-integration-of/991005933644102656",
+      "coverage": "Cybersecurity learning, perceived competency, autonomy, task significance, flow and motivation. An equivalent team-relatedness measure has not been established from the accessible sections.",
+      "file_status": "Publication and methods/results descriptions located. No public respondent-level raw data file obtained.",
+      "decision": "Potential learning/motivation comparison; insufficient evidence for full Assal validation or counting as an available dataset."
+    },
+    {
+      "id": "krause2025_crypto_interviews",
+      "title": "That’s my perspective from 30 years of doing this: An Interview Study on Practices, Experiences, and Challenges of Updating Cryptographic Code",
+      "source": "https://www.usenix.org/system/files/usenixsecurity25-krause.pdf",
+      "artifact_doi": "10.6084/m9.figshare.25975120",
+      "reported_n": 21,
+      "coverage": "Professional developers discussing cryptographic updates, knowledge, challenges and support needs.",
+      "file_status": "The Open Science section explicitly withholds full interview transcripts. Shared artifacts include consent, pre-questionnaire, interview guide, codebook and recruitment materials.",
+      "decision": "May support a carefully scoped comparison using published findings. A codebook/interview guide is not an independent corpus of full transcripts and cannot be counted as full Assal replication data."
+    },
+    {
+      "id": "kam2022_training",
+      "title": "That's interesting: An examination of interest theory and self-determination in organisational cybersecurity training",
+      "paper_doi": "10.1111/isj.12374",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1111/isj.12374",
+      "coverage": "Security learning, perceived competency, learning autonomy, relatedness, situational interest, self-determined motivation and learning behavior.",
+      "file_status": "Publisher Data Availability Statement checked: data are available from the corresponding author upon reasonable request. No public respondent-level file downloaded.",
+      "decision": "Close thematic candidate, but not an available dataset. Instrument equivalence and participant population must be checked if data are obtained; cannot count toward completed Assal validations.",
+      "evidence_locator": "Publisher page, DATA AVAILABILITY STATEMENT; abstract and conclusion.",
+      "file_status_vi": "Trang nhà xuất bản ghi dữ liệu được cung cấp khi gửi yêu cầu hợp lý cho tác giả liên hệ; chưa tải được tệp phản hồi từng người.",
+      "decision_vi": "Gần hướng học và động lực bảo mật; chưa được tính là bộ dữ liệu đã có, cần đối chiếu thang đo nếu được cấp tệp."
+    },
+    {
+      "id": "alahmari2022_sharing",
+      "title": "Moving beyond cyber security awareness and training to engendering security knowledge sharing",
+      "paper_doi": "10.1007/s10257-022-00575-2",
+      "source": "https://strathprints.strath.ac.uk/82763/",
+      "reported_n": 128,
+      "coverage": "A security knowledge-sharing intervention grounded in SDT and transactive memory; workplace control/intervention groups, pre/post awareness.",
+      "file_status": "Institutional repository manuscript and reported study tables located. No participant-by-item raw data file obtained from the inspected repository record.",
+      "decision": "Useful related intervention design, not a downloaded third full-model dataset. Published group summaries cannot reconstruct individual-level covariance or be expanded into synthetic respondents.",
+      "evidence_locator": "Institutional repository manuscript, Study methodology, Participants, Data collection and analysis.",
+      "file_status_vi": "Kho trường có bản thảo và bảng kết quả nghiên cứu; chưa thu được tệp câu trả lời từng người từ bản ghi đã kiểm tra.",
+      "decision_vi": "Kế thừa thiết kế chia sẻ kiến thức và đánh giá trước/sau; không biến bảng trung bình thành các phản hồi cá nhân giả."
+    },
+    {
+      "id": "joy2025_remote",
+      "title": "Intrinsic Motivation and ISP Compliance: A Factor Analytic Study in Remote Work Using Self-Determination Theory",
+      "paper_doi": "10.1109/AIIoT65859.2025.11105330",
+      "source": "https://ieeexplore.ieee.org/abstract/document/11105330",
+      "reported_n": 114,
+      "file_status": "IEEE metadata and public dissertation located. DataCite record resolves to a ResearchGate dissertation DOI, not a participant-level dataset. No raw response matrix downloaded.",
+      "decision": "Thematically relevant autonomy/competence/relatedness and ISP study. Not an available third dataset; derivative publications and the dissertation must not be counted as independent cohorts.",
+      "file_status_vi": "Xác minh bài IEEE 114 người và luận án liên quan. Bản ghi DataCite là luận án, chưa phải tệp phản hồi từng người đã tải.",
+      "decision_vi": "Gần mô hình cần tìm; không tính luận án và các bài cùng mẫu thành nhiều bộ độc lập."
+    },
+    {
+      "id": "training2026_osf",
+      "title": "Enhancing self-determined motivation for cybersecurity behavior through game-based learning; companion situational-judgment study",
+      "source": "https://osf.io/kwbyr/",
+      "companion": "https://osf.io/urmsh/",
+      "paper_doi": "10.1016/j.cose.2026.105120",
+      "raw_n_each_file": 184,
+      "file_status": "Downloaded and verified SHA-256 for two SAV files and the companion R/SPSS scripts. Numeric-only extracts created. SJT author time filter reproduces n=154 and group counts 70/84; 402 stored total scores match their component sums.",
+      "decision": "New real secondary data for a partial learning/motivation extension. Treat the two files conservatively as one study, do not join by row order. No perceived-competence, relatedness or autonomy-need scales; not a complete Assal validation.",
+      "file_status_vi": "Đã tải hai SAV và mã R/SPSS, khớp SHA-256. Bộ lọc SJT cho 154 người, nhóm 70/84; 402 tổng điểm khớp phép cộng thành phần.",
+      "decision_vi": "Dữ liệu mới dùng kiểm tra nhánh học/động lực; hai tệp tính bảo thủ là một nghiên cứu, thiếu các thang nhu cầu để kiểm chứng toàn bộ Assal."
+    },
+    {
+      "id": "makarudze2026_interviews",
+      "title": "Vulnerabilities in Open-Source Dependencies: A Developer's Perspective",
+      "source": "https://zenodo.org/records/20576332",
+      "data_doi": "10.5281/zenodo.20576332",
+      "reported_n": 21,
+      "file_status": "Downloaded and MD5-verified workbooks, guide and one original PDF. 21 response sheets, 415 nonempty responses (414 text, 1 numeric); 296 security-response cells source-verified.",
+      "decision": "Acquired structured interview-response corpus; partial source-anchored framework application, not full model validation.",
+      "file_status_vi": "Đã tải bảng phân tích, hồ sơ, bảng hỏi và Interview 1, khớp MD5. Bảng phân tích có 21 sheet, 415 ô phản hồi không trống (414 chữ, 1 số); giữ 296 ô Q8–Q24.",
+      "decision_vi": "Đối chiếu từng phần về bảo mật. 47/48 số đếm mã khớp sau xử lý cú pháp; chưa có đủ PDF gốc hay ba thang nhu cầu. Không ghép mã hồ sơ với mã phân tích theo số."
+    },
+    {
+      "id": "santana2026_psychsafety",
+      "title": "Psychological Safety in Software Development: Interview Transcripts, Coding Schema, and Empirical Dataset",
+      "source": "https://zenodo.org/records/18483236",
+      "data_doi": "10.5281/zenodo.18483236",
+      "file_status": "Workbook downloaded and MD5 verified. 202 interview-excerpt rows for 12 participant IDs; 590 forum rows excluded.",
+      "decision": "General team context only; not security behavior or full Assal validation.",
+      "file_status_vi": "Đã tải workbook khớp MD5. Đọc 202 dòng trích đoạn phỏng vấn với 12 mã người; loại 590 dòng diễn đàn.",
+      "decision_vi": "Bổ trợ bối cảnh gắn kết trong nhóm; an toàn tâm lý không đồng nghĩa an toàn thông tin. Không tính là kiểm chứng đầy đủ mô hình bảo mật."
+    },
+    {
+      "id": "braz2022_codereview",
+      "title": "Software Security during Modern Code Review: The Developer's Perspective",
+      "paper_doi": "10.1145/3540250.3549135",
+      "data_doi": "10.5281/zenodo.6969369",
+      "source": "https://zenodo.org/records/6969369",
+      "reported_interviews": 10,
+      "reported_survey_n": 182,
+      "file_status": "User downloaded v3 ZIP; MD5 verified. 10 interview PDFs and 202 public survey responses. Author filtering yields 176, not the published 182. Six text-readable transcripts; four corrupted font extractions excluded.",
+      "decision": "One independent security-related study. 19 contextual survey items, not three validated need scales. Six source-anchored assistant-draft qualitative applications; no complete framework validation.",
+      "file_status_vi": "Đã tải v3, khớp MD5: 10 PDF phỏng vấn, 202 phản hồi; sau lọc còn 176, khác 182 công bố. Sáu bản trích xuất đọc được, bốn bản lỗi mã font.",
+      "decision_vi": "Một nguồn mới để đối chiếu định tính và mô tả khảo sát; nhãn sáu đoạn là dự thảo, thiếu thang nhu cầu trực tiếp để kiểm chứng toàn bộ Assal."
+    },
+    {
+      "id": "lancaster2023_health",
+      "title": "Health Developer and Product Owner Survey Transcripts",
+      "data_doi": "10.17635/lancaster/researchdata/593",
+      "source": "https://research.lancaster-university.uk/en/datasets/health-developer-and-product-owner-survey-transcripts/",
+      "reported_n": 21,
+      "file_status": "Institutional dataset metadata and DataCite record verified. Landing page available through web index; direct DOI landing request returned HTTP 403. No transcript files obtained.",
+      "decision": "Potential secondary interview corpus on health software; cannot code or count unobserved files.",
+      "file_status_vi": "Xác minh metadata kho trường và DataCite cho 21 phỏng vấn; chưa lấy được tệp transcript.",
+      "decision_vi": "Nguồn gần bối cảnh bảo mật phần mềm y tế; chưa gán nhãn hoặc tính kết quả từ tệp chưa đọc."
+    },
+    {
+      "id": "pande_gbl",
+      "title": "Pande & Pant · Học bảo mật qua trò chơi",
+      "source": "https://zenodo.org/records/17405933",
+      "paper_doi": "10.1177/00472395261452397",
+      "data_doi": "10.5281/zenodo.17405933",
+      "file_status": "Đã nhận ZIP từ Downloads và khớp MD5. Có 1.071 dòng, 8 câu trải nghiệm, điểm kiểm tra; không có câu gắn kết/tự chủ. Mã người và nhóm gốc đều trống; chỉ dùng arm đã xử lý, không ghép log. Alpha 0,031129, không coi là thang động lực được xác nhận. Thống kê khác tóm tắt bài xuất bản; xem kết quả GBL.",
+      "file_status_vi": "Đã nhận ZIP từ Downloads và khớp MD5. Có 1.071 dòng, 8 câu trải nghiệm, điểm kiểm tra; không có câu gắn kết/tự chủ. Mã người và nhóm gốc đều trống; chỉ dùng arm đã xử lý, không ghép log. Alpha 0,031129, không coi là thang động lực được xác nhận. Thống kê khác tóm tắt bài xuất bản; xem kết quả GBL.",
+      "decision": "Useful security-learning dataset; no relatedness/autonomy items, low alpha, missing survey IDs and unverified group linkage. Not full Assal validation.",
+      "decision_vi": "Đã phân tích học bảo mật; thiếu gắn kết/tự chủ nên không tính là kiểm chứng toàn bộ Assal.",
+      "response_artifact_obtained": true,
+      "download_obtained_via": "User-downloaded repository ZIP, independently MD5/SHA-verified",
+      "analysis_result": "results/gbl_checks.json"
+    },
+    {
+      "id": "reittinger2025",
+      "title": "Reittinger và cộng sự · Động lực bảo mật trong tổ chức",
+      "source": "https://epub.uni-regensburg.de/79373/",
+      "paper_doi": "10.1108/ICS-02-2025-0046",
+      "file_status": "18 người thuộc quản lý/chuyên gia/nhân viên; bài phân tích C/R/A, thưởng và nudges. Đã đọc PDF 18 trang và bộ câu hỏi GitHub; chưa có tập transcript. Trích dẫn minh họa không phải toàn bộ dữ liệu.",
+      "file_status_vi": "18 người thuộc quản lý/chuyên gia/nhân viên; bài phân tích C/R/A, thưởng và nudges. Đã đọc PDF 18 trang và bộ câu hỏi GitHub; chưa có tập transcript. Trích dẫn minh họa không phải toàn bộ dữ liệu.",
+      "decision": "No complete compatible respondent corpus obtained.",
+      "decision_vi": "Chưa được tính là kiểm chứng toàn bộ Assal.",
+      "response_artifact_obtained": false
+    },
+    {
+      "id": "alzahrani_thesis",
+      "title": "Alzahrani · Động lực nội tại và tuân thủ bảo mật",
+      "source": "https://theses.gla.ac.uk/75140/",
+      "file_status": "Hồ sơ luận án DOI 10.5525/gla.thesis.75140 có embargo đến 30/10/2027. Chưa có dữ liệu; không dùng abstract thay tệp nghiên cứu.",
+      "file_status_vi": "Hồ sơ luận án DOI 10.5525/gla.thesis.75140 có embargo đến 30/10/2027. Chưa có dữ liệu; không dùng abstract thay tệp nghiên cứu.",
+      "decision": "No complete compatible respondent corpus obtained.",
+      "decision_vi": "Chưa được tính là kiểm chứng toàn bộ Assal.",
+      "response_artifact_obtained": false
+    },
+    {
+      "id": "benbenisty_climate",
+      "title": "Benbenisty và cộng sự · Khí hậu tổ chức và hành vi lập trình viên",
+      "source": "https://www.mdpi.com/2076-3417/16/8/3618",
+      "file_status": "Bài DOI 10.3390/app16083618 dẫn Zenodo 14190441; kiểm tra trả Page not found/DataCite 404. Chưa lấy được phản hồi hay xác nhận các biến C/R/A.",
+      "file_status_vi": "Bài DOI 10.3390/app16083618 dẫn Zenodo 14190441; kiểm tra trả Page not found/DataCite 404. Chưa lấy được phản hồi hay xác nhận các biến C/R/A.",
+      "decision": "No complete compatible respondent corpus obtained.",
+      "decision_vi": "Chưa được tính là kiểm chứng toàn bộ Assal.",
+      "response_artifact_obtained": false
+    },
+    {
+      "id": "salin_training",
+      "title": "Salin & Gkougkaras · Đầu tư đào tạo bảo mật",
+      "source": "https://www.mdpi.com/2674-113x/4/4/25",
+      "file_status": "Bài DOI 10.3390/software4040025 có phụ lục bảng hỏi, nhưng dữ liệu ghi available on request. Chưa có tệp phản hồi từng người.",
+      "file_status_vi": "Bài DOI 10.3390/software4040025 có phụ lục bảng hỏi, nhưng dữ liệu ghi available on request. Chưa có tệp phản hồi từng người.",
+      "decision": "No complete compatible respondent corpus obtained.",
+      "decision_vi": "Chưa được tính là kiểm chứng toàn bộ Assal.",
+      "response_artifact_obtained": false
+    },
+    {
+      "id": "falazi_iac",
+      "title": "Falazi và cộng sự · Phỏng vấn tuân thủ bảo mật IaC",
+      "source": "https://zenodo.org/records/8252990",
+      "file_status": "Đã lấy và kiểm tra tệp của 9 transcript; đã đọc 9 tài liệu trả lời chuẩn, khớp ZIP/MD5 và neo trang. Bảng hỏi đánh giá công sức/độ phức tạp/độ bất định sau xem hướng dẫn, không đo trực tiếp nội tâm hóa bảo mật. Chín ví dụ có nhãn dự thảo; nhiều vai trò công nghiệp khác nhau. Có thể đối chiếu cùng khung với hai corpus bảo mật trước, chưa xác nhận toàn bộ quan hệ.",
+      "file_status_vi": "Đã lấy và kiểm tra tệp của 9 transcript; đã đọc 9 tài liệu trả lời chuẩn, khớp ZIP/MD5 và neo trang. Bảng hỏi đánh giá công sức/độ phức tạp/độ bất định sau xem hướng dẫn, không đo trực tiếp nội tâm hóa bảo mật. Chín ví dụ có nhãn dự thảo; nhiều vai trò công nghiệp khác nhau. Có thể đối chiếu cùng khung với hai corpus bảo mật trước, chưa xác nhận toàn bộ quan hệ.",
+      "response_artifact_obtained": true,
+      "decision": "Nine verified transcripts, source-anchored draft framework application; not full Assal validation.",
+      "decision_vi": "Đã có corpus thứ ba liên quan bảo mật để đối chiếu khung; chưa đủ kiểm chứng toàn bộ Assal."
+    }
+  ],
+  "next_missing_access": [
+    "Ask Assal's authors whether de-identified transcripts, codebooks and permissible secondary-use materials can be shared.",
+    "Ask Gangire's authors for participant-by-item data, original item definitions and access/reuse terms; check actual construct equivalence before selecting it."
+  ],
+  "scope_warning": "No newly found source in this follow-up is claimed as a completed third/full-model validation. Similar variable names do not establish measurement equivalence.",
+  "collection_preference": "Public existing data only. The student has no participant sample and does not plan recruitment. No author contact has been sent.",
+  "new_real_partial_studies_obtained": 1
+}

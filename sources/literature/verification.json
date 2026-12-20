@@ -1,0 +1,117 @@
+{
+  "checked_on": "2026-12-15",
+  "provider": "Crossref REST API",
+  "scope": "Bibliographic metadata verification only; not a full-text methods/results replication or SOTA comparison.",
+  "records": [
+    {
+      "index": 0,
+      "doi": "10.1145/3290605.3300519",
+      "local_title": "‘Think secure from the beginning’: A Survey with Software Developers",
+      "verified": true,
+      "registered_doi": "10.1145/3290605.3300519",
+      "registered_title": "<i>'Think secure from the beginning'</i>: A Survey with Software Developers",
+      "title_matches": true,
+      "published_type": "proceedings-article",
+      "metadata_file": "sources/literature/paper_01.json"
+    },
+    {
+      "index": 1,
+      "doi": "10.1145/3313831.3376754",
+      "local_title": "Building and Validating a Scale for Secure Software Development Self-Efficacy",
+      "verified": true,
+      "registered_doi": "10.1145/3313831.3376754",
+      "registered_title": "Building and Validating a Scale for Secure Software Development Self-Efficacy",
+      "title_matches": true,
+      "published_type": "proceedings-article",
+      "metadata_file": "sources/literature/paper_02.json"
+    },
+    {
+      "index": 2,
+      "doi": "10.1109/ICSE48619.2023.00140",
+      "local_title": "Measuring Secure Coding Practice and Culture: A Finger Pointing at the Moon is not the Moon",
+      "verified": true,
+      "registered_doi": "10.1109/icse48619.2023.00140",
+      "registered_title": "Measuring Secure Coding Practice and Culture: A Finger Pointing at the Moon is not the Moon",
+      "title_matches": true,
+      "published_type": "proceedings-article",
+      "metadata_file": "sources/literature/paper_03.json"
+    },
+    {
+      "index": 3,
+      "doi": "10.1109/ICSE-SEIP66354.2025.00054",
+      "local_title": "‘ImmediateShortTerm3MthsAfterThatLOL’: Developer Secure-Coding Sentiment, Practice and Culture in Organisations",
+      "verified": true,
+      "registered_doi": "10.1109/icse-seip66354.2025.00054",
+      "registered_title": "“Immediateshortterm3mthsafterthatlol”: Developer Secure-Coding Sentiment, Practice and Culture in Organisations",
+      "title_matches": true,
+      "published_type": "proceedings-article",
+      "metadata_file": "sources/literature/paper_04.json"
+    },
+    {
+      "index": 4,
+      "doi": "10.1109/TrustCom50675.2020.00055",
+      "local_title": "Awareness of Secure Coding Guidelines in the Industry — A First Data Analysis",
+      "verified": true,
+      "registered_doi": "10.1109/trustcom50675.2020.00055",
+      "registered_title": "Awareness of Secure Coding Guidelines in the Industry - A First Data Analysis",
+      "title_matches": true,
+      "published_type": "proceedings-article",
+      "metadata_file": "sources/literature/paper_05.json"
+    },
+    {
+      "index": 5,
+      "doi": "10.1109/ICSE-SEET52601.2021.00034",
+      "local_title": "Is Secure Coding Education in the Industry Needed? An Investigation Through a Large Scale Survey",
+      "verified": true,
+      "registered_doi": "10.1109/icse-seet52601.2021.00034",
+      "registered_title": "Is Secure Coding Education in the Industry Needed? An Investigation Through a Large Scale Survey",
+      "title_matches": true,
+      "published_type": "proceedings-article",
+      "metadata_file": "sources/literature/paper_06.json"
+    },
+    {
+      "index": 6,
+      "doi": "10.1109/TSE.2023.3235684",
+      "local_title": "DASP: A Framework for Driving the Adoption of Software Security Practices",
+      "verified": true,
+      "registered_doi": "10.1109/tse.2023.3235684",
+      "registered_title": "DASP: A Framework for Driving the Adoption of Software Security Practices",
+      "title_matches": true,
+      "published_type": "journal-article",
+      "metadata_file": "sources/literature/paper_07.json"
+    },
+    {
+      "index": 7,
+      "doi": "10.1145/2786805.2786816",
+      "local_title": "Quantifying Developers’ Adoption of Security Tools",
+      "verified": true,
+      "registered_doi": "10.1145/2786805.2786816",
+      "registered_title": "Quantifying developers' adoption of security tools",
+      "title_matches": true,
+      "published_type": "proceedings-article",
+      "metadata_file": "sources/literature/paper_08.json"
+    },
+    {
+      "index": 8,
+      "doi": "10.1186/s42400-020-00064-4",
+      "local_title": "Sifu — a cybersecurity awareness platform with challenge assessment and intelligent coach",
+      "verified": true,
+      "registered_doi": "10.1186/s42400-020-00064-4",
+      "registered_title": "Sifu - a cybersecurity awareness platform with challenge assessment and intelligent coach",
+      "title_matches": true,
+      "published_type": "journal-article",
+      "metadata_file": "sources/literature/paper_09.json"
+    },
+    {
+      "index": 9,
+      "doi": "10.1038/s41598-025-27024-7",
+      "local_title": "Factors influencing the adoption of secure software engineering practices in pre-adoption and post-adoption phases",
+      "verified": true,
+      "registered_doi": "10.1038/s41598-025-27024-7",
+      "registered_title": "Factors influencing the adoption of secure software engineering practices in pre-adoption and post-adoption phases",
+      "title_matches": true,
+      "published_type": "journal-article",
+      "metadata_file": "sources/literature/paper_10.json"
+    }
+  ]
+}

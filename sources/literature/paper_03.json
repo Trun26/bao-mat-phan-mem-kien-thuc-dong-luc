@@ -1,0 +1,34 @@
+{
+  "doi": "10.1109/icse48619.2023.00140",
+  "title": "Measuring Secure Coding Practice and Culture: A Finger Pointing at the Moon is not the Moon",
+  "publisher": "IEEE",
+  "venue": "2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE)",
+  "type": "proceedings-article",
+  "authors": [
+    {
+      "given": "Ita",
+      "family": "Ryan"
+    },
+    {
+      "given": "Utz",
+      "family": "Roedig"
+    },
+    {
+      "given": "Klaas-Jan",
+      "family": "Stol"
+    }
+  ],
+  "published": [
+    [
+      2023,
+      5
+    ]
+  ],
+  "url": "https://doi.org/10.1109/icse48619.2023.00140",
+  "links": [
+    {
+      "url": "http://xplorestaging.ieee.org/ielx7/10172484/10172342/10172883.pdf?arnumber=10172883",
+      "content_type": "unspecified"
+    }
+  ]
+}

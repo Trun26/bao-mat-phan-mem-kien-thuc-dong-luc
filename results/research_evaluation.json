@@ -1,0 +1,3402 @@
+{
+  "checked_on": "2026-12-15",
+  "framework_doi": "10.1093/cybsec/tyaf005",
+  "framework_id": "TYAF005_FIGURE5_APPLICATION_V1",
+  "distinct_security_study_corpora": 3,
+  "selected_excerpts": 21,
+  "selection": "Purposefully selected existing draft examples; not exhaustive transcript coding or a probability sample.",
+  "sensitivity_design": "Post-hoc conservative sensitivity analysis of the existing 21 purposefully selected examples. This is not preregistered, exhaustive coding, author gold labels or an independent second rating.",
+  "strict_rule": "Keep only a selected participant statement about present/past security-specific experience or a stated current security knowledge gap. Exclude hypothetical future effects, proposed interventions and architecture-only support. Keep the original code list unchanged; exclusion means unassessed in this analysis, not a negative score.",
+  "scenarios": [
+    {
+      "id": "selected_draft",
+      "selected_excerpts": 21,
+      "selected_participant_keys": 21,
+      "counts": {
+        "competence": {
+          "supporting_evidence": 1,
+          "barrier_evidence": 6,
+          "mixed_evidence": 0,
+          "not_established": 14
+        },
+        "relatedness": {
+          "supporting_evidence": 2,
+          "barrier_evidence": 0,
+          "mixed_evidence": 0,
+          "not_established": 19
+        },
+        "autonomy": {
+          "supporting_evidence": 2,
+          "barrier_evidence": 0,
+          "mixed_evidence": 0,
+          "not_established": 19
+        }
+      },
+      "components_with_selected_evidence": [
+        "competence",
+        "relatedness",
+        "autonomy"
+      ],
+      "within_excerpt_pairs": [
+        {
+          "from": "competence",
+          "to": "autonomy",
+          "excerpts_with_both": 0,
+          "directional_effect_estimate": null,
+          "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+        },
+        {
+          "from": "relatedness",
+          "to": "autonomy",
+          "excerpts_with_both": 0,
+          "directional_effect_estimate": null,
+          "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+        },
+        {
+          "from": "autonomy",
+          "to": "competence",
+          "excerpts_with_both": 0,
+          "directional_effect_estimate": null,
+          "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+        },
+        {
+          "from": "autonomy",
+          "to": "relatedness",
+          "excerpts_with_both": 0,
+          "directional_effect_estimate": null,
+          "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+        }
+      ],
+      "studies": [
+        {
+          "id": "codereview",
+          "title": "Review code và bảo mật",
+          "doi": "10.1145/3540250.3549135",
+          "url": "https://zenodo.org/records/6969369",
+          "selected_excerpts": 6,
+          "selected_participant_keys": 6,
+          "counts": {
+            "competence": {
+              "supporting_evidence": 0,
+              "barrier_evidence": 3,
+              "mixed_evidence": 0,
+              "not_established": 3
+            },
+            "relatedness": {
+              "supporting_evidence": 0,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 6
+            },
+            "autonomy": {
+              "supporting_evidence": 1,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 5
+            }
+          },
+          "components_with_selected_evidence": [
+            "competence",
+            "autonomy"
+          ],
+          "within_excerpt_pairs": [
+            {
+              "from": "competence",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "relatedness",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "competence",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "relatedness",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            }
+          ],
+          "leave_one_participant_out": [
+            {
+              "removed_participant_key": "codereview:CR5",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 5
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "codereview:CR6",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 5
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "codereview:CR7",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 3,
+                  "mixed_evidence": 0,
+                  "not_established": 2
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 5
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "codereview:CR8",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 3,
+                  "mixed_evidence": 0,
+                  "not_established": 2
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 5
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 5
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "codereview:CR9",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 5
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "codereview:CR10",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 3,
+                  "mixed_evidence": 0,
+                  "not_established": 2
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 5
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            }
+          ],
+          "lopo_count_ranges": {
+            "competence": {
+              "supporting_evidence": [
+                0,
+                0
+              ],
+              "barrier_evidence": [
+                2,
+                3
+              ]
+            },
+            "relatedness": {
+              "supporting_evidence": [
+                0,
+                0
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            },
+            "autonomy": {
+              "supporting_evidence": [
+                0,
+                1
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "id": "dependencies",
+          "title": "Thư viện nguồn mở",
+          "doi": "10.5281/zenodo.20576332",
+          "url": "https://zenodo.org/records/20576332",
+          "selected_excerpts": 6,
+          "selected_participant_keys": 6,
+          "counts": {
+            "competence": {
+              "supporting_evidence": 1,
+              "barrier_evidence": 1,
+              "mixed_evidence": 0,
+              "not_established": 4
+            },
+            "relatedness": {
+              "supporting_evidence": 1,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 5
+            },
+            "autonomy": {
+              "supporting_evidence": 1,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 5
+            }
+          },
+          "components_with_selected_evidence": [
+            "competence",
+            "relatedness",
+            "autonomy"
+          ],
+          "within_excerpt_pairs": [
+            {
+              "from": "competence",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "relatedness",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "competence",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "relatedness",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            }
+          ],
+          "leave_one_participant_out": [
+            {
+              "removed_participant_key": "dependencies:R5",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "dependencies:R19",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "dependencies:R11",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 5
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "dependencies:R1",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "dependencies:R7",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 5
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "dependencies:R15",
+              "selected_excerpts": 5,
+              "selected_participant_keys": 5,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            }
+          ],
+          "lopo_count_ranges": {
+            "competence": {
+              "supporting_evidence": [
+                0,
+                1
+              ],
+              "barrier_evidence": [
+                0,
+                1
+              ]
+            },
+            "relatedness": {
+              "supporting_evidence": [
+                0,
+                1
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            },
+            "autonomy": {
+              "supporting_evidence": [
+                0,
+                1
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "id": "iac",
+          "title": "Tuân thủ bảo mật IaC",
+          "doi": "10.5281/zenodo.8252990",
+          "url": "https://zenodo.org/records/8252990",
+          "selected_excerpts": 9,
+          "selected_participant_keys": 9,
+          "counts": {
+            "competence": {
+              "supporting_evidence": 0,
+              "barrier_evidence": 2,
+              "mixed_evidence": 0,
+              "not_established": 7
+            },
+            "relatedness": {
+              "supporting_evidence": 1,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 8
+            },
+            "autonomy": {
+              "supporting_evidence": 0,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 9
+            }
+          },
+          "components_with_selected_evidence": [
+            "competence",
+            "relatedness"
+          ],
+          "within_excerpt_pairs": [
+            {
+              "from": "competence",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "relatedness",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "competence",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "relatedness",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            }
+          ],
+          "leave_one_participant_out": [
+            {
+              "removed_participant_key": "iac:P1",
+              "selected_excerpts": 8,
+              "selected_participant_keys": 8,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 7
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 7
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 8
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "iac:P2",
+              "selected_excerpts": 8,
+              "selected_participant_keys": 8,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 6
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 7
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 8
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "iac:P3",
+              "selected_excerpts": 8,
+              "selected_participant_keys": 8,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 6
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 7
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 8
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "iac:P4",
+              "selected_excerpts": 8,
+              "selected_participant_keys": 8,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 7
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 7
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 8
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "iac:P5",
+              "selected_excerpts": 8,
+              "selected_participant_keys": 8,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 6
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 7
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 8
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "iac:P6",
+              "selected_excerpts": 8,
+              "selected_participant_keys": 8,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 6
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 7
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 8
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "iac:P7",
+              "selected_excerpts": 8,
+              "selected_participant_keys": 8,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 6
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 7
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 8
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "iac:P8",
+              "selected_excerpts": 8,
+              "selected_participant_keys": 8,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 6
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 8
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 8
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "iac:P9",
+              "selected_excerpts": 8,
+              "selected_participant_keys": 8,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 6
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 7
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 8
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            }
+          ],
+          "lopo_count_ranges": {
+            "competence": {
+              "supporting_evidence": [
+                0,
+                0
+              ],
+              "barrier_evidence": [
+                1,
+                2
+              ]
+            },
+            "relatedness": {
+              "supporting_evidence": [
+                0,
+                1
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            },
+            "autonomy": {
+              "supporting_evidence": [
+                0,
+                0
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "strict_security_self_report",
+      "selected_excerpts": 11,
+      "selected_participant_keys": 11,
+      "counts": {
+        "competence": {
+          "supporting_evidence": 1,
+          "barrier_evidence": 6,
+          "mixed_evidence": 0,
+          "not_established": 4
+        },
+        "relatedness": {
+          "supporting_evidence": 1,
+          "barrier_evidence": 0,
+          "mixed_evidence": 0,
+          "not_established": 10
+        },
+        "autonomy": {
+          "supporting_evidence": 1,
+          "barrier_evidence": 0,
+          "mixed_evidence": 0,
+          "not_established": 10
+        }
+      },
+      "components_with_selected_evidence": [
+        "competence",
+        "relatedness",
+        "autonomy"
+      ],
+      "within_excerpt_pairs": [
+        {
+          "from": "competence",
+          "to": "autonomy",
+          "excerpts_with_both": 0,
+          "directional_effect_estimate": null,
+          "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+        },
+        {
+          "from": "relatedness",
+          "to": "autonomy",
+          "excerpts_with_both": 0,
+          "directional_effect_estimate": null,
+          "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+        },
+        {
+          "from": "autonomy",
+          "to": "competence",
+          "excerpts_with_both": 0,
+          "directional_effect_estimate": null,
+          "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+        },
+        {
+          "from": "autonomy",
+          "to": "relatedness",
+          "excerpts_with_both": 0,
+          "directional_effect_estimate": null,
+          "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+        }
+      ],
+      "studies": [
+        {
+          "id": "codereview",
+          "title": "Review code và bảo mật",
+          "doi": "10.1145/3540250.3549135",
+          "url": "https://zenodo.org/records/6969369",
+          "selected_excerpts": 4,
+          "selected_participant_keys": 4,
+          "counts": {
+            "competence": {
+              "supporting_evidence": 0,
+              "barrier_evidence": 3,
+              "mixed_evidence": 0,
+              "not_established": 1
+            },
+            "relatedness": {
+              "supporting_evidence": 0,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 4
+            },
+            "autonomy": {
+              "supporting_evidence": 1,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 3
+            }
+          },
+          "components_with_selected_evidence": [
+            "competence",
+            "autonomy"
+          ],
+          "within_excerpt_pairs": [
+            {
+              "from": "competence",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "relatedness",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "competence",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "relatedness",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            }
+          ],
+          "leave_one_participant_out": [
+            {
+              "removed_participant_key": "codereview:CR5",
+              "selected_excerpts": 3,
+              "selected_participant_keys": 3,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 1
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 2
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "codereview:CR6",
+              "selected_excerpts": 3,
+              "selected_participant_keys": 3,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 1
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 2
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "codereview:CR8",
+              "selected_excerpts": 3,
+              "selected_participant_keys": 3,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 3,
+                  "mixed_evidence": 0,
+                  "not_established": 0
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "codereview:CR9",
+              "selected_excerpts": 3,
+              "selected_participant_keys": 3,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 2,
+                  "mixed_evidence": 0,
+                  "not_established": 1
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "autonomy": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 2
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "autonomy"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            }
+          ],
+          "lopo_count_ranges": {
+            "competence": {
+              "supporting_evidence": [
+                0,
+                0
+              ],
+              "barrier_evidence": [
+                2,
+                3
+              ]
+            },
+            "relatedness": {
+              "supporting_evidence": [
+                0,
+                0
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            },
+            "autonomy": {
+              "supporting_evidence": [
+                0,
+                1
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "id": "dependencies",
+          "title": "Thư viện nguồn mở",
+          "doi": "10.5281/zenodo.20576332",
+          "url": "https://zenodo.org/records/20576332",
+          "selected_excerpts": 5,
+          "selected_participant_keys": 5,
+          "counts": {
+            "competence": {
+              "supporting_evidence": 1,
+              "barrier_evidence": 1,
+              "mixed_evidence": 0,
+              "not_established": 3
+            },
+            "relatedness": {
+              "supporting_evidence": 1,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 4
+            },
+            "autonomy": {
+              "supporting_evidence": 0,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 5
+            }
+          },
+          "components_with_selected_evidence": [
+            "competence",
+            "relatedness"
+          ],
+          "within_excerpt_pairs": [
+            {
+              "from": "competence",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "relatedness",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "competence",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "relatedness",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            }
+          ],
+          "leave_one_participant_out": [
+            {
+              "removed_participant_key": "dependencies:R5",
+              "selected_excerpts": 4,
+              "selected_participant_keys": 4,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "dependencies:R19",
+              "selected_excerpts": 4,
+              "selected_participant_keys": 4,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "dependencies:R11",
+              "selected_excerpts": 4,
+              "selected_participant_keys": 4,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 2
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "dependencies:R1",
+              "selected_excerpts": 4,
+              "selected_participant_keys": 4,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 2
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "dependencies:R15",
+              "selected_excerpts": 4,
+              "selected_participant_keys": 4,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 2
+                },
+                "relatedness": {
+                  "supporting_evidence": 1,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 3
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 4
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence",
+                "relatedness"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            }
+          ],
+          "lopo_count_ranges": {
+            "competence": {
+              "supporting_evidence": [
+                0,
+                1
+              ],
+              "barrier_evidence": [
+                0,
+                1
+              ]
+            },
+            "relatedness": {
+              "supporting_evidence": [
+                0,
+                1
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            },
+            "autonomy": {
+              "supporting_evidence": [
+                0,
+                0
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "id": "iac",
+          "title": "Tuân thủ bảo mật IaC",
+          "doi": "10.5281/zenodo.8252990",
+          "url": "https://zenodo.org/records/8252990",
+          "selected_excerpts": 2,
+          "selected_participant_keys": 2,
+          "counts": {
+            "competence": {
+              "supporting_evidence": 0,
+              "barrier_evidence": 2,
+              "mixed_evidence": 0,
+              "not_established": 0
+            },
+            "relatedness": {
+              "supporting_evidence": 0,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 2
+            },
+            "autonomy": {
+              "supporting_evidence": 0,
+              "barrier_evidence": 0,
+              "mixed_evidence": 0,
+              "not_established": 2
+            }
+          },
+          "components_with_selected_evidence": [
+            "competence"
+          ],
+          "within_excerpt_pairs": [
+            {
+              "from": "competence",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "relatedness",
+              "to": "autonomy",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "competence",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            },
+            {
+              "from": "autonomy",
+              "to": "relatedness",
+              "excerpts_with_both": 0,
+              "directional_effect_estimate": null,
+              "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+            }
+          ],
+          "leave_one_participant_out": [
+            {
+              "removed_participant_key": "iac:P1",
+              "selected_excerpts": 1,
+              "selected_participant_keys": 1,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 0
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 1
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 1
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            },
+            {
+              "removed_participant_key": "iac:P4",
+              "selected_excerpts": 1,
+              "selected_participant_keys": 1,
+              "counts": {
+                "competence": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 1,
+                  "mixed_evidence": 0,
+                  "not_established": 0
+                },
+                "relatedness": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 1
+                },
+                "autonomy": {
+                  "supporting_evidence": 0,
+                  "barrier_evidence": 0,
+                  "mixed_evidence": 0,
+                  "not_established": 1
+                }
+              },
+              "components_with_selected_evidence": [
+                "competence"
+              ],
+              "within_excerpt_pairs": [
+                {
+                  "from": "competence",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "relatedness",
+                  "to": "autonomy",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "competence",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                },
+                {
+                  "from": "autonomy",
+                  "to": "relatedness",
+                  "excerpts_with_both": 0,
+                  "directional_effect_estimate": null,
+                  "reason": "Co-occurrence is not a temporal or causal estimate; selected excerpts are not joint validated measurements."
+                }
+              ]
+            }
+          ],
+          "lopo_count_ranges": {
+            "competence": {
+              "supporting_evidence": [
+                0,
+                0
+              ],
+              "barrier_evidence": [
+                1,
+                1
+              ]
+            },
+            "relatedness": {
+              "supporting_evidence": [
+                0,
+                0
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            },
+            "autonomy": {
+              "supporting_evidence": [
+                0,
+                0
+              ],
+              "barrier_evidence": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "CR-E01",
+      "participant": "CR5",
+      "page": 12,
+      "timestamp": "00:12:47",
+      "anchor": "I think this will put me in some sort of difficult position",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "Khi được yêu cầu tìm vấn đề bảo mật trong PR, người tham gia không biết bắt đầu ở đâu hoặc cần tìm loại lỗi nào.",
+      "rationale_vi": "Khó khăn tự báo cáo về kiến thức nhận diện lỗi; không suy ra năng lực thực tế từ một phát biểu.",
+      "context": "security",
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant5.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant5.pdf",
+        "page": 12
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application",
+      "study": "codereview",
+      "participant_key": "codereview:CR5",
+      "retain_strict": true,
+      "scope_reason_vi": "Khó khăn hiện tại khi nhận diện lỗi bảo mật trong review."
+    },
+    {
+      "id": "CR-E02",
+      "participant": "CR6",
+      "page": 7,
+      "timestamp": "00:07:47",
+      "anchor": "Não sou uma expert em segurança",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "Người tham gia nói thiếu chuyên môn bảo mật nên khó nhận ra lỗi có thể gây lỗ hổng.",
+      "rationale_vi": "Bằng chứng về cảm nhận thiếu chuyên môn trong ngữ cảnh bảo mật.",
+      "context": "security",
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant6.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant6.pdf",
+        "page": 7
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application",
+      "study": "codereview",
+      "participant_key": "codereview:CR6",
+      "retain_strict": true,
+      "scope_reason_vi": "Tự thuật thiếu chuyên môn bảo mật."
+    },
+    {
+      "id": "CR-E03",
+      "participant": "CR7",
+      "page": 12,
+      "timestamp": "00:16:01",
+      "anchor": "Tudo pode ser aprendido, inclusive segurança",
+      "codes": [
+        "LEARNING_KNOWLEDGE",
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "Người tham gia cho rằng phản hồi chỉ ra lỗi bảo mật trong review có thể giúp học để tránh lặp lại.",
+      "rationale_vi": "Đây là khả năng học được người nói nêu ra, chưa chứng minh năng lực tăng hoặc nhu cầu gắn kết đã được đáp ứng.",
+      "context": "security",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant7.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant7.pdf",
+        "page": 12
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application",
+      "study": "codereview",
+      "participant_key": "codereview:CR7",
+      "retain_strict": false,
+      "scope_reason_vi": "Khả năng học từ review được nêu có tính giả định; không có thay đổi đã quan sát."
+    },
+    {
+      "id": "CR-E04",
+      "participant": "CR8",
+      "page": 9,
+      "timestamp": "00:09:27–00:09:36",
+      "anchor": "porque eu entendo que realmente é uma boa prática",
+      "codes": [
+        "AUTONOMY_VALUE"
+      ],
+      "paraphrase_vi": "Người tham gia mô tả áp dụng kiến thức hạn chế về làm sạch dữ liệu biểu mẫu vì coi đó là thực hành tốt giúp giảm vấn đề tấn công.",
+      "rationale_vi": "Có lý do cá nhân coi trọng bảo mật. Chưa mô tả rõ nhận thức đã thay đổi nên không gán COMPETENCE_AWARENESS; nhãn tự chủ vẫn là dự thảo, không phải điểm thang đo.",
+      "context": "security",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "supporting_evidence"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant8.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant8.pdf",
+        "page": 9
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application",
+      "study": "codereview",
+      "participant_key": "codereview:CR8",
+      "retain_strict": true,
+      "scope_reason_vi": "Mô tả đã áp dụng thực hành làm sạch dữ liệu và lý do cá nhân coi trọng việc đó."
+    },
+    {
+      "id": "CR-E05",
+      "participant": "CR9",
+      "page": 9,
+      "timestamp": "00:09:43–00:09:47",
+      "anchor": "Porque eu não tenho muita expertise",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "Người tham gia liên hệ khó khăn khi review bảo mật với việc bản thân thiếu chuyên môn trong lĩnh vực này.",
+      "rationale_vi": "Phát biểu trực tiếp về cảm nhận thiếu chuyên môn; không tự suy ra thiếu động lực.",
+      "context": "security",
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant9.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant9.pdf",
+        "page": 9
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application",
+      "study": "codereview",
+      "participant_key": "codereview:CR9",
+      "retain_strict": true,
+      "scope_reason_vi": "Tự thuật thiếu chuyên môn trong nhiệm vụ review bảo mật."
+    },
+    {
+      "id": "CR-E06",
+      "participant": "CR10",
+      "page": 23,
+      "timestamp": "00:28:25–00:28:45",
+      "anchor": "fazerem para fazerem uso deste knowledge sharing para",
+      "codes": [
+        "LEARNING_KNOWLEDGE",
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "Người tham gia đề xuất chuyên gia chia sẻ kiến thức và hướng dẫn người mới, cùng công cụ nhắc chú ý đến lỗi bảo mật.",
+      "rationale_vi": "Đề xuất hỗ trợ học từ chuyên gia; chưa phải quan sát cho thấy cảm giác gắn kết đã tăng. Không gán RELATEDNESS_SUPPORT chỉ vì có từ chia sẻ.",
+      "context": "security",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "pdf": "sources/codereview/interviews/participant10.pdf",
+      "review_status": "draft_requires_independent_coding",
+      "causal_validation": false,
+      "dataset": "codereview",
+      "basis": "self_report_or_proposed_support",
+      "source": {
+        "pdf": "sources/codereview/interviews/participant10.pdf",
+        "page": 23
+      },
+      "security_model_validation": false,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "scope": "partial_security_framework_application",
+      "study": "codereview",
+      "participant_key": "codereview:CR10",
+      "retain_strict": false,
+      "scope_reason_vi": "Đề xuất chia sẻ kiến thức, chưa phải hiệu quả hỗ trợ đã trải nghiệm."
+    },
+    {
+      "id": "DEP-E01",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R5-Q11",
+      "anchor": "So I haven't heard about that one",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "context": "security",
+      "basis": "self_report",
+      "paraphrase_vi": "R5 nói chưa từng nghe về tấn công chuỗi cung ứng.",
+      "rationale_vi": "Tự thuật một khoảng trống kiến thức cụ thể; không đo kỹ năng khách quan hoặc toàn bộ năng lực.",
+      "participant": "R5",
+      "source": {
+        "sheet": "R5 Codes",
+        "cell": "B12"
+      },
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application",
+      "study": "dependencies",
+      "participant_key": "dependencies:R5",
+      "retain_strict": true,
+      "scope_reason_vi": "Khoảng trống kiến thức tấn công chuỗi cung ứng được tự thuật."
+    },
+    {
+      "id": "DEP-E02",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R19-Q11",
+      "anchor": "my knowledge, it has grown a bit in the past few weeks",
+      "codes": [
+        "COMPETENCE_AWARENESS"
+      ],
+      "context": "security",
+      "basis": "self_report",
+      "paraphrase_vi": "R19 mô tả hiểu biết về tấn công chuỗi cung ứng tăng sau khi biết các vụ tấn công, và thận trọng hơn khi cài gói.",
+      "rationale_vi": "Có lời mô tả thay đổi nhận thức, đúng điều kiện của mã COMPETENCE_AWARENESS; chưa phải thay đổi kỹ năng đã kiểm tra.",
+      "participant": "R19",
+      "source": {
+        "sheet": "R19 Codes",
+        "cell": "B12"
+      },
+      "states": {
+        "competence": "supporting_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application",
+      "study": "dependencies",
+      "participant_key": "dependencies:R19",
+      "retain_strict": true,
+      "scope_reason_vi": "Tự thuật hiểu biết và sự thận trọng đã thay đổi; không phải phép đo khách quan."
+    },
+    {
+      "id": "DEP-E03",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R11-Q21",
+      "anchor": "us just having good communication between the security team and ask the dev team",
+      "codes": [
+        "RELATEDNESS_SUPPORT"
+      ],
+      "context": "security",
+      "basis": "self_report",
+      "paraphrase_vi": "R11 cho biết giao tiếp tốt giữa nhóm bảo mật và nhóm phát triển giúp nắm tình trạng bảo mật của mã.",
+      "rationale_vi": "Có sự hỗ trợ thực tế được mô tả giữa hai nhóm; vẫn là diễn giải dự thảo về hỗ trợ, không phải điểm gắn kết đã kiểm định.",
+      "participant": "R11",
+      "source": {
+        "sheet": "R11 Codes",
+        "cell": "B22"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "supporting_evidence",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application",
+      "study": "dependencies",
+      "participant_key": "dependencies:R11",
+      "retain_strict": true,
+      "scope_reason_vi": "Giao tiếp thực tế giữa nhóm bảo mật và nhóm phát triển được mô tả."
+    },
+    {
+      "id": "DEP-E04",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R1-Q10",
+      "anchor": "In my own projects, I'm very conscious of",
+      "codes": [],
+      "context": "security",
+      "basis": "self_report",
+      "paraphrase_vi": "R1 mô tả cân nhắc độ tin cậy trước khi dùng một thư viện trong sản phẩm.",
+      "rationale_vi": "Thận trọng và hiểu rủi ro chưa tự chứng minh động lực tự chủ hoặc cảm nhận năng lực đã thay đổi; để chưa xác lập thay vì ép nhãn.",
+      "participant": "R1",
+      "source": {
+        "sheet": "R1 Codes",
+        "cell": "B11"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application",
+      "study": "dependencies",
+      "participant_key": "dependencies:R1",
+      "retain_strict": true,
+      "scope_reason_vi": "Thực hành cân nhắc thư viện được mô tả; vẫn giữ nhãn chưa xác lập."
+    },
+    {
+      "id": "DEP-E05",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R7-Q18",
+      "anchor": "because I'm an open source person, so my first reaction",
+      "codes": [
+        "AUTONOMY_VALUE"
+      ],
+      "context": "security",
+      "basis": "conditional_intention",
+      "paraphrase_vi": "R7 liên hệ vai trò người tham gia nguồn mở với ý định chủ động liên hệ và giúp bên duy trì bỏ thư viện có lỗ hổng.",
+      "rationale_vi": "Lý do gắn với giá trị/vai trò cá nhân; câu trả lời là ý định trong tình huống giả định, không tính là hành vi đã quan sát.",
+      "participant": "R7",
+      "source": {
+        "sheet": "R7 Codes",
+        "cell": "B19"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "supporting_evidence"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application",
+      "study": "dependencies",
+      "participant_key": "dependencies:R7",
+      "retain_strict": false,
+      "scope_reason_vi": "Lý do mang giá trị cá nhân nhưng hành động nằm trong tình huống giả định."
+    },
+    {
+      "id": "DEP-E06",
+      "dataset": "dependencies",
+      "unit_id": "DEP-R15-Q22",
+      "anchor": "Resources amongst the maintainers - time and knowledge",
+      "codes": [],
+      "context": "security",
+      "basis": "contextual_constraint",
+      "paraphrase_vi": "R15 nêu thời gian và kiến thức của nhóm duy trì là nguồn lực còn hạn chế.",
+      "rationale_vi": "Rào cản nguồn lực tập thể không tự cho biết điểm nhu cầu hay động lực của từng người.",
+      "participant": "R15",
+      "source": {
+        "sheet": "R15 Codes",
+        "cell": "B23"
+      },
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source_anchor_verified": true,
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_model_validation": false,
+      "causal_validation": false,
+      "observed_behavior": false,
+      "scope": "partial_security_framework_application",
+      "study": "dependencies",
+      "participant_key": "dependencies:R15",
+      "retain_strict": true,
+      "scope_reason_vi": "Nguồn lực bảo trì hiện tại được mô tả; vẫn không suy ra điểm nhu cầu của cá nhân."
+    },
+    {
+      "id": "IAC-E01",
+      "participant": "P1",
+      "page": 2,
+      "anchor": "I don't know how to deal with, with such compliance rules",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "P1 chưa biết xử lý một số quy tắc tuân thủ cho dịch vụ đám mây. Đây là thiếu hiểu biết về nhiệm vụ được nêu, không phải điểm năng lực đo khách quan.",
+      "basis": "current_task_knowledge_gap",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P1",
+        "page": 2
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only",
+      "study": "iac",
+      "participant_key": "iac:P1",
+      "retain_strict": true,
+      "scope_reason_vi": "Thiếu hiểu biết hiện tại về quy tắc tuân thủ được nói trực tiếp."
+    },
+    {
+      "id": "IAC-E02",
+      "participant": "P2",
+      "page": 3,
+      "anchor": "You need a community who creates those plugins",
+      "codes": [],
+      "paraphrase_vi": "P2 đề xuất cộng đồng xây dựng plugin. Đề xuất có thư viện dùng chung chưa chứng minh cảm giác gắn kết đã trải nghiệm.",
+      "basis": "hypothetical_resource_support",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P2",
+        "page": 3
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only",
+      "study": "iac",
+      "participant_key": "iac:P2",
+      "retain_strict": false,
+      "scope_reason_vi": "Cộng đồng tạo plugin là đề xuất, chưa phải hỗ trợ đã trải nghiệm."
+    },
+    {
+      "id": "IAC-E03",
+      "participant": "P3",
+      "page": 4,
+      "anchor": "The tooling is good and mature enough",
+      "codes": [],
+      "paraphrase_vi": "P3 cân nhắc dùng công cụ nếu đủ trưởng thành. Chấp nhận công cụ có điều kiện không đồng nghĩa tự nguyện nội tâm hóa giá trị bảo mật.",
+      "basis": "conditional_tool_adoption",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P3",
+        "page": 4
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only",
+      "study": "iac",
+      "participant_key": "iac:P3",
+      "retain_strict": false,
+      "scope_reason_vi": "Ý định dùng công cụ có điều kiện, không phải nội tâm hóa bảo mật."
+    },
+    {
+      "id": "IAC-E04",
+      "participant": "P4",
+      "page": 3,
+      "anchor": "we know what we need to achieve, but we do not know how",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "P4 nói nhóm biết mục tiêu bảo mật nhưng chưa biết cách triển khai hướng dẫn thành thay đổi kỹ thuật.",
+      "basis": "current_collective_task_knowledge_gap",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "barrier_evidence",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P4",
+        "page": 3
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only",
+      "study": "iac",
+      "participant_key": "iac:P4",
+      "retain_strict": true,
+      "scope_reason_vi": "Nhóm mô tả hiện biết mục tiêu bảo mật nhưng chưa biết cách triển khai."
+    },
+    {
+      "id": "IAC-E05",
+      "participant": "P5",
+      "page": 2,
+      "anchor": "We did this by asking around and by going into Docker",
+      "codes": [
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "P5 đã hỏi người khác để tìm hiểu các thành phần Docker. Có trao đổi thông tin về kiến trúc, chưa đủ suy ra tăng cảm nhận năng lực hay gắn kết về bảo mật.",
+      "basis": "reported_architecture_information_exchange",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P5",
+        "page": 2
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only",
+      "study": "iac",
+      "participant_key": "iac:P5",
+      "retain_strict": false,
+      "scope_reason_vi": "Trao đổi kiến trúc Docker không trực tiếp chứng minh hỗ trợ nhu cầu trong bảo mật."
+    },
+    {
+      "id": "IAC-E06",
+      "participant": "P6",
+      "page": 3,
+      "anchor": "also something I haven't no idea",
+      "codes": [],
+      "paraphrase_vi": "P6 không biết cách tổ chức xử lý vi phạm. Vì việc này có thể ngoài vai trò của người trả lời, không suy ra người đó thiếu năng lực bảo mật.",
+      "basis": "role_knowledge_limit",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P6",
+        "page": 3
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only",
+      "study": "iac",
+      "participant_key": "iac:P6",
+      "retain_strict": false,
+      "scope_reason_vi": "Giới hạn biết quy trình ngoài vai trò; không coi là thiếu năng lực bảo mật."
+    },
+    {
+      "id": "IAC-E07",
+      "participant": "P7",
+      "page": 4,
+      "anchor": "these persons can sit together with experts coding the rules",
+      "codes": [
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "P7 hình dung chuyên gia bảo mật và người viết mã cùng làm quy tắc. Đây là cách phối hợp được đề xuất, chưa phải thay đổi gắn kết đã quan sát.",
+      "basis": "proposed_collaboration",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P7",
+        "page": 4
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only",
+      "study": "iac",
+      "participant_key": "iac:P7",
+      "retain_strict": false,
+      "scope_reason_vi": "Phối hợp chuyên gia là đề xuất tương lai."
+    },
+    {
+      "id": "IAC-E08",
+      "participant": "P8",
+      "page": 3,
+      "anchor": "it's easy to just ask the human that did that and they explain it to you",
+      "codes": [
+        "LEARNING_COLLAB",
+        "RELATEDNESS_SUPPORT"
+      ],
+      "paraphrase_vi": "P8 mô tả có thể hỏi người đã làm hệ thống và được họ giải thích. Bằng chứng về hỗ trợ trong công việc kiến trúc; chưa chứng minh quan hệ dẫn tới tự chủ bảo mật.",
+      "basis": "reported_colleague_explanation",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "supporting_evidence",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P8",
+        "page": 3
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only",
+      "study": "iac",
+      "participant_key": "iac:P8",
+      "retain_strict": false,
+      "scope_reason_vi": "Hỗ trợ giải thích kiến trúc; loại khi chỉ giữ trải nghiệm trực tiếp về bảo mật."
+    },
+    {
+      "id": "IAC-E09",
+      "participant": "P9",
+      "page": 2,
+      "anchor": "it's also raising awareness",
+      "codes": [],
+      "paraphrase_vi": "P9 kỳ vọng công cụ giúp nâng nhận thức. Không biến kỳ vọng sau xem video thành mức nhận thức đã tăng hoặc hành vi bảo mật đã thay đổi.",
+      "basis": "anticipated_awareness",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false,
+      "dataset": "iac",
+      "states": {
+        "competence": "not_established",
+        "relatedness": "not_established",
+        "autonomy": "not_established"
+      },
+      "source": {
+        "participant": "P9",
+        "page": 2
+      },
+      "source_anchor_verified": true,
+      "independent_coding": false,
+      "causal_validation": false,
+      "observed_internalization": false,
+      "scope": "Selected author-prepared answer excerpt; conceptual framework application only",
+      "study": "iac",
+      "participant_key": "iac:P9",
+      "retain_strict": false,
+      "scope_reason_vi": "Kỳ vọng tăng nhận thức sau xem hướng dẫn; chưa phải thay đổi đã đo."
+    }
+  ],
+  "coding": {
+    "labels": "assistant_draft_not_independent_rater",
+    "independent_raters": 0,
+    "interrater_agreement": null,
+    "author_gold_available": false,
+    "accuracy": null
+  },
+  "interpretation": {
+    "knowledge_gap_seen_in_each_study": true,
+    "strict_autonomy_studies": [
+      "codereview"
+    ],
+    "strict_relatedness_studies": [
+      "dependencies"
+    ],
+    "all_relations_confirmed": false,
+    "relations_estimated": 0,
+    "conclusion_vi": "Khó khăn về kiến thức bảo mật xuất hiện trong ví dụ của cả ba nguồn, kể cả khi loại phát biểu giả định và hỗ trợ kiến trúc. Bằng chứng gắn kết và tự chủ mỏng, nhạy với tiêu chí chọn đoạn; chưa đủ kiểm tra các quan hệ và vòng phản hồi của Assal. Đây là kết quả đánh giá khả năng áp dụng trên dữ liệu thứ cấp."
+  },
+  "scope": "Completed calculation for the declared selected-excerpt applicability analysis. It is not full reproduction of Grounded Theory, exhaustive recoding, independent validation or completion of every teacher requirement.",
+  "repeats": {
+    "runs": 3,
+    "all_identical": true,
+    "sha256": [
+      "6fab0a097d68c0df61e36ab2369bc8922701d8310d3f8e495b48ef50692ebaf0",
+      "6fab0a097d68c0df61e36ab2369bc8922701d8310d3f8e495b48ef50692ebaf0",
+      "6fab0a097d68c0df61e36ab2369bc8922701d8310d3f8e495b48ef50692ebaf0"
+    ],
+    "interpretation": "Same fixed evidence and rules, three repeated computations; no new samples, ratings or independent experiments."
+  },
+  "inputs": {
+    "framework_sha256": "893464956a92ea0ea1815fc31e5ca208c9929b9b8729ef8f2c294a396c05d458",
+    "review_sha256": "dde488ff05fc7dd6851722bc982bbce63b32d42e9da2019b345a8d6a2eda9ab1",
+    "iac_source_files_verified": 21,
+    "source_manifest": "sources/iac/manifest.json"
+  },
+  "search_followup": {
+    "checked_on": "2026-12-15",
+    "base_paper": "10.1093/cybsec/tyaf005",
+    "method": "Targeted follow-up of security motivation, SDT and developer studies, including references from Chen et al. 2025. Not an exhaustive systematic review or a claim that no other public data exist.",
+    "queries": [
+      "Autonomous Motivation in Organizational Security Behavior data supplement",
+      "cybersecurity competence relatedness dataset",
+      "Think secure from the beginning survey supplementary",
+      "information security self determination data availability",
+      "BYOA and Security Examining Perspective-Taking and Self-Determination data supplemental"
+    ],
+    "records": [
+      {
+        "title": "Beyond Deterrence: A Systematic Review of the Role of Autonomous Motivation in Organizational Security Behavior Studies",
+        "doi": "10.1145/3706598.3713122",
+        "url": "https://acris.aalto.fi/ws/portalfiles/portal/183149669/Beyond_Deterrence_-_A_Systematic_Review_of_the_Role_of_Autonomous_Motivation_in_Organizational_Security_Behavior_Studies.pdf",
+        "location": "sections 3.5–3.6, 4.1.3, references",
+        "finding_vi": "Bài tổng quan 45 nghiên cứu giúp tìm thang đo và các nghiên cứu gần nhu cầu tâm lý. Tài liệu trích xuất của tổng quan có đơn vị là bài nghiên cứu, không phải ma trận câu trả lời từng người.",
+        "raw_responses_obtained": false,
+        "decision": "literature_search_aid_not_new_participant_dataset"
+      },
+      {
+        "title": "Think secure from the beginning: A Survey with Software Developers",
+        "doi": "10.1145/3290605.3300519",
+        "url": "https://chorus.scs.carleton.ca/wp-content/papercite-data/pdf/assal2019developersurvey-chi.pdf",
+        "location": "methodology and full-text availability search",
+        "finding_vi": "Khảo sát 123 người phù hợp chủ đề động lực và hỗ trợ bảo mật. Trong phần tài liệu đã kiểm tra chưa tìm được đường dẫn dữ liệu từng phản hồi. Không tạo phản hồi từ bảng tổng hợp.",
+        "raw_responses_obtained": false,
+        "decision": "published_findings_only_no_raw_dataset_found"
+      },
+      {
+        "title": "Understanding extra-role security behaviors: An integration of self-determination theory and construal level theory",
+        "doi": "10.1016/j.cose.2023.103386",
+        "url": "https://orbilu.uni.lu/bitstream/10993/55684/1/Frank2023.pdf",
+        "location": "Data availability, PDF p.13",
+        "finding_vi": "Tác giả ghi dữ liệu được cung cấp khi có yêu cầu. Bảng hỏi phỏng vấn công khai không thay cho tập câu trả lời.",
+        "raw_responses_obtained": false,
+        "decision": "request_only"
+      },
+      {
+        "title": "Shadow information security practices in organizations: The role of information security transparency, overload, and psychological empowerment",
+        "doi": "10.1016/j.cose.2025.104538",
+        "url": "https://nikthompson.com/PDF/DangPham-Thompson-Ahmad-Maynard-2025.pdf",
+        "location": "Data availability",
+        "finding_vi": "Tác giả ghi không có quyền chia sẻ dữ liệu. Các chiều trao quyền không tự tương đương toàn bộ ba nhu cầu và nội tâm hóa bảo mật của Assal.",
+        "raw_responses_obtained": false,
+        "decision": "not_permitted_to_share"
+      },
+      {
+        "title": "BYOA and Security: Examining Perspective-Taking and Self-Determination",
+        "doi": "10.1080/08874417.2023.2286551",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/08874417.2023.2286551",
+        "location": "publisher abstract and article page",
+        "finding_vi": "Khảo sát 154 mẫu, mô hình PLS-SEM về MFA tự nguyện. Trang đã đọc chưa cung cấp tệp phản hồi tải được. Không coi tóm tắt mô hình là raw data.",
+        "raw_responses_obtained": false,
+        "decision": "related_study_no_public_response_file_verified"
+      },
+      {
+        "title": "A four-wave longitudinal study on attitudes toward the use of AI in different domains",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2772503025000350",
+        "location": "abstract and Data availability",
+        "finding_vi": "Có nhu cầu tâm lý về công nghệ và thái độ dùng AI ở nhiều lĩnh vực. Thái độ dùng AI trong an ninh thông tin không tương đương tự nguyện thực hành bảo mật khi viết mã; không dùng để lấp bộ thứ ba.",
+        "raw_responses_obtained": false,
+        "decision": "outcome_mismatch"
+      }
+    ],
+    "additional_full_assal_compatible_raw_datasets_verified": 0,
+    "authors_contacted": false,
+    "conclusion_vi": "Lần tìm bổ sung chưa mang lại bộ phản hồi mới đo trọn phạm vi Assal. Ba corpus bảo mật đã có vẫn dùng được cho một phân tích khả năng áp dụng có giới hạn; không biến giới hạn đó thành kết quả xác nhận toàn mô hình."
+  }
+}

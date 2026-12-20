@@ -1,0 +1,86 @@
+﻿BẢNG ÁNH XẠ CỘT DỮ LIỆU OSF CHO ĐỀ TÀI PHÂN TÍCH THỰC HÀNH BẢO MẬT
+Ngày kiểm tra: 14/12/2026. Nguồn: https://osf.io/tfxp9/ . Bài đi kèm: DOI 10.1109/ICSE-SEIP66354.2025.00054.
+File nguồn: DSQ_For_Analysis.xlsx. SHA-256: F140CB8B56CA599742B79D4C084FBF5F903311599BDE146FBB80F3101D4E7C85
+Bản gốc giữ nguyên. Tập phân tích: 1100 -> 1048 -> 993 -> 962 -> 863 theo từng bước lọc của tác giả. Không có ID trùng.
+12 câu văn hóa có đủ câu trả lời đúng thang mã hóa ở 539 người. Không được mặc định mọi phép phân tích có n=863.
+CA score = tổng 12 hoạt động được trả lời True, từ 0 đến 12. Cách gốc coi các trả lời còn lại là 0. Điểm không phải % an toàn hay số lỗ hổng.
+Cột Trống/NA là ô trống hoặc chuỗi NA. Cột Ngoài thang là câu không trống nhưng không mã hóa được theo các mức tác giả: không biết, không áp dụng, văn bản tự do... Các nhóm này vẫn cần giữ trạng thái riêng.
+Vai trò dưới đây là đề xuất cho đề tài, không phải nhãn do tác giả cung cấp. Thang thứ bậc không tự động có khoảng cách số bằng nhau.
+Chưa tìm thấy PDF đầy đủ bảng hỏi trong 10 tệp của node OSF này. Ý nghĩa 12 câu văn hóa được đối chiếu Table VI của bài; mã hóa theo các tệp R. Chưa tự chấm ba câu kiến thức.
+
+Excel	Tên cột	Ý nghĩa	Vai trò đề xuất	Trống/NA trên 863	Ngoài thang số của tác giả	Mã hóa và lưu ý
+A	ID	Mã phản hồi	Quản lý	0	Không áp dụng	Đối chiếu, chống trùng; không làm đầu vào mô hình.
+B	Erased_StartTime	Thời gian bắt đầu đã xóa	Loại	863	Không áp dụng	Không khôi phục hoặc dùng dự đoán.
+C	Erased_EndTime	Thời gian kết thúc đã xóa	Loại	863	Không áp dụng	Không có dữ liệu thời gian để phân tích.
+D	Email	Trường email đã thay bằng giá trị chung	Loại	0	Không áp dụng	Không có giá trị phân tích.
+E	Name	Trường tên trống	Loại	863	Không áp dụng	Không dùng phân tích.
+F	Acceptance_1	Đồng ý tham gia khảo sát	Sàng lọc	0	Không áp dụng	Giữ cho quản lý sự đồng ý, không làm predictor.
+G	WritesComputerCode_2	Có thường xuyên viết code	Sàng lọc	0	Không áp dụng	Theo tác giả, chỉ giữ Yes.
+H	Parameter_3	Câu hỏi sàng lọc kiến thức lập trình	Sàng lọc	0	Không áp dụng	Giữ s_in hoặc String s_in; không đưa làm predictor sau sàng lọc.
+I	ReturnValue_4	Câu hỏi sàng lọc kết quả chương trình	Sàng lọc	0	Không áp dụng	Giữ muspi merol; không đưa làm predictor sau sàng lọc.
+J	AgeRange_5	Nhóm tuổi	Mô tả	0	Không áp dụng	Thống kê mẫu; không ưu tiên dự đoán hay xếp hạng cá nhân.
+K	Gender_6	Giới tính tự khai	Mô tả	1	Không áp dụng	Giữ Prefer not to say thành lựa chọn riêng; không dùng chấm điểm bảo mật.
+L	ProgExperience_7	Nhóm số năm kinh nghiệm lập trình	Ưu tiên: biến nền	0	Không áp dụng	Biến thứ bậc; không coi >20 là đúng 20 năm.
+M	Country_8	Quốc gia	Mô tả	17	Không áp dụng	Không suy rộng thành so sánh năng lực giữa quốc gia với mẫu nhỏ.
+N	CodingLangs_9	Ngôn ngữ lập trình	Mở rộng	0	Không áp dụng	Nhiều lựa chọn; cần mã hóa nhiều nhãn, không sắp thứ tự.
+O	OtherTech_10	Công nghệ khác	Mở rộng	11	Không áp dụng	Nhiều lựa chọn và văn bản tự do; chuẩn hóa trước.
+P	SecImportantAspects_11	Câu hỏi về các khía cạnh bảo mật quan trọng	Kiến thức: cần bảng hỏi	0	Không áp dụng	Chưa tự đặt đáp án hay tính điểm khi chưa có bản câu hỏi và khóa chấm.
+Q	SecurityDevKnowledge_12	Kiến thức bảo mật tự đánh giá	Ưu tiên: biến giải thích	0	0	Thang 1-5 theo mã tác giả; không phải điểm kiểm tra kỹ năng.
+R	SecurityDevInterest_13	Mức quan tâm đến bảo mật	Ưu tiên: biến giải thích	1	0	Thang 1-5; không phải thang động lực tự quyết hoàn chỉnh.
+S	Attention1_14	Kiểm tra chú ý thứ nhất	Sàng lọc	0	Không áp dụng	Theo mã tác giả và ngoại lệ ID 810; không predictor.
+T	SecurityDevEnjoy_15	Mức thích thú khi lập trình bảo mật	Ưu tiên: biến giải thích	0	49	Thang 1-5; chuẩn hóa hai cách viết; 49 trả lời ngoài thang giữ riêng.
+U	PersonalBreach_16	Trải nghiệm sự cố liên quan cá nhân/công việc	Mở rộng	0	Không áp dụng	Tự khai; cần đối chiếu câu hỏi trước diễn giải nhân quả.
+V	PersonalBreachEffect_17	Thay đổi sau trải nghiệm sự cố	Có điều kiện	603	Không áp dụng	603 ô trống chủ yếu là bỏ qua theo nhánh; không điền thành No.
+W	OWASP_18	Mức nhận biết OWASP	Mở rộng	0	Không áp dụng	Có trả lời tự do; dùng biến phân loại, không tự coi là kỹ năng.
+X	AloneOrTeam_19	Làm một mình hoặc quy mô nhóm	Ưu tiên: biến nền	0	0	Thang thứ bậc 0-4 theo mã tác giả.
+Y	OrgSize_20	Quy mô tổ chức	Ưu tiên: biến nền	0	0	Theo mã tác giả; loại 1, Not applicable, NA để có mẫu 863.
+Z	OrgNumDevs_21	Số lập trình viên trong tổ chức	Biến nền bổ sung	0	2	Thang nhóm 0-5; hai Not applicable ngoài thang.
+AA	DevMethods_22	Phương pháp phát triển phần mềm	Mở rộng	3	Không áp dụng	Nhiều lựa chọn; không mã hóa như số thứ tự.
+AB	SecureCodeSupport_23	Mức được hỗ trợ để viết code an toàn	Ưu tiên: hỗ trợ	0	27	Thang 0-4; 27 Not applicable ngoài thang.
+AC	RaiseSecConcerns_24	Khả năng sẽ nêu mối lo bảo mật với người khác	Ưu tiên: trao đổi	0	0	Thang 0-4; ý định tự khai, không phải hành vi quan sát.
+AD	WhoToTell_25	Người/kênh sẽ báo mối lo bảo mật	Mở rộng	0	Không áp dụng	Nhiều lựa chọn/văn bản; không chấm điểm tùy ý.
+AE	SecToolsYesNo_26	Công cụ bảo mật có sẵn trong môi trường làm việc	Ưu tiên: điều kiện	0	170	No=0 Yes=1; 170 không biết/không áp dụng ngoài thang; không đo mức sử dụng.
+AF	SecToolsList_27	Danh sách công cụ trong môi trường	Mở rộng	369	Không áp dụng	Nhánh có điều kiện và nhiều lựa chọn; 369 trống không tự là lỗi dữ liệu.
+AG	FreeToolUse_28	Khả năng tự dùng công cụ miễn phí mà không xin phép	Bổ sung: trao quyền	1	0	Thang 0-4; không mặc định tự dùng là hành vi tốt hơn về tuân thủ.
+AH	FreeToolAsk_29	Khả năng sẽ xin phép dùng công cụ miễn phí	Bổ sung: trao quyền	1	59	Thang 0-4; tách Not applicable.
+AI	FreeToolPermission_30	Khả năng được chấp thuận dùng công cụ nếu xin phép	Ưu tiên: trao quyền	2	46	Thang 0-4; đây là kỳ vọng được chấp thuận.
+AJ	PaidToolPermission_31	Khả năng được cấp kinh phí cho công cụ trả phí	Ưu tiên: nguồn lực	1	19	Thang 0-4; đây là kỳ vọng, không phải số tiền thực tế.
+AK	MaxTimeToFix_32	Khoảng thời gian được dành để sửa vấn đề	Mở rộng	3	133	Thang thứ bậc 0-8; nhiều trả lời tự do ngoài thang; cần đúng ngữ cảnh câu hỏi.
+AL	SecCultureClaim_33	Đã nghe tuyên bố có văn hóa bảo mật	Bổ sung: văn hóa	3	58	No=0 Yes=1; không đồng nhất với văn hóa thực tế.
+AM	SecCultureReality_34	Mức đồng ý môi trường có văn hóa bảo mật	Ưu tiên: văn hóa	4	5	Thang 0-4; giữ ngoài thang và thiếu riêng.
+AN	TeamPrioritisesSec_35	Mức nhóm ưu tiên bảo mật	Ưu tiên: văn hóa	2	16	Thang 0-4.
+AO	TeamTalksSec_36	Tần suất nhắc bảo mật trong trao đổi nhóm	Ưu tiên: giao tiếp	0	38	Thang 0-6; không coi chênh lệch giữa các mức là số ngày bằng nhau.
+AP	TeamSecBreach_37	Sự cố bảo mật của nhóm	Mở rộng	0	Không áp dụng	Yes, No, không biết và không áp dụng phải tách riêng.
+AQ	TeamBreachEffect_38	Thay đổi ưu tiên của nhóm sau sự cố	Có điều kiện	605	Không áp dụng	605 trống do nhánh và thiếu; cần kiểm tra điều kiện từng dòng.
+AR	SecurityMarketed_39	Sản phẩm được giới thiệu với yếu tố bảo mật	Mở rộng	1	Không áp dụng	Không phải đo an toàn thực tế; có trả lời tự do.
+AS	SecPrivTraining_40	Có đào tạo bảo mật/quyền riêng tư	Ưu tiên: đào tạo	0	40	No=0 Yes=1; 40 Not applicable ngoài thang; không đo hiệu quả đào tạo.
+AT	TrainingDetails_41	Chi tiết đào tạo	Có điều kiện	563	Không áp dụng	563 trống; văn bản tự do, không điền 0.
+AU	SecCodingStandards_42	Tiêu chuẩn/hướng dẫn được áp dụng	Mở rộng	269	Không áp dụng	269 trống; nhiều lựa chọn/văn bản; mã hóa có kiểm tra.
+AV	SecTimePerWeek_43	Thời gian dành cho bảo mật mỗi tuần	Ưu tiên: điều kiện	1	68	Thang 0-6; không quy thành giờ chính xác; tránh gọi là kỹ năng.
+AW	ComplianceReqs_44	Yêu cầu tuân thủ	Có điều kiện	642	Không áp dụng	642 trống; đối chiếu nhánh bảng hỏi, không mặc định không có yêu cầu.
+AX	SecLegalObligations_45	Nghĩa vụ pháp lý liên quan bảo mật	Có điều kiện	727	Không áp dụng	727 trống; không dùng ngay cho mô hình chính.
+AY	SecureCodingPolicy_46	Có chính sách lập trình an toàn	Bổ sung: chính sách	1	229	No=0 Yes=1; giữ không chắc/không áp dụng/văn bản riêng.
+AZ	SACodeReview_47	Phân tích tĩnh/rà soát mã	Đầu ra CA	2	Không áp dụng	True=1, còn lại=0 theo tác giả; giữ trạng thái gốc để phân tích độ nhạy.
+BA	ComplianceAsReqs_48	Đưa tuân thủ thành yêu cầu	Đầu ra CA	3	Không áp dụng	Không dùng làm đầu vào khi CA score là đầu ra.
+BB	QAAdversarial_49	QA có góc nhìn đối kháng	Đầu ra CA	1	Không áp dụng	Không biết/không áp dụng không đồng nghĩa xác nhận không thực hiện.
+BC	QASecFeatures_50	Kiểm thử tính năng bảo mật	Đầu ra CA	4	Không áp dụng	Theo cách tính CA của tác giả.
+BD	InternalPenTest_51	Kiểm thử xâm nhập nội bộ	Đầu ra CA	3	Không áp dụng	Theo cách tính CA của tác giả.
+BE	EmergencyResponse_52	Ứng phó khẩn cấp	Đầu ra CA	2	Không áp dụng	Theo cách tính CA của tác giả.
+BF	DefectsTracked_53	Theo dõi lỗi	Đầu ra CA	3	Không áp dụng	Theo cách tính CA của tác giả.
+BG	OpsBugsFedBack_54	Phản hồi lỗi từ vận hành về phát triển	Đầu ra CA	4	Không áp dụng	Theo cách tính CA của tác giả.
+BH	PenTestAsDefects_55	Ghi nhận phát hiện pentest như lỗi cần xử lý	Đầu ra CA	4	Không áp dụng	Theo cách tính CA của tác giả.
+BI	NWSecurityBasics_56	Các biện pháp bảo mật mạng cơ bản	Đầu ra CA	4	Không áp dụng	Theo cách tính CA của tác giả; không đại diện toàn bộ kỹ năng cá nhân.
+BJ	SecurityReview_57	Rà soát bảo mật	Đầu ra CA	2	Không áp dụng	Theo cách tính CA của tác giả.
+BK	Attention2_58	Kiểm tra chú ý thứ hai	Sàng lọc	0	Không áp dụng	Theo mã tác giả và ngoại lệ ID 810; không predictor.
+BL	ExternalPenTest_59	Kiểm thử xâm nhập bên ngoài	Đầu ra CA	3	Không áp dụng	Theo cách tính CA của tác giả.
+BM	Car_61	Câu trắc nghiệm nhận diện loại vấn đề bảo mật	Kiến thức: cần bảng hỏi	1	Không áp dụng	Phân bố có SQL injection; chưa tự chấm đúng/sai khi chưa có đầy đủ câu hỏi và khóa chấm.
+BN	BufferOverflow_62	Câu trắc nghiệm về tràn bộ đệm/ngôn ngữ	Kiến thức: cần bảng hỏi	0	Không áp dụng	Phân bố có C++; cần đúng nguyên văn câu hỏi và khóa chấm trước khi tính điểm.
+
+ĐỀ XUẤT PHÂN TÍCH ĐẦU TIÊN
+Câu hỏi: Kiến thức tự đánh giá và hỗ trợ/văn hóa trong tổ chức liên hệ thế nào với số hoạt động bảo mật được người trả lời xác nhận?
+Đầu ra: CA score theo bài gốc; đồng thời công bố số trả lời không biết/không áp dụng. Không dùng 12 cột tạo điểm làm đầu vào dự đoán chính điểm đó.
+Biến ưu tiên: SecurityDevKnowledge_12, SecurityDevInterest_13, SecurityDevEnjoy_15, SecureCodeSupport_23, TeamPrioritisesSec_35, TeamTalksSec_36, SecPrivTraining_40. Biến nền: ProgExperience_7, OrgSize_20, AloneOrTeam_19.
+Khởi đầu bằng mô tả và tương quan thứ bậc với n thực tế theo từng cặp. Phân tích đào tạo chỉ là liên hệ, không chứng minh hiệu quả đào tạo. Chưa có mô hình, kiểm định nhân quả hoặc bộ kiểm thử độc lập nào được chạy trong bước lập bảng này.
+Nếu xây mô hình dự đoán: chia train/test trước mọi bước học từ dữ liệu; không dùng điểm nhân tố đã học trên toàn bộ mẫu để đánh giá ngoài mẫu. Không chia cùng một khảo sát thành ba phần rồi gọi là ba dataset độc lập.
+Không đo đầy đủ competence-relatedness-autonomy của bài Assal; không có nhãn mức độ cần bảo mật hay nhãn an toàn thực tế. Dữ liệu không thể dùng trực tiếp để xác nhận mô hình Assal hoặc phát hiện lỗ hổng phần mềm.
+Nguồn đối chiếu: shared_LoadFilterAndFixDataOrgsOnlyICSE2025.R; shared_AddNumericsForOrdinalAnswersICSE2025.R; shared_DoBSIMMCAScoreNumbersICSE2025.R; Fig_7_FactorAnalysis_ICSE2025.R, từ node OSF công khai.

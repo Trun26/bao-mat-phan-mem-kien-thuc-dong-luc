@@ -1,0 +1,11 @@
+AnswerOption,Count,Percentage
+Authentication,115,17.94%
+Permissions,105,16.38%
+Secure storage of information,93,14.51%
+Data encryption,86,13.42%
+Secure communications,71,11.08%
+Biometric Authentication,64,9.98%
+App hardening/obfuscation,54,8.42%
+Two-factor authentication,45,7.02%
+Other,8,1.25%
+Total,641,100.00%

@@ -1,0 +1,82 @@
+[
+  {
+    "doi": "10.1145/3290605.3300519",
+    "title": "<i>'Think secure from the beginning'</i>",
+    "venue": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
+    "year": 2019,
+    "first_author": "Assal",
+    "url": "https://doi.org/10.1145/3290605.3300519"
+  },
+  {
+    "doi": "10.1145/3313831.3376754",
+    "title": "Building and Validating a Scale for Secure Software Development Self-Efficacy",
+    "venue": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+    "year": 2020,
+    "first_author": "Votipka",
+    "url": "https://doi.org/10.1145/3313831.3376754"
+  },
+  {
+    "doi": "10.1109/icse48619.2023.00140",
+    "title": "Measuring Secure Coding Practice and Culture: A Finger Pointing at the Moon is not the Moon",
+    "venue": "2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE)",
+    "year": 2023,
+    "first_author": "Ryan",
+    "url": "https://doi.org/10.1109/icse48619.2023.00140"
+  },
+  {
+    "doi": "10.1109/icse-seip66354.2025.00054",
+    "title": "“Immediateshortterm3mthsafterthatlol”: Developer Secure-Coding Sentiment, Practice and Culture in Organisations",
+    "venue": "2025 IEEE/ACM 47th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+    "year": 2025,
+    "first_author": "Ryan",
+    "url": "https://doi.org/10.1109/icse-seip66354.2025.00054"
+  },
+  {
+    "doi": "10.1109/trustcom50675.2020.00055",
+    "title": "Awareness of Secure Coding Guidelines in the Industry - A First Data Analysis",
+    "venue": "2020 IEEE 19th International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",
+    "year": 2020,
+    "first_author": "Espinha Gasiba",
+    "url": "https://doi.org/10.1109/trustcom50675.2020.00055"
+  },
+  {
+    "doi": "10.1109/icse-seet52601.2021.00034",
+    "title": "Is Secure Coding Education in the Industry Needed? An Investigation Through a Large Scale Survey",
+    "venue": "2021 IEEE/ACM 43rd International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)",
+    "year": 2021,
+    "first_author": "Espinha Gasiba",
+    "url": "https://doi.org/10.1109/icse-seet52601.2021.00034"
+  },
+  {
+    "doi": "10.1109/tse.2023.3235684",
+    "title": "DASP: A Framework for Driving the Adoption of Software Security Practices",
+    "venue": "IEEE Transactions on Software Engineering",
+    "year": 2023,
+    "first_author": "Larios-Vargas",
+    "url": "https://doi.org/10.1109/tse.2023.3235684"
+  },
+  {
+    "doi": "10.1145/2786805.2786816",
+    "title": "Quantifying developers' adoption of security tools",
+    "venue": "Proceedings of the 2015 10th Joint Meeting on Foundations of Software Engineering",
+    "year": 2015,
+    "first_author": "Witschey",
+    "url": "https://doi.org/10.1145/2786805.2786816"
+  },
+  {
+    "doi": "10.1038/s41598-025-27024-7",
+    "title": "Factors influencing the adoption of secure software engineering practices in pre-adoption and post-adoption phases",
+    "venue": "Scientific Reports",
+    "year": 2025,
+    "first_author": "Mihelič",
+    "url": "https://doi.org/10.1038/s41598-025-27024-7"
+  },
+  {
+    "doi": "10.1186/s42400-020-00064-4",
+    "title": "Sifu - a cybersecurity awareness platform with challenge assessment and intelligent coach",
+    "venue": "Cybersecurity",
+    "year": 2020,
+    "first_author": "Espinha Gasiba",
+    "url": "https://doi.org/10.1186/s42400-020-00064-4"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "doi": "10.1109/icse-seet52601.2021.00034",
+  "title": "Is Secure Coding Education in the Industry Needed? An Investigation Through a Large Scale Survey",
+  "subtitle": null,
+  "publisher": "IEEE",
+  "venue": "2021 IEEE/ACM 43rd International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)",
+  "type": "proceedings-article",
+  "authors": [
+    {
+      "given": "Tiago",
+      "family": "Espinha Gasiba"
+    },
+    {
+      "given": "Ulrike",
+      "family": "Lechner"
+    },
+    {
+      "given": "Maria",
+      "family": "Pinto-Albuquerque"
+    },
+    {
+      "given": "Daniel",
+      "family": "Méndez"
+    }
+  ],
+  "published": [
+    [
+      2021,
+      5
+    ]
+  ],
+  "url": "https://doi.org/10.1109/icse-seet52601.2021.00034"
+}

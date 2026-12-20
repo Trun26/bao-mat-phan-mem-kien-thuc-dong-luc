@@ -1,0 +1,13 @@
+{
+  "checked_on": "2026-12-14",
+  "doi": "10.1093/cybsec/tyaf005",
+  "data_path": "data/assal/published_tables.json",
+  "sha256": "dc3fe4462864697cc0334aac04fe6f53fea43e503307ff87030406e8c47d9697",
+  "source_pdf_sha256": "053af85cfecd6cd70221d3c1a14c7df93cf096dea961be2a71a943025d1453fd",
+  "table2_image_reviewed": true,
+  "tablec1_pages": [
+    18,
+    19
+  ],
+  "verification_level": "Assistant transcription with source anchors and visual review; not author-provided raw interviews."
+}

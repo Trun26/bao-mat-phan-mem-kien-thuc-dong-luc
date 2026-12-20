@@ -1,0 +1,171 @@
+{
+  "id": "ASSAL_FULL_CORPUS_DEDUCTIVE_V2",
+  "doi": "10.1093/cybsec/tyaf005",
+  "figure": 5,
+  "name": "Khung tiếp nhận bảo mật · đối chiếu định tính thứ cấp",
+  "attribution": "Ba thành phần/quan hệ khái niệm của Assal. Bộ mã và chỉ báo v2 là đặc tả phân tích do trợ lý hỗ trợ xây dựng, không phải mã, trọng số hoặc nhãn chuẩn của tác giả.",
+  "method": "Full screening of every page/cell in the explicitly included corpus, single assistant coding, deductive framework mapping, conservative scope sensitivity and participant-deletion analysis. No fitted psychological scores, keyword classification or machine-learning accuracy.",
+  "components": [
+    {
+      "id": "competence",
+      "label_vi": "Cảm nhận năng lực",
+      "support_codes": [
+        "COMPETENCE_POSITIVE"
+      ],
+      "barrier_codes": [
+        "COMPETENCE_GAP"
+      ]
+    },
+    {
+      "id": "relatedness",
+      "label_vi": "Sự gắn kết",
+      "support_codes": [
+        "RELATEDNESS_SUPPORT",
+        "RELATEDNESS_SHARED_GOAL"
+      ],
+      "barrier_codes": [
+        "RELATEDNESS_BARRIER"
+      ]
+    },
+    {
+      "id": "autonomy",
+      "label_vi": "Tính tự chủ",
+      "support_codes": [
+        "AUTONOMY_VALUE",
+        "AUTONOMY_SELF_INITIATED"
+      ],
+      "barrier_codes": []
+    }
+  ],
+  "codebook": [
+    {
+      "id": "COMPETENCE_POSITIVE",
+      "meaning_vi": "Tự thuật hiểu thêm, tự tin hoặc biết thực hiện một nhiệm vụ bảo mật cụ thể.",
+      "rule_vi": "Không là điểm thang nhu cầu, kỹ năng đo khách quan hoặc xác nhận giải pháp đúng. Task ease/ability proxies được tách và loại trong phạm vi chặt."
+    },
+    {
+      "id": "COMPETENCE_GAP",
+      "meaning_vi": "Tự thuật thiếu hiểu biết hoặc sự tự tin trong nhiệm vụ bảo mật được nói đến.",
+      "rule_vi": "Không quy thành năng lực toàn diện thấp, không dùng chưa biết quy trình ngoài vai trò hoặc chỉ chưa quen thuật ngữ."
+    },
+    {
+      "id": "RELATEDNESS_SUPPORT",
+      "meaning_vi": "Có hỗ trợ hoặc trao đổi hữu ích giữa người với người trong nhiệm vụ bảo mật.",
+      "rule_vi": "Hỗ trợ công việc là bằng chứng cơ chế, chưa phải đo cảm giác thuộc về. Giữ riêng hỗ trợ kiến trúc hoặc đề xuất chưa diễn ra."
+    },
+    {
+      "id": "RELATEDNESS_BARRIER",
+      "meaning_vi": "Mô tả rào cản cụ thể khi xin hỗ trợ, góp ý hoặc cần người cùng review bảo mật.",
+      "rule_vi": "Không suy ra mọi người không có cảm giác thuộc về hoặc động lực chắc chắn giảm."
+    },
+    {
+      "id": "RELATEDNESS_SHARED_GOAL",
+      "meaning_vi": "Nêu bảo mật là mục tiêu/trách nhiệm chung của nhóm và gắn với hoạt động nhóm.",
+      "rule_vi": "Không gán chỉ vì làm cùng công ty, có maillist hoặc có người phụ trách."
+    },
+    {
+      "id": "AUTONOMY_VALUE",
+      "meaning_vi": "Nêu lý do bản thân/nhóm coi bảo mật đáng thực hiện: bảo vệ người dùng, trách nhiệm nghề nghiệp hoặc sự thích thú.",
+      "rule_vi": "Không đồng nhất chỉ có hành vi cập nhật, thích UI/công cụ, mức hài lòng, hoặc tuân thủ ép buộc với tự chủ. Không khẳng định loại điều chỉnh SDT bằng một trích đoạn."
+    },
+    {
+      "id": "AUTONOMY_SELF_INITIATED",
+      "meaning_vi": "Mô tả tự nhận/chọn hoạt động bảo mật hoặc chủ động học với lý do tự nguyện được nói rõ.",
+      "rule_vi": "Không gán chỉ vì từ proactive, có một nhiệm vụ được phân hoặc chưa rõ ai quyết định."
+    },
+    {
+      "id": "LEARNING_KNOWLEDGE",
+      "meaning_vi": "Tìm hiểu thông tin bảo mật qua tài liệu, tin tức, trải nghiệm hoặc nguồn tra cứu.",
+      "rule_vi": "Học/tìm hiểu chưa đồng nghĩa đã tăng năng lực hay tự chủ."
+    },
+    {
+      "id": "LEARNING_COLLAB",
+      "meaning_vi": "Có hoặc đề xuất trao đổi, hướng dẫn, chia sẻ trong xử lý bảo mật.",
+      "rule_vi": "Các tương tác kiến trúc chung được ghi indirect_context; không tự tính thành gắn kết bảo mật trực tiếp."
+    },
+    {
+      "id": "LEARNING_FORMAL",
+      "meaning_vi": "Có hoặc đề xuất khóa học, thi chứng chỉ, bootcamp hay đào tạo có tổ chức.",
+      "rule_vi": "Phân biệt công ty có đào tạo, người đã học và ý định học; không suy ra hiệu quả."
+    },
+    {
+      "id": "EXTERNAL_PRESSURE",
+      "meaning_vi": "Nêu yêu cầu, sức ép hoặc động cơ từ chính sách, tuyển dụng, khách hàng, tuân thủ hoặc hậu quả bên ngoài.",
+      "rule_vi": "Không tự kết luận thiếu autonomy: động lực bên ngoài và lý do cá nhân có thể đồng thời tồn tại."
+    },
+    {
+      "id": "CONTEXT_CONSTRAINT",
+      "meaning_vi": "Rào cản công việc: thời gian, nhân lực, tương thích, quyền truy cập, quy tắc/công cụ chưa phù hợp.",
+      "rule_vi": "Không đổi các điều kiện tổ chức thành thiếu kỹ năng hoặc động lực của cá nhân."
+    },
+    {
+      "id": "SECURITY_FAMILIARITY",
+      "meaning_vi": "Tự nhận quen khái niệm hoặc biết một loại rủi ro bảo mật.",
+      "rule_vi": "Ngữ cảnh, không tự tính thành năng lực tâm lý được đáp ứng."
+    },
+    {
+      "id": "SECURITY_UNFAMILIARITY",
+      "meaning_vi": "Tự nhận chưa quen khái niệm, chưa nghĩ tới hoặc mới nghe về loại rủi ro.",
+      "rule_vi": "Ngữ cảnh, không tự tính thành mọi kỹ năng thiếu."
+    },
+    {
+      "id": "SOCIAL_TRUST",
+      "meaning_vi": "Niềm tin vào package/người duy trì dựa trên quan hệ hoặc danh tiếng.",
+      "rule_vi": "Không tự chuyển thành self-efficacy hoặc relatedness được đáp ứng."
+    },
+    {
+      "id": "THREAT_PERCEPTION_LOW",
+      "meaning_vi": "Người nói cho rằng nguy cơ tấn công thấp.",
+      "rule_vi": "Giữ như quan điểm được kể, không coi chưa thấy tấn công là hệ thống an toàn."
+    },
+    {
+      "id": "LOW_PROJECT_COMMITMENT",
+      "meaning_vi": "Người nói nêu không còn quan tâm một dự án và bỏ cảnh báo.",
+      "rule_vi": "Không khái quát thành mất động lực mọi hoạt động hoặc một điểm autonomy thấp."
+    },
+    {
+      "id": "NARRATIVE_C_TO_A",
+      "meaning_vi": "Lời kể hiểu thêm rủi ro rồi coi việc bảo vệ là cần thiết/đổi ưu tiên.",
+      "rule_vi": "Chỉ là chuỗi cơ chế tương thích được diễn giải; không có hệ số tác động hay đối chứng."
+    },
+    {
+      "id": "NARRATIVE_R_TO_A",
+      "meaning_vi": "Lời kể nhận hỗ trợ/cảm thấy thuộc nhóm rồi tăng lý do tự nguyện coi trọng bảo mật.",
+      "rule_vi": "Không gán chỉ từ đồng xuất hiện của giao tiếp và một hành động bảo mật. Có thể không tìm được bằng chứng trong lần mã hóa."
+    },
+    {
+      "id": "NARRATIVE_A_TO_C",
+      "meaning_vi": "Lời kể lý do cá nhân coi trọng bảo mật dẫn tới tìm hiểu/luyện tập thêm.",
+      "rule_vi": "Chưa xác nhận năng lực thực sự tăng sau đó; chưa hoàn tất vòng phản hồi."
+    },
+    {
+      "id": "NARRATIVE_A_TO_R",
+      "meaning_vi": "Lời kể giá trị cá nhân dẫn tới hợp tác/đóng góp cùng người khác về bảo mật.",
+      "rule_vi": "Ý định/hoạt động hợp tác chưa chứng minh cảm giác thuộc về tăng; giữ riêng giả định."
+    }
+  ],
+  "proposed_links": [
+    {
+      "from": "competence",
+      "to": "autonomy",
+      "narrative_code": "NARRATIVE_C_TO_A"
+    },
+    {
+      "from": "relatedness",
+      "to": "autonomy",
+      "narrative_code": "NARRATIVE_R_TO_A"
+    },
+    {
+      "from": "autonomy",
+      "to": "competence",
+      "narrative_code": "NARRATIVE_A_TO_C"
+    },
+    {
+      "from": "autonomy",
+      "to": "relatedness",
+      "narrative_code": "NARRATIVE_A_TO_R"
+    }
+  ],
+  "missing_evidence_policy": "not_established_in_this_coding is insufficient/not coded evidence, never a measured zero need or proof that a relationship does not exist.",
+  "sensitivity": "Keep all source units and denominators. Primary scenario uses self_report only and excludes task_ease_proxy/task_ability_proxy; broad scenario retains all explicitly typed evidence. Neither provides validated latent need scores."
+}

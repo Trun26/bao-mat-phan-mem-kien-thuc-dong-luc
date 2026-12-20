@@ -1,0 +1,45 @@
+{
+  "name": "secure-coding-survey-analytics",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Phân tích dữ liệu khảo sát về thực hành bảo mật của lập trình viên",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "analyze": "node scripts/analyze.mjs",
+    "test": "node --test tests/benchmark.test.mjs tests/codereview.test.mjs tests/framework_corpora.test.mjs tests/full_corpus.test.mjs tests/gbl.test.mjs tests/iac.test.mjs tests/paper.test.mjs tests/published_tables.test.mjs tests/research_evaluation.test.mjs tests/stats.test.mjs",
+    "analyze:external": "node scripts/analyze_external.mjs",
+    "benchmark": "node scripts/benchmark_all.mjs",
+    "paper-check": "node scripts/reproduce_table7.mjs",
+    "paper": "node scripts/analyze_paper.mjs",
+    "assal-check": "node scripts/assal_extension.mjs",
+    "sdt": "node scripts/analyze_sdt.mjs && node scripts/write_sdt_report.mjs && node scripts/assal_extension.mjs",
+    "training": "node scripts/analyze_training.mjs",
+    "analyze:all": "node scripts/analyze_paper.mjs && node scripts/analyze.mjs && node scripts/analyze_external.mjs && node scripts/benchmark_all.mjs && node scripts/reproduce_table7.mjs && node scripts/write_report.mjs && npm run sdt && npm run training && npm run codereview && npm run framework && npm run gbl && npm run iac && npm run research:selected && npm run research && npm run sources:check",
+    "verify": "node scripts/verify_submission.mjs",
+    "codereview": "node scripts/analyze_codereview.mjs",
+    "framework": "node scripts/analyze_framework.mjs",
+    "sources:check": "node scripts/audit_source_eligibility.mjs",
+    "gbl": "node scripts/analyze_gbl.mjs",
+    "iac": "node scripts/analyze_iac.mjs",
+    "delivery": "node scripts/build_final_delivery.mjs",
+    "research": "node scripts/analyze_full_corpus.mjs",
+    "research:selected": "node scripts/evaluate_research.mjs",
+    "test:all": "node --test tests/*.test.mjs",
+    "verify:all": "node scripts/verify_project.mjs",
+    "inputs:local": "node scripts/import_optional_inputs.mjs"
+  },
+  "dependencies": {
+    "csv-parse": "7.0.3",
+    "read-excel-file": "9.3.26",
+    "fflate": "0.8.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Trun26/bao-mat-phan-mem-assal.git"
+  },
+  "author": "Đào Quốc Trung"
+}

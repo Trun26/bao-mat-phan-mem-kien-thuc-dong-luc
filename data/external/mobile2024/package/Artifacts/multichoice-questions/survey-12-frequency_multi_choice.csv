@@ -1,0 +1,12 @@
+AnswerOption,Count,Percentage
+Adherence to secure coding practices,55,40.15%
+"Adherence to secure coding practices,Conduct regular security audits or reviews,Test the app using penetration and other security-related testing tools",25,18.25%
+"Adherence to secure coding practices,Test the app using penetration and other security-related testing tools",21,15.33%
+"Adherence to secure coding practices,Conduct regular security audits or reviews",12,8.76%
+Test the app using penetration and other security-related testing tools,8,5.84%
+Conduct regular security audits or reviews,7,5.11%
+Other,5,3.65%
+"Conduct regular security audits or reviews,Test the app using penetration and other security-related testing tools",2,1.46%
+"Adherence to secure coding practices,Conduct regular security audits or reviews,Other",1,0.73%
+"Adherence to secure coding practices,Conduct regular security audits or reviews,Test the app using penetration and other security-related testing tools,Other",1,0.73%
+Total,137,100.00%

@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-12-15",
+  "archive": "H:\\DT039_QuocTrung_MaNguon_KetQua_20261215.zip",
+  "archive_sha256": "69866A7F823D1716F3EDB39740E0C6654CCA41C3FE5154EA5224A3DD682203A7",
+  "fresh_folder_full_pipeline_passed": true,
+  "fresh_folder_web_api_passed": true,
+  "dependencies_included": true,
+  "declared_secondary_study_completed": true,
+  "included_units": 448,
+  "evidence_records": 247,
+  "teacher_acceptance_assessed": false,
+  "causal_relationships_confirmed": 0,
+  "new_word_or_ppt_created": false
+}

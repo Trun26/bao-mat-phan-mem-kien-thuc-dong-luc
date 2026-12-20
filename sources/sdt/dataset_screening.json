@@ -1,0 +1,111 @@
+{
+  "checked_on": "2026-12-14",
+  "base_paper": "10.1093/cybsec/tyaf005",
+  "fully_eligible_downloaded": 0,
+  "sources": [
+    {
+      "id": "russo2024",
+      "paper_doi": "10.1145/3638244",
+      "dataset_url": "https://zenodo.org/records/10778925",
+      "raw_n": 192,
+      "analysis_n": 192,
+      "competence": "6 câu tâm lý chung",
+      "relatedness": "6 câu tâm lý chung",
+      "autonomy": "6 câu tâm lý chung",
+      "security_outcome": "Không",
+      "availability": "Đã tải và chấm điểm",
+      "eligibility": "Một phần; thiếu ngữ cảnh bảo mật"
+    },
+    {
+      "id": "russo2023_confirmatory",
+      "paper_doi": "10.1007/s10664-023-10293-z",
+      "dataset_url": "https://zenodo.org/records/7298506",
+      "raw_n": 300,
+      "analysis_n": 290,
+      "competence": "3 câu theo hoạt động",
+      "relatedness": "2 câu theo hoạt động",
+      "autonomy": "2 câu theo hoạt động",
+      "security_outcome": "Không",
+      "availability": "Đã tải và lọc theo mã tác giả",
+      "eligibility": "Một phần; thang đo thích nghi và thiếu ngữ cảnh bảo mật"
+    },
+    {
+      "id": "keller2026",
+      "paper_doi": "10.1016/j.cose.2026.104952",
+      "dataset_url": "https://osf.io/84xdr/",
+      "raw_n": 268,
+      "analysis_n": 228,
+      "competence": "Không có thang đo nhu cầu năng lực",
+      "relatedness": "Không có thang đo nhu cầu gắn kết",
+      "autonomy": "Đo điều chỉnh động lực; không đồng nhất với nhu cầu tự chủ",
+      "security_outcome": "Ý định tuân thủ tự khai; không phải hành vi quan sát",
+      "availability": "Đã tải; mới lọc chú ý và thời gian",
+      "eligibility": "Một phần; không đủ ba thành phần của Assal"
+    },
+    {
+      "id": "gangire2021",
+      "paper_doi": "10.1108/ICS-11-2020-0179",
+      "dataset_url": "https://ir.unisa.ac.za/handle/10500/27798",
+      "raw_n": 263,
+      "analysis_n": 0,
+      "competence": "Có trong nghiên cứu công bố",
+      "relatedness": "Có trong nghiên cứu công bố",
+      "autonomy": "Có trong nghiên cứu công bố",
+      "security_outcome": "Các câu hỏi hành vi bảo mật",
+      "availability": "Đã đọc luận văn 306 trang; chưa tìm được tệp câu trả lời từng người trong nguồn đã kiểm tra",
+      "eligibility": "Ứng viên cần xin dữ liệu; đối tượng nhân viên đại học, chưa phải lập trình viên"
+    },
+    {
+      "id": "karanassios2024",
+      "paper_doi": "10.1145/3679318.3685406",
+      "dataset_url": "https://doi.org/10.1145/3679318.3685406",
+      "raw_n": 20,
+      "analysis_n": 0,
+      "competence": "Bảng điểm SSD-SES và trích đoạn công bố",
+      "relatedness": "Không xác nhận được thang đo trực tiếp",
+      "autonomy": "WEIMS được nhắc trong phương pháp; không có đầy đủ dữ liệu từng người đã tải",
+      "security_outcome": "Phỏng vấn lập trình viên về bảo mật",
+      "availability": "Bài báo công khai; chưa lấy được transcript và dữ liệu từng câu hỏi",
+      "eligibility": "Nguồn gần đề tài; chưa đủ dữ liệu kiểm định"
+    },
+    {
+      "id": "ryan_osf",
+      "paper_doi": "10.1109/ICSE-SEIP66354.2025.00054",
+      "dataset_url": "https://osf.io/tfxp9/",
+      "raw_n": 1100,
+      "analysis_n": 863,
+      "competence": "Kiến thức tự đánh giá; không phải đầy đủ thang năng lực Assal",
+      "relatedness": "Hỗ trợ tổ chức; không đồng nhất với gắn kết",
+      "autonomy": "Không có thang đo trực tiếp",
+      "security_outcome": "Số hoạt động bảo mật CA tự khai",
+      "availability": "Có trong dự án trước",
+      "eligibility": "Phân tích bổ sung; chưa kiểm định đầy đủ mô hình Assal"
+    },
+    {
+      "id": "mobile2024",
+      "paper_doi": "10.1109/ICSME58944.2024.00081",
+      "dataset_url": "https://zenodo.org/records/13348080",
+      "raw_n": 137,
+      "analysis_n": 137,
+      "competence": "Không đủ",
+      "relatedness": "Không đủ",
+      "autonomy": "Không đủ",
+      "security_outcome": "Các biện pháp bảo mật ứng dụng di động",
+      "availability": "Có trong dự án trước",
+      "eligibility": "Không đủ bộ biến cần kiểm định Assal"
+    },
+    {
+      "id": "abertay2023",
+      "paper_doi": "10.1109/SPW54247.2022.9833858",
+      "dataset_url": "https://doi.org/10.6084/m9.figshare.24579100",
+      "raw_n": 34,
+      "analysis_n": 32,
+      "competence": "Không đủ",
+      "relatedness": "Không đủ",
+      "autonomy": "Không đủ",
+      "security_outcome": "Tần suất kiểm tra đầu vào",
+      "availability": "Có trong dự án trước",
+      "eligibility": "Không đủ bộ biến cần kiểm định Assal"
+    }
+  ]
+}

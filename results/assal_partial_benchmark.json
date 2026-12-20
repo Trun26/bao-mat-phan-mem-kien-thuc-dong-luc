@@ -1,0 +1,659 @@
+{
+  "checked_on": "2026-12-14",
+  "base_paper_doi": "10.1093/cybsec/tyaf005",
+  "type": "student_defined_partial_predictive_extension",
+  "whole_assal_model_validated": false,
+  "compatible_security_datasets_completed": 0,
+  "required_security_datasets": 3,
+  "question": "Trong từng mẫu lập trình viên, competence và relatedness có giúp dự đoán autonomy tốt hơn trung bình mẫu huấn luyện không?",
+  "cohorts": [
+    {
+      "id": "russo2024_w1",
+      "label": "Russo 2024 · đợt 1",
+      "raw_n": 192,
+      "screened_n": 192,
+      "source_doi": "10.5281/zenodo.10778925",
+      "source_sha256": "e0764d15e940cdf7d3ad4d6392395f0c5d9916610f41e66c6da956fbaaef18fe",
+      "range": [
+        1,
+        5
+      ],
+      "excluded_quality_n": 0,
+      "excluded_incomplete_n": 0,
+      "n": 192,
+      "seeds": [
+        42,
+        2026,
+        2027
+      ],
+      "folds": 5,
+      "feature_names": [
+        "competence",
+        "relatedness"
+      ],
+      "target": "autonomy",
+      "summary": [
+        {
+          "model": "mean",
+          "mae": 0.1402958963467542,
+          "rmse": 0.17259429723251843,
+          "r2": -0.01309639455058731,
+          "mae_min": 0.13958618485272892,
+          "mae_max": 0.14155034383281928
+        },
+        {
+          "model": "competence",
+          "mae": 0.11838601136679965,
+          "rmse": 0.14989567232561804,
+          "r2": 0.23579704635742324,
+          "mae_min": 0.11702366777816779,
+          "mae_max": 0.12008217195099628
+        },
+        {
+          "model": "relatedness",
+          "mae": 0.10464471396778956,
+          "rmse": 0.13588462742068383,
+          "r2": 0.37201035435985713,
+          "mae_min": 0.1038613235991182,
+          "mae_max": 0.1058923814418451
+        },
+        {
+          "model": "competence_relatedness",
+          "mae": 0.10042295738158623,
+          "rmse": 0.13335451777174767,
+          "r2": 0.39513306394821884,
+          "mae_min": 0.0990397589339763,
+          "mae_max": 0.10255783496917471
+        }
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "model": "mean",
+          "n": 192,
+          "mae": 0.13975116035471444,
+          "rmse": 0.17189794367368275,
+          "r2": -0.0049065274066157905
+        },
+        {
+          "seed": 42,
+          "model": "competence",
+          "n": 192,
+          "mae": 0.11805219437123486,
+          "rmse": 0.1494097361384832,
+          "r2": 0.24082464396138004
+        },
+        {
+          "seed": 42,
+          "model": "relatedness",
+          "n": 192,
+          "mae": 0.1038613235991182,
+          "rmse": 0.13516731209145955,
+          "r2": 0.3786623658498659
+        },
+        {
+          "seed": 42,
+          "model": "competence_relatedness",
+          "n": 192,
+          "mae": 0.0990397589339763,
+          "rmse": 0.13205020214874313,
+          "r2": 0.4069894155406669
+        },
+        {
+          "seed": 2026,
+          "model": "mean",
+          "n": 192,
+          "mae": 0.14155034383281928,
+          "rmse": 0.17395919530457496,
+          "r2": -0.029150962041023742
+        },
+        {
+          "seed": 2026,
+          "model": "competence",
+          "n": 192,
+          "mae": 0.12008217195099628,
+          "rmse": 0.15198522244127188,
+          "r2": 0.21442612681779238
+        },
+        {
+          "seed": 2026,
+          "model": "relatedness",
+          "n": 192,
+          "mae": 0.1058923814418451,
+          "rmse": 0.137413505748506,
+          "r2": 0.35784015734458885
+        },
+        {
+          "seed": 2026,
+          "model": "competence_relatedness",
+          "n": 192,
+          "mae": 0.10255783496917471,
+          "rmse": 0.13556044719125093,
+          "r2": 0.37504277973821
+        },
+        {
+          "seed": 2027,
+          "model": "mean",
+          "n": 192,
+          "mae": 0.13958618485272892,
+          "rmse": 0.17192575271929764,
+          "r2": -0.005231694204122395
+        },
+        {
+          "seed": 2027,
+          "model": "competence",
+          "n": 192,
+          "mae": 0.11702366777816779,
+          "rmse": 0.14829205839709905,
+          "r2": 0.2521403682930973
+        },
+        {
+          "seed": 2027,
+          "model": "relatedness",
+          "n": 192,
+          "mae": 0.10418043686240537,
+          "rmse": 0.13507306442208586,
+          "r2": 0.3795285398851165
+        },
+        {
+          "seed": 2027,
+          "model": "competence_relatedness",
+          "n": 192,
+          "mae": 0.09967127824160765,
+          "rmse": 0.13245290397524892,
+          "r2": 0.40336699656577957
+        }
+      ],
+      "comparisons": [
+        {
+          "model": "competence",
+          "reference": "mean",
+          "difference": -0.02190988497995458,
+          "low": -0.03198172347136136,
+          "high": -0.011454222920530178,
+          "repeats": 2000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "relatedness",
+          "reference": "mean",
+          "difference": -0.035651182378964696,
+          "low": -0.046661815081483295,
+          "high": -0.024527379083106923,
+          "repeats": 2000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "competence_relatedness",
+          "reference": "mean",
+          "difference": -0.039872938965167956,
+          "low": -0.051911616267676694,
+          "high": -0.02739486045898193,
+          "repeats": 2000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "competence_relatedness",
+          "reference": "competence",
+          "difference": -0.017963053985213338,
+          "low": -0.02646682884646857,
+          "high": -0.009191902093834388,
+          "repeats": 2000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "competence_relatedness",
+          "reference": "relatedness",
+          "difference": -0.004221756586203255,
+          "low": -0.008332352008608657,
+          "high": -0.0001924158076433901,
+          "repeats": 2000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        }
+      ],
+      "largest_errors": [
+        {
+          "seed": 2027,
+          "fold": 3,
+          "model": "competence_relatedness",
+          "actual": 0.33333333333333337,
+          "prediction": 0.7838071724217801,
+          "absolute_error": 0.45047383908844674
+        },
+        {
+          "seed": 2026,
+          "fold": 2,
+          "model": "competence_relatedness",
+          "actual": 0.33333333333333337,
+          "prediction": 0.781932304987109,
+          "absolute_error": 0.4485989716537756
+        },
+        {
+          "seed": 42,
+          "fold": 2,
+          "model": "competence_relatedness",
+          "actual": 0.33333333333333337,
+          "prediction": 0.7776724197105602,
+          "absolute_error": 0.44433908637722686
+        },
+        {
+          "seed": 2026,
+          "fold": 1,
+          "model": "competence_relatedness",
+          "actual": 0.20833333333333331,
+          "prediction": 0.6002840008447419,
+          "absolute_error": 0.39195066751140856
+        },
+        {
+          "seed": 42,
+          "fold": 1,
+          "model": "competence_relatedness",
+          "actual": 0.20833333333333331,
+          "prediction": 0.5791698801213385,
+          "absolute_error": 0.3708365467880052
+        },
+        {
+          "seed": 2027,
+          "fold": 1,
+          "model": "competence_relatedness",
+          "actual": 0.9583333333333333,
+          "prediction": 0.5898210665559116,
+          "absolute_error": 0.36851226677742166
+        },
+        {
+          "seed": 2026,
+          "fold": 3,
+          "model": "competence_relatedness",
+          "actual": 0.20833333333333331,
+          "prediction": 0.5746477830336926,
+          "absolute_error": 0.36631444970035926
+        },
+        {
+          "seed": 2026,
+          "fold": 0,
+          "model": "competence_relatedness",
+          "actual": 0.9583333333333333,
+          "prediction": 0.5942121288515916,
+          "absolute_error": 0.3641212044817417
+        },
+        {
+          "seed": 42,
+          "fold": 0,
+          "model": "competence_relatedness",
+          "actual": 0.125,
+          "prediction": 0.4878837385024452,
+          "absolute_error": 0.3628837385024452
+        },
+        {
+          "seed": 42,
+          "fold": 0,
+          "model": "competence_relatedness",
+          "actual": 0.20833333333333331,
+          "prediction": 0.5702830629376551,
+          "absolute_error": 0.36194972960432176
+        }
+      ],
+      "deployment_fit": {
+        "model": "competence_relatedness",
+        "feature_indices": [
+          0,
+          1
+        ],
+        "lambda": 1,
+        "center": [
+          0.6430121527777778,
+          0.6243489583333334
+        ],
+        "scale": [
+          0.18338264290289505,
+          0.2070042921171767
+        ],
+        "weights": [
+          0.6206597222222225,
+          0.03848175314091755,
+          0.08419132909318319
+        ],
+        "mean": null,
+        "output_range": [
+          0,
+          1
+        ],
+        "intercept_penalized": false,
+        "fit_n": 192
+      },
+      "evaluation": "Within-cohort complete cases; identical people and folds for every model. Ridge lambda=1 fixed; scaling fitted only on training folds. Target and predictors use theoretical endpoint normalization, not sample-fitted scaling. Final full-data fit is an export, not an additional test result.",
+      "uncertainty": "Paired percentile bootstrap over participant-averaged OOF absolute losses; negative difference favors the model. Conditional on this sample and fold plan; overlapping training samples and population selection are not modeled. Seeds are not independent studies."
+    },
+    {
+      "id": "russo2023_coding",
+      "label": "Russo 2023 · hoạt động viết mã",
+      "raw_n": 300,
+      "screened_n": 290,
+      "source_doi": "10.5281/zenodo.7298506",
+      "source_sha256": "a9c96e981c50dac47049a5d990f5ee2afd179d36f84fc279aab30fa9f4217165",
+      "range": [
+        1,
+        7
+      ],
+      "excluded_quality_n": 10,
+      "excluded_incomplete_n": 142,
+      "n": 148,
+      "seeds": [
+        42,
+        2026,
+        2027
+      ],
+      "folds": 5,
+      "feature_names": [
+        "competence",
+        "relatedness"
+      ],
+      "target": "autonomy",
+      "summary": [
+        {
+          "model": "mean",
+          "mae": 0.177922020083037,
+          "rmse": 0.2204909782297743,
+          "r2": -0.003805540571601984,
+          "mae_min": 0.17773176609168634,
+          "mae_max": 0.17823917244405765
+        },
+        {
+          "model": "competence",
+          "mae": 0.1618508879074091,
+          "rmse": 0.209011351185611,
+          "r2": 0.09799583574807451,
+          "mae_min": 0.16166206311309672,
+          "mae_max": 0.16221624450964567
+        },
+        {
+          "model": "relatedness",
+          "mae": 0.16117552805345867,
+          "rmse": 0.19202152200410594,
+          "r2": 0.23867511468277638,
+          "mae_min": 0.16039371743671907,
+          "mae_max": 0.1615707455929078
+        },
+        {
+          "model": "competence_relatedness",
+          "mae": 0.14919800374514344,
+          "rmse": 0.18662373737337146,
+          "r2": 0.2808757146151562,
+          "mae_min": 0.14865978402254704,
+          "mae_max": 0.1495088444457007
+        }
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "model": "mean",
+          "n": 148,
+          "mae": 0.17773176609168634,
+          "rmse": 0.22033064581471118,
+          "r2": -0.0023457635457950765
+        },
+        {
+          "seed": 42,
+          "model": "competence",
+          "n": 148,
+          "mae": 0.16167435609948488,
+          "rmse": 0.20862579547327637,
+          "r2": 0.10132273369589062
+        },
+        {
+          "seed": 42,
+          "model": "relatedness",
+          "n": 148,
+          "mae": 0.1615707455929078,
+          "rmse": 0.192462514812381,
+          "r2": 0.23517855499311668
+        },
+        {
+          "seed": 42,
+          "model": "competence_relatedness",
+          "n": 148,
+          "mae": 0.1495088444457007,
+          "rmse": 0.18693104147115364,
+          "r2": 0.2785095356921061
+        },
+        {
+          "seed": 2026,
+          "model": "mean",
+          "n": 148,
+          "mae": 0.17779512171336706,
+          "rmse": 0.22068764334053811,
+          "r2": -0.005596558303366805
+        },
+        {
+          "seed": 2026,
+          "model": "competence",
+          "n": 148,
+          "mae": 0.16166206311309672,
+          "rmse": 0.20942168022963978,
+          "r2": 0.09445294251085201
+        },
+        {
+          "seed": 2026,
+          "model": "relatedness",
+          "n": 148,
+          "mae": 0.1615621211307491,
+          "rmse": 0.1922111534969608,
+          "r2": 0.23717500593893015
+        },
+        {
+          "seed": 2026,
+          "model": "competence_relatedness",
+          "n": 148,
+          "mae": 0.1494253827671826,
+          "rmse": 0.1869427762583568,
+          "r2": 0.2784189482460735
+        },
+        {
+          "seed": 2027,
+          "model": "mean",
+          "n": 148,
+          "mae": 0.17823917244405765,
+          "rmse": 0.22045464553407362,
+          "r2": -0.0034742998656440705
+        },
+        {
+          "seed": 2027,
+          "model": "competence",
+          "n": 148,
+          "mae": 0.16221624450964567,
+          "rmse": 0.20898657785391697,
+          "r2": 0.09821183103748088
+        },
+        {
+          "seed": 2027,
+          "model": "relatedness",
+          "n": 148,
+          "mae": 0.16039371743671907,
+          "rmse": 0.19139089770297602,
+          "r2": 0.24367178311628235
+        },
+        {
+          "seed": 2027,
+          "model": "competence_relatedness",
+          "n": 148,
+          "mae": 0.14865978402254704,
+          "rmse": 0.1859973943906039,
+          "r2": 0.28569865990728904
+        }
+      ],
+      "comparisons": [
+        {
+          "model": "competence",
+          "reference": "mean",
+          "difference": -0.016071132175627986,
+          "low": -0.026390966843752094,
+          "high": -0.005458901617511751,
+          "repeats": 2000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "relatedness",
+          "reference": "mean",
+          "difference": -0.016746492029578296,
+          "low": -0.03254000545213363,
+          "high": -0.00016293772594618878,
+          "repeats": 2000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "competence_relatedness",
+          "reference": "mean",
+          "difference": -0.02872401633789355,
+          "low": -0.0462074564656086,
+          "high": -0.011111007972649549,
+          "repeats": 2000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "competence_relatedness",
+          "reference": "competence",
+          "difference": -0.012652884162265572,
+          "low": -0.026465905914171105,
+          "high": 0.0013740254017306725,
+          "repeats": 2000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        },
+        {
+          "model": "competence_relatedness",
+          "reference": "relatedness",
+          "difference": -0.011977524308315253,
+          "low": -0.019352409409618014,
+          "high": -0.004156836768044256,
+          "repeats": 2000,
+          "unit": "participant-averaged OOF absolute-loss difference, method minus baseline"
+        }
+      ],
+      "largest_errors": [
+        {
+          "seed": 2026,
+          "fold": 1,
+          "model": "competence_relatedness",
+          "actual": 0.08333333333333333,
+          "prediction": 0.6493957089419162,
+          "absolute_error": 0.5660623756085829
+        },
+        {
+          "seed": 42,
+          "fold": 1,
+          "model": "competence_relatedness",
+          "actual": 0.08333333333333333,
+          "prediction": 0.6247534773291039,
+          "absolute_error": 0.5414201439957705
+        },
+        {
+          "seed": 2027,
+          "fold": 1,
+          "model": "competence_relatedness",
+          "actual": 0.08333333333333333,
+          "prediction": 0.58219962226379,
+          "absolute_error": 0.49886628893045665
+        },
+        {
+          "seed": 42,
+          "fold": 2,
+          "model": "competence_relatedness",
+          "actual": 0.08333333333333333,
+          "prediction": 0.5769975676000596,
+          "absolute_error": 0.4936642342667263
+        },
+        {
+          "seed": 2027,
+          "fold": 2,
+          "model": "competence_relatedness",
+          "actual": 0.08333333333333333,
+          "prediction": 0.5767069108594877,
+          "absolute_error": 0.49337357752615435
+        },
+        {
+          "seed": 42,
+          "fold": 3,
+          "model": "competence_relatedness",
+          "actual": 0.8333333333333334,
+          "prediction": 0.34537903832691,
+          "absolute_error": 0.48795429500642334
+        },
+        {
+          "seed": 2026,
+          "fold": 2,
+          "model": "competence_relatedness",
+          "actual": 0.08333333333333333,
+          "prediction": 0.5663224549383458,
+          "absolute_error": 0.48298912160501245
+        },
+        {
+          "seed": 2027,
+          "fold": 1,
+          "model": "competence_relatedness",
+          "actual": 0.8333333333333334,
+          "prediction": 0.37499665730566883,
+          "absolute_error": 0.45833667602766454
+        },
+        {
+          "seed": 2026,
+          "fold": 2,
+          "model": "competence_relatedness",
+          "actual": 0.8333333333333334,
+          "prediction": 0.3772516529036279,
+          "absolute_error": 0.4560816804297055
+        },
+        {
+          "seed": 2027,
+          "fold": 3,
+          "model": "competence_relatedness",
+          "actual": 0.16666666666666666,
+          "prediction": 0.6015365726604376,
+          "absolute_error": 0.43486990599377096
+        }
+      ],
+      "deployment_fit": {
+        "model": "competence_relatedness",
+        "feature_indices": [
+          0,
+          1
+        ],
+        "lambda": 1,
+        "center": [
+          0.6595345345345351,
+          0.6182432432432435
+        ],
+        "scale": [
+          0.17713382874306374,
+          0.24717121697801775
+        ],
+        "weights": [
+          0.7021396396396397,
+          0.0509788645640786,
+          0.09909314699078171
+        ],
+        "mean": null,
+        "output_range": [
+          0,
+          1
+        ],
+        "intercept_penalized": false,
+        "fit_n": 148
+      },
+      "evaluation": "Within-cohort complete cases; identical people and folds for every model. Ridge lambda=1 fixed; scaling fitted only on training folds. Target and predictors use theoretical endpoint normalization, not sample-fitted scaling. Final full-data fit is an export, not an additional test result.",
+      "uncertainty": "Paired percentile bootstrap over participant-averaged OOF absolute losses; negative difference favors the model. Conditional on this sample and fold plan; overlapping training samples and population selection are not modeled. Seeds are not independent studies."
+    }
+  ],
+  "excluded": [
+    {
+      "id": "keller2026",
+      "reason": "Không có thang đo nhu cầu competence và relatedness; regulation của động lực không phải autonomy-need. Không chạy cùng phương trình, không điền hay ghép người từ nguồn khác."
+    }
+  ],
+  "limits": [
+    "Assal publishes a qualitative conceptual framework, not this regression or a checkpoint.",
+    "These cohorts measure general or task-specific needs, not security internalization.",
+    "Short adapted task scales and six-item general scales are not established as measurement invariant. Endpoint normalization does not establish equivalence.",
+    "Autonomy-need scores do not directly measure autonomous motivation to practice software security.",
+    "Cross-sectional prediction cannot estimate causation, reciprocal feedback, learning, collaboration or observed security outcomes.",
+    "Two cohorts are evaluated separately; no pooled training, cross-dataset transfer claim or SOTA comparison."
+  ]
+}

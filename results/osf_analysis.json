@@ -1,0 +1,1180 @@
+{
+  "title": "Phân tích thực hành bảo mật của lập trình viên",
+  "kind": "osf",
+  "generatedUtc": "2026-12-15T06:39:57.029Z",
+  "config": {
+    "version": "1.0.0",
+    "associationSeed": 2026,
+    "permutations": 999,
+    "bootstraps": 500,
+    "seeds": [
+      42,
+      2026,
+      2027
+    ],
+    "folds": 5,
+    "lambda": 1,
+    "quick": false
+  },
+  "sha256": "f140cb8b56ca599742b79d4c084fbf5f903311599bde146fbb80f3101d4e7c85",
+  "source": {
+    "name": "Developer Secure-Coding Sentiment, Practice and Culture in Organisations",
+    "url": "https://osf.io/tfxp9/",
+    "doi": "10.1109/ICSE-SEIP66354.2025.00054",
+    "scope": "Khảo sát cắt ngang, người trả lời tự khai. Không phải dữ liệu phỏng vấn gốc của Assal."
+  },
+  "summary": {
+    "raw": 1100,
+    "n": 863,
+    "columns": 66,
+    "meanCA": 5.995365005793743,
+    "medianCA": 6,
+    "minCA": 0,
+    "maxCA": 12,
+    "cultureComplete": 539,
+    "modelComplete": 775,
+    "rowsWithUnknownCA": 711,
+    "authorAttentionException": 1
+  },
+  "stages": [
+    {
+      "name": "Phản hồi đầu vào",
+      "n": 1100
+    },
+    {
+      "name": "Thường xuyên viết code",
+      "n": 1048
+    },
+    {
+      "name": "Qua câu hỏi lập trình",
+      "n": 993
+    },
+    {
+      "name": "Qua kiểm tra chú ý",
+      "n": 962
+    },
+    {
+      "name": "Làm việc trong tổ chức",
+      "n": 863
+    }
+  ],
+  "quality": [
+    {
+      "field": "SecurityDevKnowledge_12",
+      "label": "Kiến thức tự đánh giá",
+      "blank": 0,
+      "outside": 0,
+      "valid": 863,
+      "total": 863,
+      "levels": [
+        "None at all",
+        "A little",
+        "A moderate amount",
+        "A lot",
+        "A great deal"
+      ],
+      "counts": {
+        "None at all": 16,
+        "A little": 237,
+        "A moderate amount": 418,
+        "A lot": 138,
+        "A great deal": 54
+      }
+    },
+    {
+      "field": "SecurityDevInterest_13",
+      "label": "Quan tâm đến bảo mật",
+      "blank": 1,
+      "outside": 0,
+      "valid": 862,
+      "total": 863,
+      "levels": [
+        "None at all",
+        "A little",
+        "A moderate amount",
+        "A lot",
+        "A great deal"
+      ],
+      "counts": {
+        "None at all": 0,
+        "A little": 50,
+        "A moderate amount": 253,
+        "A lot": 335,
+        "A great deal": 224
+      }
+    },
+    {
+      "field": "SecurityDevEnjoy_15",
+      "label": "Thích thú khi lập trình bảo mật",
+      "blank": 0,
+      "outside": 49,
+      "valid": 814,
+      "total": 863,
+      "levels": [
+        "I hate it",
+        "I don’t like it much",
+        "I think it’s ok",
+        "I enjoy it",
+        "I love it"
+      ],
+      "counts": {
+        "I hate it": 5,
+        "I don’t like it much": 76,
+        "I think it’s ok": 289,
+        "I enjoy it": 350,
+        "I love it": 94
+      }
+    },
+    {
+      "field": "SecureCodeSupport_23",
+      "label": "Hỗ trợ để viết code an toàn",
+      "blank": 0,
+      "outside": 27,
+      "valid": 836,
+      "total": 863,
+      "levels": [
+        "None at all",
+        "A little",
+        "A moderate amount",
+        "A lot",
+        "A great deal"
+      ],
+      "counts": {
+        "None at all": 70,
+        "A little": 191,
+        "A moderate amount": 247,
+        "A lot": 164,
+        "A great deal": 164
+      }
+    },
+    {
+      "field": "RaiseSecConcerns_24",
+      "label": "Sẵn sàng nêu lo ngại bảo mật",
+      "blank": 0,
+      "outside": 0,
+      "valid": 863,
+      "total": 863,
+      "levels": [
+        "Very unlikely",
+        "Somewhat unlikely",
+        "Neither likely nor unlikely",
+        "Somewhat likely",
+        "Very likely"
+      ],
+      "counts": {
+        "Very unlikely": 7,
+        "Somewhat unlikely": 16,
+        "Neither likely nor unlikely": 6,
+        "Somewhat likely": 126,
+        "Very likely": 708
+      }
+    },
+    {
+      "field": "SecToolsYesNo_26",
+      "label": "Có sẵn công cụ bảo mật",
+      "blank": 0,
+      "outside": 170,
+      "valid": 693,
+      "total": 863,
+      "levels": [
+        "No",
+        "Yes"
+      ],
+      "counts": {
+        "No": 275,
+        "Yes": 418
+      }
+    },
+    {
+      "field": "FreeToolUse_28",
+      "label": "Tự dùng công cụ miễn phí",
+      "blank": 1,
+      "outside": 0,
+      "valid": 862,
+      "total": 863,
+      "levels": [
+        "Very unlikely",
+        "Somewhat unlikely",
+        "Neither likely nor unlikely",
+        "Somewhat likely",
+        "Very likely"
+      ],
+      "counts": {
+        "Very unlikely": 179,
+        "Somewhat unlikely": 109,
+        "Neither likely nor unlikely": 140,
+        "Somewhat likely": 251,
+        "Very likely": 183
+      }
+    },
+    {
+      "field": "FreeToolAsk_29",
+      "label": "Sẵn sàng xin phép dùng công cụ",
+      "blank": 1,
+      "outside": 59,
+      "valid": 803,
+      "total": 863,
+      "levels": [
+        "Very unlikely",
+        "Somewhat unlikely",
+        "Neither likely nor unlikely",
+        "Somewhat likely",
+        "Very likely"
+      ],
+      "counts": {
+        "Very unlikely": 56,
+        "Somewhat unlikely": 100,
+        "Neither likely nor unlikely": 84,
+        "Somewhat likely": 258,
+        "Very likely": 305
+      }
+    },
+    {
+      "field": "FreeToolPermission_30",
+      "label": "Khả năng được chấp thuận công cụ",
+      "blank": 2,
+      "outside": 46,
+      "valid": 815,
+      "total": 863,
+      "levels": [
+        "Very unlikely",
+        "Somewhat unlikely",
+        "Neither likely nor unlikely",
+        "Somewhat likely",
+        "Very likely"
+      ],
+      "counts": {
+        "Very unlikely": 26,
+        "Somewhat unlikely": 51,
+        "Neither likely nor unlikely": 76,
+        "Somewhat likely": 249,
+        "Very likely": 413
+      }
+    },
+    {
+      "field": "PaidToolPermission_31",
+      "label": "Khả năng được cấp kinh phí",
+      "blank": 1,
+      "outside": 19,
+      "valid": 843,
+      "total": 863,
+      "levels": [
+        "Very unlikely",
+        "Somewhat unlikely",
+        "Neither likely nor unlikely",
+        "Somewhat likely",
+        "Very likely"
+      ],
+      "counts": {
+        "Very unlikely": 97,
+        "Somewhat unlikely": 150,
+        "Neither likely nor unlikely": 151,
+        "Somewhat likely": 323,
+        "Very likely": 122
+      }
+    },
+    {
+      "field": "SecCultureClaim_33",
+      "label": "Tuyên bố có văn hóa bảo mật",
+      "blank": 3,
+      "outside": 58,
+      "valid": 802,
+      "total": 863,
+      "levels": [
+        "No",
+        "Yes"
+      ],
+      "counts": {
+        "No": 575,
+        "Yes": 227
+      }
+    },
+    {
+      "field": "SecCultureReality_34",
+      "label": "Đánh giá văn hóa bảo mật",
+      "blank": 4,
+      "outside": 5,
+      "valid": 854,
+      "total": 863,
+      "levels": [
+        "Strongly disagree",
+        "Somewhat disagree",
+        "Neither agree nor disagree",
+        "Somewhat agree",
+        "Strongly agree"
+      ],
+      "counts": {
+        "Strongly disagree": 77,
+        "Somewhat disagree": 169,
+        "Neither agree nor disagree": 196,
+        "Somewhat agree": 276,
+        "Strongly agree": 136
+      }
+    },
+    {
+      "field": "TeamPrioritisesSec_35",
+      "label": "Nhóm ưu tiên bảo mật",
+      "blank": 2,
+      "outside": 16,
+      "valid": 845,
+      "total": 863,
+      "levels": [
+        "Not at all",
+        "A little",
+        "A moderate amount",
+        "A lot",
+        "A great deal"
+      ],
+      "counts": {
+        "Not at all": 47,
+        "A little": 162,
+        "A moderate amount": 305,
+        "A lot": 167,
+        "A great deal": 164
+      }
+    },
+    {
+      "field": "TeamTalksSec_36",
+      "label": "Trao đổi về bảo mật",
+      "blank": 0,
+      "outside": 38,
+      "valid": 825,
+      "total": 863,
+      "levels": [
+        "Never",
+        "Less than once a month",
+        "About once a month",
+        "A few times a month",
+        "About once a week",
+        "A few times a week",
+        "At least once a day"
+      ],
+      "counts": {
+        "Never": 76,
+        "Less than once a month": 218,
+        "About once a month": 180,
+        "A few times a month": 173,
+        "About once a week": 74,
+        "A few times a week": 78,
+        "At least once a day": 26
+      }
+    },
+    {
+      "field": "SecTimePerWeek_43",
+      "label": "Thời gian dành cho bảo mật",
+      "blank": 1,
+      "outside": 68,
+      "valid": 794,
+      "total": 863,
+      "levels": [
+        "None",
+        "Less than half an hour",
+        "Less than two hours",
+        "Half a day",
+        "A day",
+        "2-4 days",
+        "A week"
+      ],
+      "counts": {
+        "None": 164,
+        "Less than half an hour": 270,
+        "Less than two hours": 226,
+        "Half a day": 77,
+        "A day": 38,
+        "2-4 days": 10,
+        "A week": 9
+      }
+    },
+    {
+      "field": "SecPrivTraining_40",
+      "label": "Được đào tạo bảo mật/quyền riêng tư",
+      "blank": 0,
+      "outside": 40,
+      "valid": 823,
+      "total": 863,
+      "levels": [
+        "No",
+        "Yes"
+      ],
+      "counts": {
+        "No": 455,
+        "Yes": 368
+      }
+    },
+    {
+      "field": "SecureCodingPolicy_46",
+      "label": "Có chính sách lập trình an toàn",
+      "blank": 1,
+      "outside": 229,
+      "valid": 633,
+      "total": 863,
+      "levels": [
+        "No",
+        "Yes"
+      ],
+      "counts": {
+        "No": 476,
+        "Yes": 157
+      }
+    },
+    {
+      "field": "ProgExperience_7",
+      "label": "Kinh nghiệm lập trình",
+      "blank": 0,
+      "outside": 0,
+      "valid": 863,
+      "total": 863,
+      "levels": [
+        "1-3",
+        "4-5",
+        "6-10",
+        "11-20",
+        ">20"
+      ],
+      "counts": {
+        "1-3": 49,
+        "4-5": 82,
+        "6-10": 215,
+        "11-20": 276,
+        ">20": 241
+      }
+    },
+    {
+      "field": "OrgSize_20",
+      "label": "Quy mô tổ chức",
+      "blank": 0,
+      "outside": 0,
+      "valid": 863,
+      "total": 863,
+      "levels": [
+        "1",
+        "<10",
+        "10-49",
+        "50-199",
+        "200-999",
+        "1,000-9,999",
+        "> 10,000"
+      ],
+      "counts": {
+        "1": 0,
+        "<10": 90,
+        "10-49": 169,
+        "50-199": 144,
+        "200-999": 131,
+        "1,000-9,999": 162,
+        "> 10,000": 167
+      }
+    },
+    {
+      "field": "AloneOrTeam_19",
+      "label": "Quy mô nhóm",
+      "blank": 0,
+      "outside": 0,
+      "valid": 863,
+      "total": 863,
+      "levels": [
+        "Alone",
+        "Small team (2-5)",
+        "Medium team (6-10)",
+        "Large team (11-49)",
+        "Very large team (50+)"
+      ],
+      "counts": {
+        "Alone": 64,
+        "Small team (2-5)": 421,
+        "Medium team (6-10)": 267,
+        "Large team (11-49)": 69,
+        "Very large team (50+)": 42
+      }
+    },
+    {
+      "field": "OrgNumDevs_21",
+      "label": "Số lập trình viên trong tổ chức",
+      "blank": 0,
+      "outside": 2,
+      "valid": 861,
+      "total": 863,
+      "levels": [
+        "<10",
+        "10-50",
+        "51-100",
+        "101-500",
+        "501-1000",
+        ">1000"
+      ],
+      "counts": {
+        "<10": 213,
+        "10-50": 195,
+        "51-100": 83,
+        "101-500": 145,
+        "501-1000": 57,
+        ">1000": 168
+      }
+    }
+  ],
+  "activities": [
+    {
+      "field": "SACodeReview_47",
+      "label": "Phân tích tĩnh / rà soát mã",
+      "true": 520,
+      "false": 246,
+      "unknown": 97
+    },
+    {
+      "field": "ComplianceAsReqs_48",
+      "label": "Tuân thủ thành yêu cầu",
+      "true": 383,
+      "false": 236,
+      "unknown": 244
+    },
+    {
+      "field": "QAAdversarial_49",
+      "label": "QA theo góc nhìn đối kháng",
+      "true": 321,
+      "false": 348,
+      "unknown": 194
+    },
+    {
+      "field": "QASecFeatures_50",
+      "label": "Kiểm thử tính năng bảo mật",
+      "true": 281,
+      "false": 317,
+      "unknown": 265
+    },
+    {
+      "field": "InternalPenTest_51",
+      "label": "Pentest nội bộ",
+      "true": 266,
+      "false": 383,
+      "unknown": 214
+    },
+    {
+      "field": "EmergencyResponse_52",
+      "label": "Ứng phó khẩn cấp",
+      "true": 551,
+      "false": 131,
+      "unknown": 181
+    },
+    {
+      "field": "DefectsTracked_53",
+      "label": "Theo dõi lỗi",
+      "true": 620,
+      "false": 129,
+      "unknown": 114
+    },
+    {
+      "field": "OpsBugsFedBack_54",
+      "label": "Phản hồi lỗi từ vận hành",
+      "true": 695,
+      "false": 62,
+      "unknown": 106
+    },
+    {
+      "field": "PenTestAsDefects_55",
+      "label": "Ghi nhận phát hiện pentest",
+      "true": 336,
+      "false": 147,
+      "unknown": 380
+    },
+    {
+      "field": "NWSecurityBasics_56",
+      "label": "Bảo mật mạng cơ bản",
+      "true": 589,
+      "false": 34,
+      "unknown": 240
+    },
+    {
+      "field": "SecurityReview_57",
+      "label": "Rà soát bảo mật",
+      "true": 319,
+      "false": 297,
+      "unknown": 247
+    },
+    {
+      "field": "ExternalPenTest_59",
+      "label": "Pentest bên ngoài",
+      "true": 293,
+      "false": 322,
+      "unknown": 248
+    }
+  ],
+  "histogram": [
+    {
+      "score": 0,
+      "n": 24
+    },
+    {
+      "score": 1,
+      "n": 30
+    },
+    {
+      "score": 2,
+      "n": 48
+    },
+    {
+      "score": 3,
+      "n": 82
+    },
+    {
+      "score": 4,
+      "n": 109
+    },
+    {
+      "score": 5,
+      "n": 93
+    },
+    {
+      "score": 6,
+      "n": 111
+    },
+    {
+      "score": 7,
+      "n": 100
+    },
+    {
+      "score": 8,
+      "n": 68
+    },
+    {
+      "score": 9,
+      "n": 78
+    },
+    {
+      "score": 10,
+      "n": 54
+    },
+    {
+      "score": 11,
+      "n": 43
+    },
+    {
+      "score": 12,
+      "n": 23
+    }
+  ],
+  "associations": [
+    {
+      "field": "SecurityDevKnowledge_12",
+      "label": "Kiến thức tự đánh giá",
+      "n": 863,
+      "rho": 0.31197012384267436,
+      "p": 0.001,
+      "ci": [
+        0.25335435558758435,
+        0.3666734400900378
+      ],
+      "permutations": 999,
+      "bootstraps": 500,
+      "pHolm": 0.007
+    },
+    {
+      "field": "SecurityDevInterest_13",
+      "label": "Quan tâm đến bảo mật",
+      "n": 862,
+      "rho": 0.20046604547302505,
+      "p": 0.001,
+      "ci": [
+        0.14079300462190236,
+        0.2642401736214887
+      ],
+      "permutations": 999,
+      "bootstraps": 500,
+      "pHolm": 0.007
+    },
+    {
+      "field": "SecureCodeSupport_23",
+      "label": "Hỗ trợ để viết code an toàn",
+      "n": 836,
+      "rho": 0.4637773319272371,
+      "p": 0.001,
+      "ci": [
+        0.41104959799547314,
+        0.5174916966346288
+      ],
+      "permutations": 999,
+      "bootstraps": 500,
+      "pHolm": 0.007
+    },
+    {
+      "field": "TeamPrioritisesSec_35",
+      "label": "Nhóm ưu tiên bảo mật",
+      "n": 845,
+      "rho": 0.4947241306982984,
+      "p": 0.001,
+      "ci": [
+        0.440735945681109,
+        0.547388683345788
+      ],
+      "permutations": 999,
+      "bootstraps": 500,
+      "pHolm": 0.007
+    },
+    {
+      "field": "TeamTalksSec_36",
+      "label": "Trao đổi về bảo mật",
+      "n": 825,
+      "rho": 0.45558472324204036,
+      "p": 0.001,
+      "ci": [
+        0.39980279403120017,
+        0.513333106808716
+      ],
+      "permutations": 999,
+      "bootstraps": 500,
+      "pHolm": 0.007
+    },
+    {
+      "field": "SecPrivTraining_40",
+      "label": "Được đào tạo bảo mật/quyền riêng tư",
+      "n": 823,
+      "rho": 0.3924043516246237,
+      "p": 0.001,
+      "ci": [
+        0.3320076250873266,
+        0.4493293488386427
+      ],
+      "permutations": 999,
+      "bootstraps": 500,
+      "pHolm": 0.007
+    },
+    {
+      "field": "SecurityDevEnjoy_15",
+      "label": "Thích thú khi lập trình bảo mật",
+      "n": 814,
+      "rho": 0.10621812869202467,
+      "p": 0.002,
+      "ci": [
+        0.033132449842044,
+        0.16960862693511033
+      ],
+      "permutations": 999,
+      "bootstraps": 500,
+      "pHolm": 0.007
+    }
+  ],
+  "groups": [
+    {
+      "field": "ProgExperience_7",
+      "label": "Kinh nghiệm lập trình",
+      "groups": [
+        {
+          "level": "1-3",
+          "n": 49,
+          "caMean": 5.061224489795919,
+          "caMedian": 5
+        },
+        {
+          "level": "4-5",
+          "n": 82,
+          "caMean": 5.682926829268292,
+          "caMedian": 6
+        },
+        {
+          "level": "6-10",
+          "n": 215,
+          "caMean": 5.734883720930233,
+          "caMedian": 6
+        },
+        {
+          "level": "11-20",
+          "n": 276,
+          "caMean": 6.192028985507246,
+          "caMedian": 6
+        },
+        {
+          "level": ">20",
+          "n": 241,
+          "caMean": 6.2987551867219915,
+          "caMedian": 6
+        }
+      ]
+    },
+    {
+      "field": "OrgSize_20",
+      "label": "Quy mô tổ chức",
+      "groups": [
+        {
+          "level": "1",
+          "n": 0,
+          "caMean": null,
+          "caMedian": null
+        },
+        {
+          "level": "<10",
+          "n": 90,
+          "caMean": 4.444444444444445,
+          "caMedian": 4
+        },
+        {
+          "level": "10-49",
+          "n": 169,
+          "caMean": 5.159763313609467,
+          "caMedian": 5
+        },
+        {
+          "level": "50-199",
+          "n": 144,
+          "caMean": 5.875,
+          "caMedian": 6
+        },
+        {
+          "level": "200-999",
+          "n": 131,
+          "caMean": 6.366412213740458,
+          "caMedian": 6
+        },
+        {
+          "level": "1,000-9,999",
+          "n": 162,
+          "caMean": 6.3580246913580245,
+          "caMedian": 6.5
+        },
+        {
+          "level": "> 10,000",
+          "n": 167,
+          "caMean": 7.137724550898204,
+          "caMedian": 7
+        }
+      ]
+    },
+    {
+      "field": "AloneOrTeam_19",
+      "label": "Quy mô nhóm",
+      "groups": [
+        {
+          "level": "Alone",
+          "n": 64,
+          "caMean": 4.34375,
+          "caMedian": 4
+        },
+        {
+          "level": "Small team (2-5)",
+          "n": 421,
+          "caMean": 5.434679334916865,
+          "caMedian": 5
+        },
+        {
+          "level": "Medium team (6-10)",
+          "n": 267,
+          "caMean": 6.7790262172284645,
+          "caMedian": 7
+        },
+        {
+          "level": "Large team (11-49)",
+          "n": 69,
+          "caMean": 6.797101449275362,
+          "caMedian": 7
+        },
+        {
+          "level": "Very large team (50+)",
+          "n": 42,
+          "caMean": 7.833333333333333,
+          "caMedian": 8
+        }
+      ]
+    },
+    {
+      "field": "SecPrivTraining_40",
+      "label": "Được đào tạo bảo mật/quyền riêng tư",
+      "groups": [
+        {
+          "level": "No",
+          "n": 455,
+          "caMean": 4.9824175824175825,
+          "caMedian": 5
+        },
+        {
+          "level": "Yes",
+          "n": 368,
+          "caMean": 7.282608695652174,
+          "caMedian": 7.5
+        }
+      ]
+    }
+  ],
+  "models": {
+    "seeds": [
+      42,
+      2026,
+      2027
+    ],
+    "folds": 5,
+    "lambda": 1,
+    "runs": [
+      {
+        "seed": 42,
+        "model": "mean",
+        "n": 775,
+        "mae": 2.3937398543184165,
+        "rmse": 2.9026178574932833,
+        "poissonDeviance": 1.5482446857762222
+      },
+      {
+        "seed": 42,
+        "model": "ridge",
+        "n": 775,
+        "mae": 1.888630640967099,
+        "rmse": 2.3770331494897783,
+        "poissonDeviance": 1.0802022874719723
+      },
+      {
+        "seed": 42,
+        "model": "poisson",
+        "n": 775,
+        "mae": 1.9050451722036212,
+        "rmse": 2.39412783712546,
+        "poissonDeviance": 1.0947114737616355
+      },
+      {
+        "seed": 2026,
+        "model": "mean",
+        "n": 775,
+        "mae": 2.388661810613939,
+        "rmse": 2.8981037253545043,
+        "poissonDeviance": 1.5439942744194177
+      },
+      {
+        "seed": 2026,
+        "model": "ridge",
+        "n": 775,
+        "mae": 1.8798821553041365,
+        "rmse": 2.3685955724478696,
+        "poissonDeviance": 1.0749095960732429
+      },
+      {
+        "seed": 2026,
+        "model": "poisson",
+        "n": 775,
+        "mae": 1.893251674558897,
+        "rmse": 2.3847762268213137,
+        "poissonDeviance": 1.0888410256857148
+      },
+      {
+        "seed": 2027,
+        "model": "mean",
+        "n": 775,
+        "mae": 2.3933152965660747,
+        "rmse": 2.9040291003377923,
+        "poissonDeviance": 1.5495913056254862
+      },
+      {
+        "seed": 2027,
+        "model": "ridge",
+        "n": 775,
+        "mae": 1.8928082811151379,
+        "rmse": 2.3761971184087995,
+        "poissonDeviance": 1.080195093066917
+      },
+      {
+        "seed": 2027,
+        "model": "poisson",
+        "n": 775,
+        "mae": 1.9062239015748204,
+        "rmse": 2.3904492365123717,
+        "poissonDeviance": 1.093762035762728
+      }
+    ],
+    "summary": [
+      {
+        "model": "mean",
+        "runs": 3,
+        "mae": 2.39190565383281,
+        "rmse": 2.90158356106186,
+        "poissonDeviance": 1.5472767552737086
+      },
+      {
+        "model": "ridge",
+        "runs": 3,
+        "mae": 1.8871070257954579,
+        "rmse": 2.373941946782149,
+        "poissonDeviance": 1.078435658870711
+      },
+      {
+        "model": "poisson",
+        "runs": 3,
+        "mae": 1.9015069161124465,
+        "rmse": 2.389784433486382,
+        "poissonDeviance": 1.0924381784033594
+      }
+    ],
+    "hardest": [
+      {
+        "seed": 42,
+        "fold": 4,
+        "model": "poisson",
+        "actual": 0,
+        "prediction": 7.394812855602126,
+        "error": 7.394812855602126
+      },
+      {
+        "seed": 2026,
+        "fold": 3,
+        "model": "poisson",
+        "actual": 0,
+        "prediction": 7.258206239855625,
+        "error": 7.258206239855625
+      },
+      {
+        "seed": 2026,
+        "fold": 1,
+        "model": "poisson",
+        "actual": 0,
+        "prediction": 7.21467623015,
+        "error": 7.21467623015
+      },
+      {
+        "seed": 2027,
+        "fold": 1,
+        "model": "poisson",
+        "actual": 0,
+        "prediction": 6.9532182508835,
+        "error": 6.9532182508835
+      },
+      {
+        "seed": 2027,
+        "fold": 3,
+        "model": "poisson",
+        "actual": 0,
+        "prediction": 6.786856748449885,
+        "error": 6.786856748449885
+      },
+      {
+        "seed": 42,
+        "fold": 0,
+        "model": "poisson",
+        "actual": 0,
+        "prediction": 6.735617796245276,
+        "error": 6.735617796245276
+      },
+      {
+        "seed": 2027,
+        "fold": 2,
+        "model": "poisson",
+        "actual": 12,
+        "prediction": 5.450075150243935,
+        "error": 6.549924849756065
+      },
+      {
+        "seed": 2026,
+        "fold": 2,
+        "model": "poisson",
+        "actual": 11,
+        "prediction": 4.499585770310918,
+        "error": 6.500414229689082
+      },
+      {
+        "seed": 2026,
+        "fold": 4,
+        "model": "poisson",
+        "actual": 12,
+        "prediction": 5.500139239638089,
+        "error": 6.499860760361911
+      },
+      {
+        "seed": 2027,
+        "fold": 1,
+        "model": "poisson",
+        "actual": 11,
+        "prediction": 4.525456084638887,
+        "error": 6.474543915361113
+      }
+    ],
+    "fitWarnings": [],
+    "method": "Complete cases for six predeclared features. Same folds for all models. Scaling fitted only on each training fold. No hyperparameter search. Predictions bounded to 0–12. Repeated folds are not independent datasets.",
+    "featureScaling": "train-only",
+    "n": 775
+  },
+  "featureNames": [
+    {
+      "field": "SecurityDevKnowledge_12",
+      "label": "Kiến thức tự đánh giá"
+    },
+    {
+      "field": "SecurityDevInterest_13",
+      "label": "Quan tâm đến bảo mật"
+    },
+    {
+      "field": "SecureCodeSupport_23",
+      "label": "Hỗ trợ để viết code an toàn"
+    },
+    {
+      "field": "TeamPrioritisesSec_35",
+      "label": "Nhóm ưu tiên bảo mật"
+    },
+    {
+      "field": "TeamTalksSec_36",
+      "label": "Trao đổi về bảo mật"
+    },
+    {
+      "field": "SecPrivTraining_40",
+      "label": "Được đào tạo bảo mật/quyền riêng tư"
+    }
+  ],
+  "sensitivity": {
+    "authorCAMean": 5.995365005793743,
+    "knownAnswerFractionMean": 0.6648171859439465,
+    "knownAnswerFractionN": 852,
+    "meanKnownAnswers": 9.068366164542294,
+    "completeAll12Known": 152,
+    "withoutAttentionExceptionN": 862,
+    "withoutAttentionExceptionMeanCA": 5.991879350348028,
+    "note": "Tỷ lệ True trên số câu True/False là chỉ số phân tích độ nhạy do đề tài đề xuất, khác CA score gốc. Không so sánh trực tiếp hai thang điểm. Không coi không biết là xác nhận không thực hiện."
+  },
+  "highlights": [
+    {
+      "label": "Nhóm ưu tiên bảo mật",
+      "rho": 0.4947241306982984,
+      "n": 845,
+      "pHolm": 0.007,
+      "ci": [
+        0.440735945681109,
+        0.547388683345788
+      ]
+    },
+    {
+      "label": "Hỗ trợ để viết code an toàn",
+      "rho": 0.4637773319272371,
+      "n": 836,
+      "pHolm": 0.007,
+      "ci": [
+        0.41104959799547314,
+        0.5174916966346288
+      ]
+    },
+    {
+      "label": "Trao đổi về bảo mật",
+      "rho": 0.45558472324204036,
+      "n": 825,
+      "pHolm": 0.007,
+      "ci": [
+        0.39980279403120017,
+        0.513333106808716
+      ]
+    }
+  ],
+  "limitations": [
+    "Các liên hệ không chứng minh nguyên nhân. Không dùng kết quả để xếp hạng năng lực của cá nhân.",
+    "CA score đếm hoạt động được xác nhận; cách gốc gán không biết, không áp dụng và thiếu bằng 0.",
+    "Chỉ có một dataset tương thích mô hình OSF. Ba seed và năm fold không phải ba dataset độc lập.",
+    "Chưa kiểm chứng đầy đủ mô hình competence–relatedness–autonomy của Assal; không có nhãn mức độ cần bảo mật.",
+    "Loại phản hồi ngoài thang cho từng phép tính có thể tạo thiên lệch chọn mẫu; luôn công bố n.",
+    "Poisson là mô hình tham chiếu cho số đếm, chưa chứng minh mọi giả định phân phối; có so sánh sai số và sai số theo vùng điểm.",
+    "Đánh giá chéo theo phản hồi. Không có mã công ty để kiểm soát trùng nhóm tổ chức.",
+    "Giấy phép riêng của bảng OSF chưa xác định trong metadata. Không đưa bản dữ liệu lên dịch vụ công khai."
+  ],
+  "method": {
+    "target": "CA score 0–12 theo tác giả",
+    "predictors": [
+      "SecurityDevKnowledge_12",
+      "SecurityDevInterest_13",
+      "SecureCodeSupport_23",
+      "TeamPrioritisesSec_35",
+      "TeamTalksSec_36",
+      "SecPrivTraining_40"
+    ],
+    "association": "Spearman; kiểm định hoán vị hai phía; p hiệu chỉnh Holm trên 7 liên hệ định trước; CI bootstrap percentile 95%. Không kiểm định nhân quả.",
+    "evaluation": "3 seed × 5-fold CV. Cùng fold cho 3 mô hình. Chuẩn hóa chỉ học trên train. Không dùng 12 cột tạo CA score làm predictor. Lambda=1 định trước, không tinh chỉnh trên test.",
+    "metrics": "MAE, RMSE, mean Poisson deviance; nhỏ hơn tốt hơn. Không báo Accuracy cho bài toán hồi quy.",
+    "runtimeMs": 2314.5308
+  }
+}

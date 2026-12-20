@@ -1,0 +1,38 @@
+{
+  "doi": "10.1109/trustcom50675.2020.00055",
+  "title": "Awareness of Secure Coding Guidelines in the Industry - A First Data Analysis",
+  "publisher": "IEEE",
+  "venue": "2020 IEEE 19th International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",
+  "type": "proceedings-article",
+  "authors": [
+    {
+      "given": "Tiago",
+      "family": "Espinha Gasiba"
+    },
+    {
+      "given": "Ulrike",
+      "family": "Lechner"
+    },
+    {
+      "given": "Maria",
+      "family": "Pinto-Albuquerque"
+    },
+    {
+      "given": "Daniel",
+      "family": "Mendez Fernandez"
+    }
+  ],
+  "published": [
+    [
+      2020,
+      12
+    ]
+  ],
+  "url": "https://doi.org/10.1109/trustcom50675.2020.00055",
+  "links": [
+    {
+      "url": "http://xplorestaging.ieee.org/ielx7/9342897/9342964/09343011.pdf?arnumber=9343011",
+      "content_type": "unspecified"
+    }
+  ]
+}

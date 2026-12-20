@@ -1,0 +1,126 @@
+{
+  "framework_doi": "10.1093/cybsec/tyaf005",
+  "source_doi": "10.5281/zenodo.8252990",
+  "selection": "One purposefully selected example per participant from the author-prepared answer documents; full source transcripts are retained separately. Not exhaustive Assal re-coding, population prevalence or independent labels.",
+  "cases": [
+    {
+      "id": "IAC-E01",
+      "participant": "P1",
+      "page": 2,
+      "anchor": "I don't know how to deal with, with such compliance rules",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "P1 chưa biết xử lý một số quy tắc tuân thủ cho dịch vụ đám mây. Đây là thiếu hiểu biết về nhiệm vụ được nêu, không phải điểm năng lực đo khách quan.",
+      "basis": "current_task_knowledge_gap",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false
+    },
+    {
+      "id": "IAC-E02",
+      "participant": "P2",
+      "page": 3,
+      "anchor": "You need a community who creates those plugins",
+      "codes": [],
+      "paraphrase_vi": "P2 đề xuất cộng đồng xây dựng plugin. Đề xuất có thư viện dùng chung chưa chứng minh cảm giác gắn kết đã trải nghiệm.",
+      "basis": "hypothetical_resource_support",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false
+    },
+    {
+      "id": "IAC-E03",
+      "participant": "P3",
+      "page": 4,
+      "anchor": "The tooling is good and mature enough",
+      "codes": [],
+      "paraphrase_vi": "P3 cân nhắc dùng công cụ nếu đủ trưởng thành. Chấp nhận công cụ có điều kiện không đồng nghĩa tự nguyện nội tâm hóa giá trị bảo mật.",
+      "basis": "conditional_tool_adoption",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false
+    },
+    {
+      "id": "IAC-E04",
+      "participant": "P4",
+      "page": 3,
+      "anchor": "we know what we need to achieve, but we do not know how",
+      "codes": [
+        "COMPETENCE_GAP"
+      ],
+      "paraphrase_vi": "P4 nói nhóm biết mục tiêu bảo mật nhưng chưa biết cách triển khai hướng dẫn thành thay đổi kỹ thuật.",
+      "basis": "current_collective_task_knowledge_gap",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false
+    },
+    {
+      "id": "IAC-E05",
+      "participant": "P5",
+      "page": 2,
+      "anchor": "We did this by asking around and by going into Docker",
+      "codes": [
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "P5 đã hỏi người khác để tìm hiểu các thành phần Docker. Có trao đổi thông tin về kiến trúc, chưa đủ suy ra tăng cảm nhận năng lực hay gắn kết về bảo mật.",
+      "basis": "reported_architecture_information_exchange",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false
+    },
+    {
+      "id": "IAC-E06",
+      "participant": "P6",
+      "page": 3,
+      "anchor": "also something I haven't no idea",
+      "codes": [],
+      "paraphrase_vi": "P6 không biết cách tổ chức xử lý vi phạm. Vì việc này có thể ngoài vai trò của người trả lời, không suy ra người đó thiếu năng lực bảo mật.",
+      "basis": "role_knowledge_limit",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false
+    },
+    {
+      "id": "IAC-E07",
+      "participant": "P7",
+      "page": 4,
+      "anchor": "these persons can sit together with experts coding the rules",
+      "codes": [
+        "LEARNING_COLLAB"
+      ],
+      "paraphrase_vi": "P7 hình dung chuyên gia bảo mật và người viết mã cùng làm quy tắc. Đây là cách phối hợp được đề xuất, chưa phải thay đổi gắn kết đã quan sát.",
+      "basis": "proposed_collaboration",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false
+    },
+    {
+      "id": "IAC-E08",
+      "participant": "P8",
+      "page": 3,
+      "anchor": "it's easy to just ask the human that did that and they explain it to you",
+      "codes": [
+        "LEARNING_COLLAB",
+        "RELATEDNESS_SUPPORT"
+      ],
+      "paraphrase_vi": "P8 mô tả có thể hỏi người đã làm hệ thống và được họ giải thích. Bằng chứng về hỗ trợ trong công việc kiến trúc; chưa chứng minh quan hệ dẫn tới tự chủ bảo mật.",
+      "basis": "reported_colleague_explanation",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false
+    },
+    {
+      "id": "IAC-E09",
+      "participant": "P9",
+      "page": 2,
+      "anchor": "it's also raising awareness",
+      "codes": [],
+      "paraphrase_vi": "P9 kỳ vọng công cụ giúp nâng nhận thức. Không biến kỳ vọng sau xem video thành mức nhận thức đã tăng hoặc hành vi bảo mật đã thay đổi.",
+      "basis": "anticipated_awareness",
+      "source_kind": "author_prepared_answer_document",
+      "coding_status": "assistant_draft_not_independent_rater",
+      "security_internalization_established": false
+    }
+  ]
+}

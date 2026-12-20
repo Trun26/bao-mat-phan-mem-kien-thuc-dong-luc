@@ -1,0 +1,18 @@
+{
+  "checked_on": "2026-12-15",
+  "http_api": true,
+  "static_resources": true,
+  "render_aggregate_results": true,
+  "html_has_no_undefined_or_nan": true,
+  "source_compatibility_records": 14,
+  "gbl_response_rows": 1071,
+  "gbl_archive_not_exposed": true,
+  "cohort_ns": [
+    192,
+    148
+  ],
+  "training_sjt_n": 154,
+  "training_sample_matches_paper": true,
+  "complete_model_validation_claim": false,
+  "visual_browser_check": false
+}

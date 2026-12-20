@@ -1,0 +1,8 @@
+# Source manifests verify exact file bytes, including line endings.
+# Keep original bytes on Windows, Linux and macOS.
+* -text
+*.png binary
+*.pdf binary
+*.xlsx binary
+*.zip binary
+*.docx binary

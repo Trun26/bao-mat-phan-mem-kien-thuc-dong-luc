@@ -1,0 +1,43 @@
+{
+  "doi": "10.1038/s41598-025-27024-7",
+  "title": "Factors influencing the adoption of secure software engineering practices in pre-adoption and post-adoption phases",
+  "publisher": "Springer Science and Business Media LLC",
+  "venue": "Scientific Reports",
+  "type": "journal-article",
+  "authors": [
+    {
+      "given": "Anže",
+      "family": "Mihelič"
+    },
+    {
+      "given": "Tomaž",
+      "family": "Hovelja"
+    },
+    {
+      "given": "Simon",
+      "family": "Vrhovec"
+    }
+  ],
+  "published": [
+    [
+      2025,
+      11,
+      28
+    ]
+  ],
+  "url": "https://doi.org/10.1038/s41598-025-27024-7",
+  "links": [
+    {
+      "url": "https://www.nature.com/articles/s41598-025-27024-7.pdf",
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-025-27024-7",
+      "content_type": "text/html"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-025-27024-7.pdf",
+      "content_type": "application/pdf"
+    }
+  ]
+}

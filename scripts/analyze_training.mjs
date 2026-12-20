@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';import {analyzeTraining} from '../lib/training.mjs';
+const root=new URL('../',import.meta.url),r=await analyzeTraining();
+await fs.writeFile(new URL('results/training_checks.json',root),JSON.stringify(r,null,2)+'\n');
+const lines=['wave,group,n,mean_score,sd'];for(const w of r.sjt.waves)lines.push([w.wave,w.group,w.n,w.mean,w.sd].join(','));
+await fs.writeFile(new URL('results/training_sjt_descriptives.csv',root),lines.join('\n')+'\n');
+console.log('Đã đọc hai tệp thuộc một nghiên cứu, mỗi tệp '+r.sjt.raw_n+' dòng; không ghép dòng theo thứ tự.');
+console.log('SJT: '+r.sjt.screened_n+' sau lọc thời gian; nhóm 0/1 = '+r.sjt.group_counts[0]+'/'+r.sjt.group_counts[1]+'. Khớp mẫu công bố: '+r.sjt.matches_published_sample);
+console.log('Sai khác tổng điểm lưu so với tổng các thành phần: '+r.sjt.score_sum_audit.mismatched_totals+'/'+r.sjt.score_sum_audit.compared_totals);
+console.log('Động lực: số người đủ 5 thang trước/sau/theo dõi = '+r.motivation.waves.map(w=>w.complete_five_scales_n).join('/'));
+console.log('Đây là kiểm tra dữ liệu và mô tả từng phần; chưa kiểm chứng toàn bộ mô hình Assal.');

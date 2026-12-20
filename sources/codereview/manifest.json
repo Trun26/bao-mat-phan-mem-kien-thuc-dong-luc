@@ -1,0 +1,272 @@
+{
+  "id": "braz_bacchelli_2022",
+  "title": "Software Security during Modern Code Review: The Developer’s Perspective",
+  "authors": [
+    "Larissa Braz",
+    "Alberto Bacchelli"
+  ],
+  "paper_doi": "10.1145/3540250.3549135",
+  "dataset_doi": "10.5281/zenodo.6969369",
+  "dataset_url": "https://zenodo.org/records/6969369",
+  "publication_url": "https://2022.esec-fse.org/details/fse-2022-research-papers/57/Software-Security-during-Modern-Code-Review-The-Developer-s-Perspective",
+  "version": "v3",
+  "license": "CC-BY-4.0 (Zenodo record)",
+  "downloaded_on": "2026-12-14",
+  "archive_md5": "e815aa6b4c414171e97fafaff055c60f",
+  "archive_sha256": "a84f38b6c472c283519dd9aa4ec72a713dfb9e2988c7600352e9ee43c45612b7",
+  "raw_survey_sha256": "344b720917df55a3269aabafc87398c53d8b5bd1730c5fffd53709a09ea2003a",
+  "curation": {
+    "raw_observed_respondents": 202,
+    "qualtrics_nonrespondent_rows": 3,
+    "fields_removed": "Dates, timestamps, language/location metadata, free text and source PaperID omitted. Kept categorical review/security items and an exclusion flag; new row numbers have no identity meaning.",
+    "qualifying_exclusion": "Public author script removes PaperID R79 and R84; flag is prepared before removing source IDs.",
+    "author_script_execution": false
+  },
+  "published_survey_n": 182,
+  "published_interview_n": 10,
+  "transcripts": [
+    {
+      "participant": "CR1",
+      "file_participant_number": 1,
+      "pdf": "sources/codereview/interviews/participant1.pdf",
+      "pdf_sha256": "85e9fed681fac204a88e26f96ce0d423f88d5cba075f81b6f9e70921a41171ec",
+      "pages": 31,
+      "text": null,
+      "text_readable": false,
+      "invalid_control_characters": 27043,
+      "language": "not_assessed_from_corrupt_text",
+      "status": "PDF visually readable; extraction font encoding broken, excluded from text-based evidence"
+    },
+    {
+      "participant": "CR2",
+      "file_participant_number": 2,
+      "pdf": "sources/codereview/interviews/participant2.pdf",
+      "pdf_sha256": "cc6bcae80a4dffa7f454aa86f11bc0a9c60f048292655fe9553d65368ee1f360",
+      "pages": 18,
+      "text": null,
+      "text_readable": false,
+      "invalid_control_characters": 13610,
+      "language": "not_assessed_from_corrupt_text",
+      "status": "PDF visually readable; extraction font encoding broken, excluded from text-based evidence"
+    },
+    {
+      "participant": "CR3",
+      "file_participant_number": 3,
+      "pdf": "sources/codereview/interviews/participant3.pdf",
+      "pdf_sha256": "1a826b4631a02a6f9df255e1139888cf5fc66c5954edfc3ec3f038721225a9dc",
+      "pages": 22,
+      "text": null,
+      "text_readable": false,
+      "invalid_control_characters": 13105,
+      "language": "not_assessed_from_corrupt_text",
+      "status": "PDF visually readable; extraction font encoding broken, excluded from text-based evidence"
+    },
+    {
+      "participant": "CR4",
+      "file_participant_number": 4,
+      "pdf": "sources/codereview/interviews/participant4.pdf",
+      "pdf_sha256": "fb7412a26bba48c7597a847924d2d8a0946bb91f57a559ed04dbb877498456a0",
+      "pages": 16,
+      "text": null,
+      "text_readable": false,
+      "invalid_control_characters": 11823,
+      "language": "not_assessed_from_corrupt_text",
+      "status": "PDF visually readable; extraction font encoding broken, excluded from text-based evidence"
+    },
+    {
+      "participant": "CR5",
+      "file_participant_number": 5,
+      "pdf": "sources/codereview/interviews/participant5.pdf",
+      "pdf_sha256": "cc30e16afb4bf69c014301a7484fc3204de9c2b6f82bc13a64c1927d14beb9ae",
+      "pages": 18,
+      "text": "sources/codereview/interviews/participant5.txt",
+      "text_readable": true,
+      "invalid_control_characters": 0,
+      "language": "en",
+      "status": "available_for_targeted_reading"
+    },
+    {
+      "participant": "CR6",
+      "file_participant_number": 6,
+      "pdf": "sources/codereview/interviews/participant6.pdf",
+      "pdf_sha256": "d32d5777cc3bed69a695a67a97d6150ce61b09f7a2fb90efa4080d6bebdc88a5",
+      "pages": 25,
+      "text": "sources/codereview/interviews/participant6.txt",
+      "text_readable": true,
+      "invalid_control_characters": 0,
+      "language": "pt",
+      "status": "available_for_targeted_reading"
+    },
+    {
+      "participant": "CR7",
+      "file_participant_number": 7,
+      "pdf": "sources/codereview/interviews/participant7.pdf",
+      "pdf_sha256": "7682b6b7e84ad3e397dbe5246348a66fb95dbcf33fd7e9db879229920e4382b2",
+      "pages": 16,
+      "text": "sources/codereview/interviews/participant7.txt",
+      "text_readable": true,
+      "invalid_control_characters": 0,
+      "language": "pt",
+      "status": "available_for_targeted_reading"
+    },
+    {
+      "participant": "CR8",
+      "file_participant_number": 8,
+      "pdf": "sources/codereview/interviews/participant8.pdf",
+      "pdf_sha256": "bed1fdaaa024fd5639cdf2da32ef233624c103b0fcc79661e8da6546a19cf95d",
+      "pages": 13,
+      "text": "sources/codereview/interviews/participant8.txt",
+      "text_readable": true,
+      "invalid_control_characters": 0,
+      "language": "pt",
+      "status": "available_for_targeted_reading"
+    },
+    {
+      "participant": "CR9",
+      "file_participant_number": 9,
+      "pdf": "sources/codereview/interviews/participant9.pdf",
+      "pdf_sha256": "c8a06edf35616f80e55a91f1752685048b12dc413aac4276782eb523a3fc4de4",
+      "pages": 12,
+      "text": "sources/codereview/interviews/participant9.txt",
+      "text_readable": true,
+      "invalid_control_characters": 0,
+      "language": "pt",
+      "status": "available_for_targeted_reading"
+    },
+    {
+      "participant": "CR10",
+      "file_participant_number": 10,
+      "pdf": "sources/codereview/interviews/participant10.pdf",
+      "pdf_sha256": "977b5d2bc984680d42292a035861cb3eef93b6ef18ea327ba33df71a37f20335",
+      "pages": 30,
+      "text": "sources/codereview/interviews/participant10.txt",
+      "text_readable": true,
+      "invalid_control_characters": 0,
+      "language": "pt",
+      "status": "available_for_targeted_reading"
+    }
+  ],
+  "files": [
+    {
+      "path": "sources/codereview/interviews/participant1.pdf",
+      "sha256": "85e9fed681fac204a88e26f96ce0d423f88d5cba075f81b6f9e70921a41171ec",
+      "bytes": 679426
+    },
+    {
+      "path": "sources/codereview/interviews/participant2.pdf",
+      "sha256": "cc6bcae80a4dffa7f454aa86f11bc0a9c60f048292655fe9553d65368ee1f360",
+      "bytes": 325235
+    },
+    {
+      "path": "sources/codereview/interviews/participant3.pdf",
+      "sha256": "1a826b4631a02a6f9df255e1139888cf5fc66c5954edfc3ec3f038721225a9dc",
+      "bytes": 370069
+    },
+    {
+      "path": "sources/codereview/interviews/participant4.pdf",
+      "sha256": "fb7412a26bba48c7597a847924d2d8a0946bb91f57a559ed04dbb877498456a0",
+      "bytes": 282149
+    },
+    {
+      "path": "sources/codereview/interviews/participant5.pdf",
+      "sha256": "cc30e16afb4bf69c014301a7484fc3204de9c2b6f82bc13a64c1927d14beb9ae",
+      "bytes": 116875
+    },
+    {
+      "path": "sources/codereview/interviews/participant5.txt",
+      "sha256": "b070aabd28cf6c705d94e1928df880e069da9eb315d9c7dec0fd59c6f740762e",
+      "bytes": 22068
+    },
+    {
+      "path": "sources/codereview/interviews/participant6.pdf",
+      "sha256": "d32d5777cc3bed69a695a67a97d6150ce61b09f7a2fb90efa4080d6bebdc88a5",
+      "bytes": 183769
+    },
+    {
+      "path": "sources/codereview/interviews/participant6.txt",
+      "sha256": "64e5be7911f8d075e920f9ec8504b024493faf819a4a2de30089cce0d02029d7",
+      "bytes": 38705
+    },
+    {
+      "path": "sources/codereview/interviews/participant7.pdf",
+      "sha256": "7682b6b7e84ad3e397dbe5246348a66fb95dbcf33fd7e9db879229920e4382b2",
+      "bytes": 108279
+    },
+    {
+      "path": "sources/codereview/interviews/participant7.txt",
+      "sha256": "1a7f6f079e10a615773d8ba9a03a9c8cf32b81fcbee821e48899f6d8046dafb6",
+      "bytes": 24516
+    },
+    {
+      "path": "sources/codereview/interviews/participant8.pdf",
+      "sha256": "bed1fdaaa024fd5639cdf2da32ef233624c103b0fcc79661e8da6546a19cf95d",
+      "bytes": 89206
+    },
+    {
+      "path": "sources/codereview/interviews/participant8.txt",
+      "sha256": "20a712d896b735923ef26d1796c3d2f7255e75a03a890bc530fe8920cb23d6f8",
+      "bytes": 19225
+    },
+    {
+      "path": "sources/codereview/interviews/participant9.pdf",
+      "sha256": "c8a06edf35616f80e55a91f1752685048b12dc413aac4276782eb523a3fc4de4",
+      "bytes": 79819
+    },
+    {
+      "path": "sources/codereview/interviews/participant9.txt",
+      "sha256": "7449c5290c89753ff8dc486aaa824ba40ea4ddffd006b69311bb678751b3df89",
+      "bytes": 15643
+    },
+    {
+      "path": "sources/codereview/interviews/participant10.pdf",
+      "sha256": "977b5d2bc984680d42292a035861cb3eef93b6ef18ea327ba33df71a37f20335",
+      "bytes": 224424
+    },
+    {
+      "path": "sources/codereview/interviews/participant10.txt",
+      "sha256": "94e6eb33e3fe04e79851e3010b8e56c422dce5de2ea5d4f180b1d67c84624e63",
+      "bytes": 45366
+    },
+    {
+      "path": "sources/codereview/survey.pdf",
+      "sha256": "083bf5b568e37a66c5c168c07e685c99fcfd1416a02f553ea980e4c1f6fb562f",
+      "bytes": 288855
+    },
+    {
+      "path": "sources/codereview/survey.txt",
+      "sha256": "fb4b120e53ddd4560a5950df925adb7f9947717f0d6f6fc2f44ec941c806d5c7",
+      "bytes": 9155
+    },
+    {
+      "path": "sources/codereview/cards.csv",
+      "sha256": "740223c030b65444d25eb313c4d91510b6b41cd9b0e1365e18e247eac7a8ceae",
+      "bytes": 7439
+    },
+    {
+      "path": "sources/codereview/author_scripts.R",
+      "sha256": "9ca8d36813ce95cc8a104d07f7f7d8872c14f8560386a896b2cf32f69539ae20",
+      "bytes": 42106
+    },
+    {
+      "path": "data/codereview/survey_items.csv",
+      "sha256": "377b07ba68bfa33a83489d901dbc67845eebccba2741494ec71fcd827c0d3363"
+    },
+    {
+      "path": "data/codereview/item_mapping.json",
+      "sha256": "5bd5c8cd7cde9e80dbde73c5ad7143960978becd779c04f40d5de4e76ffa0f20"
+    },
+    {
+      "path": "data/codereview/evidence_draft.json",
+      "sha256": "ba8d399a31cecacc988d87ee128e4a127c53d4d336a686215e3cefaaa21f714f"
+    }
+  ],
+  "independent_studies_count": 1,
+  "full_assal_validation": false,
+  "limits": [
+    "Not Assal original transcripts.",
+    "Survey does not contain validated direct scales jointly measuring competence, relatedness and autonomy.",
+    "Archive data yield a different sample count than the paper/script comments. Cause unresolved.",
+    "Interview transcript PDFs include author annotations; analyst should distinguish participant speech, interviewer prompts and existing code labels.",
+    "Assistant labels are drafts on selected excerpts; no second coder, agreement statistic, causal validation or classification accuracy."
+  ]
+}

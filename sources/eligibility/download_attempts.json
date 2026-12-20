@@ -1,0 +1,30 @@
+[
+  {
+    "name": "cyber_snake_source.html",
+    "url": "https://raw.githubusercontent.com/pandejeetendra-rgb/cyber-snake-game/main/index.html",
+    "http_status": 200,
+    "bytes": 7926,
+    "md5": "5515a510c15a2a3216d04fc3407f7efb",
+    "sha256": "e813e582337f417f2bb8639f304339f5045f76d4718935fe408af508f19179f7",
+    "download_verified": true
+  },
+  {
+    "name": "gbl_replication.zip",
+    "url": "https://zenodo.org/records/17405933/files/GBL_Replication_Dataset_Zenodo.zip?download=1",
+    "http_status": 403,
+    "bytes": 763,
+    "md5": "786aa71cbb573321696861e8fcefd767",
+    "sha256": "860236020d84176beccd89f34ea768f23fff4be56d64ed54617bce807155d55d",
+    "expected_md5": "0e8bc8b11cc0e3f1ec88ea29f7bbb0af",
+    "download_verified": false
+  },
+  {
+    "name": "reittinger2025.pdf",
+    "url": "https://epub.uni-regensburg.de/79373/23/Reittinger%20emerald.pdf",
+    "http_status": 200,
+    "bytes": 460493,
+    "md5": "1397e37a20d11c5c041cfeac213d916e",
+    "sha256": "ed297bc05d2e75a8ceb6ffebbbaeaa57c615abbfd5f82947f1f742e2c1605618",
+    "download_verified": true
+  }
+]

@@ -1,0 +1,82 @@
+AnswerOption,Count,Percentage
+"Secure communications,Two-factor authentication,Data encryption,Secure storage of information,App hardening/obfuscation,Permissions,Authentication,Biometric Authentication",7,5.11%
+"Secure communications,Data encryption,Secure storage of information,App hardening/obfuscation,Permissions,Authentication,Biometric Authentication",6,4.38%
+"Secure communications,Data encryption,Secure storage of information,Permissions,Authentication",5,3.65%
+"Secure communications,Data encryption,Secure storage of information,Permissions,Authentication,Biometric Authentication",5,3.65%
+"Data encryption,Secure storage of information,Permissions,Authentication,Biometric Authentication",4,2.92%
+"Secure communications,Data encryption,Secure storage of information,App hardening/obfuscation,Permissions,Authentication",4,2.92%
+"Data encryption,Secure storage of information,Permissions,Authentication",3,2.19%
+Other,3,2.19%
+"Permissions,Authentication",3,2.19%
+"Secure communications,Data encryption,App hardening/obfuscation,Permissions,Authentication",3,2.19%
+"Secure storage of information,Permissions,Authentication",3,2.19%
+"Secure storage of information,Permissions,Authentication,Biometric Authentication",3,2.19%
+"Data encryption,App hardening/obfuscation,Permissions,Authentication,Biometric Authentication",2,1.46%
+"Data encryption,Secure storage of information,App hardening/obfuscation,Permissions,Authentication",2,1.46%
+"Data encryption,Secure storage of information,Authentication",2,1.46%
+Permissions,2,1.46%
+"Secure communications,Data encryption,Secure storage of information,Authentication,Biometric Authentication",2,1.46%
+"Secure communications,Secure storage of information,App hardening/obfuscation,Permissions,Authentication",2,1.46%
+"Secure communications,Secure storage of information,App hardening/obfuscation,Permissions,Authentication,Biometric Authentication",2,1.46%
+"Secure communications,Secure storage of information,Authentication",2,1.46%
+"Secure communications,Secure storage of information,Permissions,Authentication",2,1.46%
+"Secure communications,Two-factor authentication,Data encryption,Permissions,Authentication,Biometric Authentication",2,1.46%
+"Secure communications,Two-factor authentication,Data encryption,Secure storage of information,App hardening/obfuscation,Permissions,Authentication",2,1.46%
+"Secure communications,Two-factor authentication,Data encryption,Secure storage of information,Permissions,Authentication",2,1.46%
+"Secure communications,Two-factor authentication,Data encryption,Secure storage of information,Permissions,Authentication,Biometric Authentication",2,1.46%
+"Secure communications,Two-factor authentication,Secure storage of information,Permissions,Authentication",2,1.46%
+Secure storage of information,2,1.46%
+"Secure storage of information,App hardening/obfuscation,Permissions,Authentication",2,1.46%
+"Two-factor authentication,Data encryption,Permissions,Authentication,Biometric Authentication",2,1.46%
+"Two-factor authentication,Data encryption,Secure storage of information,App hardening/obfuscation,Permissions,Authentication,Biometric Authentication",2,1.46%
+"Two-factor authentication,Data encryption,Secure storage of information,Permissions,Authentication,Biometric Authentication",2,1.46%
+"Two-factor authentication,Permissions,Authentication",2,1.46%
+App hardening/obfuscation,1,0.73%
+"App hardening/obfuscation,Authentication",1,0.73%
+"App hardening/obfuscation,Permissions",1,0.73%
+"App hardening/obfuscation,Permissions,Authentication",1,0.73%
+"App hardening/obfuscation,Permissions,Authentication,Biometric Authentication",1,0.73%
+"Authentication,Biometric Authentication",1,0.73%
+Data encryption,1,0.73%
+"Data encryption,App hardening/obfuscation,Authentication,Biometric Authentication,Other",1,0.73%
+"Data encryption,Authentication,Biometric Authentication",1,0.73%
+"Data encryption,Permissions,Authentication",1,0.73%
+"Data encryption,Secure storage of information,App hardening/obfuscation",1,0.73%
+"Data encryption,Secure storage of information,App hardening/obfuscation,Permissions,Authentication,Biometric Authentication",1,0.73%
+"Permissions,Authentication,Biometric Authentication",1,0.73%
+"Permissions,Other",1,0.73%
+"Secure communications,App hardening/obfuscation,Permissions,Authentication",1,0.73%
+"Secure communications,Data encryption,Permissions,Biometric Authentication",1,0.73%
+"Secure communications,Data encryption,Secure storage of information",1,0.73%
+"Secure communications,Data encryption,Secure storage of information,App hardening/obfuscation",1,0.73%
+"Secure communications,Data encryption,Secure storage of information,App hardening/obfuscation,Authentication,Biometric Authentication",1,0.73%
+"Secure communications,Data encryption,Secure storage of information,App hardening/obfuscation,Permissions,Biometric Authentication",1,0.73%
+"Secure communications,Data encryption,Secure storage of information,Authentication",1,0.73%
+"Secure communications,Permissions,Authentication",1,0.73%
+"Secure communications,Permissions,Authentication,Biometric Authentication",1,0.73%
+"Secure communications,Secure storage of information",1,0.73%
+"Secure communications,Secure storage of information,Permissions,Authentication,Biometric Authentication",1,0.73%
+"Secure communications,Two-factor authentication,Data encryption,App hardening/obfuscation,Permissions,Authentication",1,0.73%
+"Secure communications,Two-factor authentication,Data encryption,App hardening/obfuscation,Permissions,Authentication,Biometric Authentication",1,0.73%
+"Secure communications,Two-factor authentication,Data encryption,App hardening/obfuscation,Permissions,Authentication,Biometric Authentication,Other",1,0.73%
+"Secure communications,Two-factor authentication,Data encryption,Permissions",1,0.73%
+"Secure communications,Two-factor authentication,Data encryption,Secure storage of information,App hardening/obfuscation,Authentication,Biometric Authentication",1,0.73%
+"Secure communications,Two-factor authentication,Data encryption,Secure storage of information,App hardening/obfuscation,Permissions,Authentication,Biometric Authentication,Other",1,0.73%
+"Secure communications,Two-factor authentication,Data encryption,Secure storage of information,Authentication",1,0.73%
+"Secure communications,Two-factor authentication,Data encryption,Secure storage of information,Biometric Authentication",1,0.73%
+"Secure communications,Two-factor authentication,Permissions,Authentication,Biometric Authentication",1,0.73%
+"Secure communications,Two-factor authentication,Secure storage of information,App hardening/obfuscation,Permissions,Authentication,Biometric Authentication",1,0.73%
+"Secure storage of information,Authentication",1,0.73%
+"Secure storage of information,Authentication,Biometric Authentication",1,0.73%
+"Secure storage of information,Permissions,Biometric Authentication",1,0.73%
+"Two-factor authentication,Data encryption,App hardening/obfuscation,Permissions,Authentication",1,0.73%
+"Two-factor authentication,Data encryption,Authentication,Biometric Authentication",1,0.73%
+"Two-factor authentication,Data encryption,Permissions",1,0.73%
+"Two-factor authentication,Data encryption,Permissions,Authentication",1,0.73%
+"Two-factor authentication,Data encryption,Secure storage of information,App hardening/obfuscation,Authentication,Biometric Authentication",1,0.73%
+"Two-factor authentication,Data encryption,Secure storage of information,Other",1,0.73%
+"Two-factor authentication,Data encryption,Secure storage of information,Permissions,Authentication",1,0.73%
+"Two-factor authentication,Secure storage of information,Authentication",1,0.73%
+"Two-factor authentication,Secure storage of information,Permissions,Authentication",1,0.73%
+"Two-factor authentication,Secure storage of information,Permissions,Authentication,Biometric Authentication",1,0.73%
+Total,137,100.00%

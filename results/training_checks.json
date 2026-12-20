@@ -1,0 +1,676 @@
+{
+  "checked_on": "2026-12-14",
+  "base_paper_doi": "10.1093/cybsec/tyaf005",
+  "whole_assal_model_validated": false,
+  "independent_study_count": 1,
+  "motivation": {
+    "raw_n": 184,
+    "waves": [
+      {
+        "wave": 0,
+        "scales": [
+          {
+            "construct": "amotivation",
+            "group": 0,
+            "n": 87,
+            "mean": 2.145593869731801,
+            "sd": 0.9694308906492144,
+            "alpha": 0.853154035775235
+          },
+          {
+            "construct": "amotivation",
+            "group": 1,
+            "n": 97,
+            "mean": 2.213058419243987,
+            "sd": 0.975611829650242,
+            "alpha": 0.7889056036103798
+          },
+          {
+            "construct": "external_regulation",
+            "group": 0,
+            "n": 87,
+            "mean": 3.160919540229884,
+            "sd": 1.0523900066083338,
+            "alpha": 0.8042720086888311
+          },
+          {
+            "construct": "external_regulation",
+            "group": 1,
+            "n": 97,
+            "mean": 3.1683848797250853,
+            "sd": 1.1246128051181274,
+            "alpha": 0.8258140598982042
+          },
+          {
+            "construct": "introjected_regulation",
+            "group": 0,
+            "n": 87,
+            "mean": 3.5488505747126435,
+            "sd": 1.0942762557618093,
+            "alpha": 0.729841597603966
+          },
+          {
+            "construct": "introjected_regulation",
+            "group": 1,
+            "n": 97,
+            "mean": 3.9097938144329896,
+            "sd": 1.1389102790436745,
+            "alpha": 0.7557763289523614
+          },
+          {
+            "construct": "identified_regulation",
+            "group": 0,
+            "n": 87,
+            "mean": 3.9540229885057463,
+            "sd": 1.1470357412537089,
+            "alpha": 0.7929026141135043
+          },
+          {
+            "construct": "identified_regulation",
+            "group": 1,
+            "n": 97,
+            "mean": 4.1786941580756,
+            "sd": 1.2398307229047734,
+            "alpha": 0.8541388518024038
+          },
+          {
+            "construct": "intrinsic_regulation",
+            "group": 0,
+            "n": 87,
+            "mean": 3.6858237547892734,
+            "sd": 1.1936051851787,
+            "alpha": 0.8000333555703806
+          },
+          {
+            "construct": "intrinsic_regulation",
+            "group": 1,
+            "n": 97,
+            "mean": 3.9587628865979387,
+            "sd": 1.2428105580650164,
+            "alpha": 0.8470582782275514
+          }
+        ],
+        "complete_five_scales_n": 184
+      },
+      {
+        "wave": 1,
+        "scales": [
+          {
+            "construct": "amotivation",
+            "group": 0,
+            "n": 59,
+            "mean": 2.3107344632768356,
+            "sd": 0.9261306784890284,
+            "alpha": 0.8858267716535434
+          },
+          {
+            "construct": "amotivation",
+            "group": 1,
+            "n": 68,
+            "mean": 2.073529411764706,
+            "sd": 0.9989141504907851,
+            "alpha": 0.9436636930221187
+          },
+          {
+            "construct": "external_regulation",
+            "group": 0,
+            "n": 59,
+            "mean": 3.240112994350283,
+            "sd": 1.0487500252036395,
+            "alpha": 0.824756450374919
+          },
+          {
+            "construct": "external_regulation",
+            "group": 1,
+            "n": 68,
+            "mean": 3.264705882352942,
+            "sd": 1.119047841429341,
+            "alpha": 0.8998831502687542
+          },
+          {
+            "construct": "introjected_regulation",
+            "group": 0,
+            "n": 59,
+            "mean": 3.690677966101695,
+            "sd": 1.288492656378227,
+            "alpha": 0.8438577191052438
+          },
+          {
+            "construct": "introjected_regulation",
+            "group": 1,
+            "n": 68,
+            "mean": 3.827205882352941,
+            "sd": 0.9641496842794819,
+            "alpha": 0.8038998666922457
+          },
+          {
+            "construct": "identified_regulation",
+            "group": 0,
+            "n": 59,
+            "mean": 3.9096045197740117,
+            "sd": 1.2862826365054405,
+            "alpha": 0.8864706805871734
+          },
+          {
+            "construct": "identified_regulation",
+            "group": 1,
+            "n": 68,
+            "mean": 4.470588235294119,
+            "sd": 0.923680169277534,
+            "alpha": 0.8523039103590213
+          },
+          {
+            "construct": "intrinsic_regulation",
+            "group": 0,
+            "n": 59,
+            "mean": 3.2711864406779663,
+            "sd": 1.2525446532234776,
+            "alpha": 0.9126412517074377
+          },
+          {
+            "construct": "intrinsic_regulation",
+            "group": 1,
+            "n": 68,
+            "mean": 4.05392156862745,
+            "sd": 1.0215104319483288,
+            "alpha": 0.9364526608549326
+          }
+        ],
+        "complete_five_scales_n": 127
+      },
+      {
+        "wave": 2,
+        "scales": [
+          {
+            "construct": "amotivation",
+            "group": 0,
+            "n": 43,
+            "mean": 2.4496124031007755,
+            "sd": 0.9283418708969717,
+            "alpha": 0.8928469446030844
+          },
+          {
+            "construct": "amotivation",
+            "group": 1,
+            "n": 48,
+            "mean": 2.0277777777777772,
+            "sd": 0.9744570733821275,
+            "alpha": 0.9130705394190874
+          },
+          {
+            "construct": "external_regulation",
+            "group": 0,
+            "n": 43,
+            "mean": 3.1937984496124034,
+            "sd": 0.9799107996861012,
+            "alpha": 0.846900528592023
+          },
+          {
+            "construct": "external_regulation",
+            "group": 1,
+            "n": 48,
+            "mean": 3.006944444444445,
+            "sd": 1.0707580738149372,
+            "alpha": 0.8782593754027233
+          },
+          {
+            "construct": "introjected_regulation",
+            "group": 0,
+            "n": 43,
+            "mean": 3.6511627906976742,
+            "sd": 1.0912797408860007,
+            "alpha": 0.8077027393544887
+          },
+          {
+            "construct": "introjected_regulation",
+            "group": 1,
+            "n": 48,
+            "mean": 3.6875,
+            "sd": 0.9347032752515407,
+            "alpha": 0.7875021139861321
+          },
+          {
+            "construct": "identified_regulation",
+            "group": 0,
+            "n": 43,
+            "mean": 3.8062015503875974,
+            "sd": 1.1801545906707043,
+            "alpha": 0.8575404187649087
+          },
+          {
+            "construct": "identified_regulation",
+            "group": 1,
+            "n": 48,
+            "mean": 4.430555555555555,
+            "sd": 1.1968404688842296,
+            "alpha": 0.9390730298445882
+          },
+          {
+            "construct": "intrinsic_regulation",
+            "group": 0,
+            "n": 43,
+            "mean": 3.341085271317829,
+            "sd": 1.2567034479334185,
+            "alpha": 0.8858589793533306
+          },
+          {
+            "construct": "intrinsic_regulation",
+            "group": 1,
+            "n": 48,
+            "mean": 3.743055555555557,
+            "sd": 1.175477536547717,
+            "alpha": 0.9144893958296204
+          }
+        ],
+        "complete_five_scales_n": 91
+      }
+    ],
+    "paired_changes": [
+      {
+        "from": 0,
+        "to": 1,
+        "construct": "amotivation",
+        "group": 0,
+        "n": 59,
+        "mean": 0.16949152542372886,
+        "sd": 1.1685090237257374
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "construct": "amotivation",
+        "group": 1,
+        "n": 68,
+        "mean": -0.21568627450980396,
+        "sd": 1.2732282338985912
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "construct": "external_regulation",
+        "group": 0,
+        "n": 59,
+        "mean": 0.16101694915254233,
+        "sd": 1.3206893669301392
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "construct": "external_regulation",
+        "group": 1,
+        "n": 68,
+        "mean": 0.22303921568627447,
+        "sd": 1.423450335444591
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "construct": "introjected_regulation",
+        "group": 0,
+        "n": 59,
+        "mean": 0.24152542372881355,
+        "sd": 1.3794724298395082
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "construct": "introjected_regulation",
+        "group": 1,
+        "n": 68,
+        "mean": 0.03676470588235294,
+        "sd": 1.0817901708099893
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "construct": "identified_regulation",
+        "group": 0,
+        "n": 59,
+        "mean": 0.07344632768361598,
+        "sd": 1.5986917503642293
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "construct": "identified_regulation",
+        "group": 1,
+        "n": 68,
+        "mean": 0.357843137254902,
+        "sd": 1.16088285793731
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "construct": "intrinsic_regulation",
+        "group": 0,
+        "n": 59,
+        "mean": -0.3672316384180791,
+        "sd": 1.325689172688411
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "construct": "intrinsic_regulation",
+        "group": 1,
+        "n": 68,
+        "mean": 0.16176470588235292,
+        "sd": 1.1963080950316358
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "construct": "amotivation",
+        "group": 0,
+        "n": 43,
+        "mean": 0.2480620155038759,
+        "sd": 1.2495354126175293
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "construct": "amotivation",
+        "group": 1,
+        "n": 48,
+        "mean": -0.1597222222222222,
+        "sd": 1.0762635288855333
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "construct": "external_regulation",
+        "group": 0,
+        "n": 43,
+        "mean": -0.04263565891472869,
+        "sd": 1.2951338633065508
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "construct": "external_regulation",
+        "group": 1,
+        "n": 48,
+        "mean": -0.055555555555555525,
+        "sd": 1.5812634224038415
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "construct": "introjected_regulation",
+        "group": 0,
+        "n": 43,
+        "mean": 0.14534883720930233,
+        "sd": 1.360838937387713
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "construct": "introjected_regulation",
+        "group": 1,
+        "n": 48,
+        "mean": -0.09895833333333333,
+        "sd": 1.144760942401612
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "construct": "identified_regulation",
+        "group": 0,
+        "n": 43,
+        "mean": -0.02325581395348834,
+        "sd": 1.5859758213847337
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "construct": "identified_regulation",
+        "group": 1,
+        "n": 48,
+        "mean": 0.3263888888888889,
+        "sd": 1.4116864205762556
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "construct": "intrinsic_regulation",
+        "group": 0,
+        "n": 43,
+        "mean": -0.29457364341085285,
+        "sd": 1.4202043640212798
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "construct": "intrinsic_regulation",
+        "group": 1,
+        "n": 48,
+        "mean": 0.062499999999999965,
+        "sd": 1.2541302921140645
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "construct": "amotivation",
+        "group": 0,
+        "n": 43,
+        "mean": 0.16279069767441862,
+        "sd": 0.9182802336022668
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "construct": "amotivation",
+        "group": 1,
+        "n": 48,
+        "mean": 0.0625,
+        "sd": 0.9764514564526546
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "construct": "external_regulation",
+        "group": 0,
+        "n": 43,
+        "mean": -0.10465116279069772,
+        "sd": 1.0229012943363425
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "construct": "external_regulation",
+        "group": 1,
+        "n": 48,
+        "mean": -0.17361111111111102,
+        "sd": 0.8717786588032759
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "construct": "introjected_regulation",
+        "group": 0,
+        "n": 43,
+        "mean": -0.029069767441860465,
+        "sd": 1.1156480370778497
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "construct": "introjected_regulation",
+        "group": 1,
+        "n": 48,
+        "mean": -0.1875,
+        "sd": 0.9087342143555648
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "construct": "identified_regulation",
+        "group": 0,
+        "n": 43,
+        "mean": -0.17054263565891464,
+        "sd": 1.1938379996612671
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "construct": "identified_regulation",
+        "group": 1,
+        "n": 48,
+        "mean": -0.04861111111111103,
+        "sd": 0.8364892958081268
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "construct": "intrinsic_regulation",
+        "group": 0,
+        "n": 43,
+        "mean": 0.06976744186046518,
+        "sd": 1.1281818953845428
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "construct": "intrinsic_regulation",
+        "group": 1,
+        "n": 48,
+        "mean": -0.1944444444444445,
+        "sd": 0.9984227119519713
+      }
+    ],
+    "scope": "Security-specific motivational regulations at three times, not competence/relatedness/autonomy-need scales. No full Assal validation. Composite calculations below require all items; these are our descriptive checks, not reproduction of an unavailable motivation-model analysis.",
+    "method": "All raw rows described, separately from SJT filtering; full scale items required. Paired changes use the same people with two observed complete scales. No imputation, pooling across waves, significance or causal claim. No author motivation analysis code was supplied in this node."
+  },
+  "sjt": {
+    "raw_n": 184,
+    "screened_n": 154,
+    "excluded_time_n": 30,
+    "group_counts": {
+      "0": 70,
+      "1": 84
+    },
+    "matches_published_sample": true,
+    "score_sum_audit": {
+      "compared_testlets": 1206,
+      "mismatched_testlets": 0,
+      "compared_totals": 402,
+      "mismatched_totals": 0
+    },
+    "waves": [
+      {
+        "wave": 0,
+        "group": 0,
+        "n": 70,
+        "mean": 22.957142857142856,
+        "sd": 6.125346992326027
+      },
+      {
+        "wave": 0,
+        "group": 1,
+        "n": 84,
+        "mean": 25.297619047619047,
+        "sd": 5.084300811782586
+      },
+      {
+        "wave": 1,
+        "group": 0,
+        "n": 42,
+        "mean": 20.952380952380953,
+        "sd": 6.112571535627613
+      },
+      {
+        "wave": 1,
+        "group": 1,
+        "n": 57,
+        "mean": 28.649122807017545,
+        "sd": 5.980597282851364
+      },
+      {
+        "wave": 2,
+        "group": 0,
+        "n": 31,
+        "mean": 24.29032258064516,
+        "sd": 4.7482877502463765
+      },
+      {
+        "wave": 2,
+        "group": 1,
+        "n": 43,
+        "mean": 28.27906976744186,
+        "sd": 6.580366111523224
+      }
+    ],
+    "paired_changes": [
+      {
+        "from": 0,
+        "to": 1,
+        "group": 0,
+        "n": 42,
+        "mean": -2.9523809523809526,
+        "sd": 5.600315239177605
+      },
+      {
+        "from": 0,
+        "to": 1,
+        "group": 1,
+        "n": 57,
+        "mean": 2.6491228070175437,
+        "sd": 5.252520578834289
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "group": 0,
+        "n": 31,
+        "mean": 0.45161290322580644,
+        "sd": 4.945292102443962
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "group": 1,
+        "n": 43,
+        "mean": 1.6744186046511629,
+        "sd": 6.116803282109585
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "group": 0,
+        "n": 31,
+        "mean": 2.6774193548387095,
+        "sd": 5.78150555232916
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "group": 1,
+        "n": 43,
+        "mean": -1.558139534883721,
+        "sd": 3.4661789417537174
+      }
+    ],
+    "scope": "Performance-based cybersecurity competence, not perceived competence-need in Assal. Recompute stored component sums and describe samples; no latent change score model or causal estimate reproduced.",
+    "screen": "All observed pre/post/follow completion times >7.5 minutes; missing wave times retained. Matches first filter in authors R script.",
+    "method": "Recompute each stored testlet from seven stored 0–2 scoring components; total is the strict sum of three testlets (0–42). Original item-answer scoring rules are not independently reimplemented. No missing-as-zero conversion. Descriptive observed-score changes only; not the published latent change score model, cluster-adjusted intervention effect or causal estimate."
+  },
+  "independence": "Two files from an apparently shared 184-row training study; count conservatively as one cohort. Do not join files by row order or treat waves/groups as independent datasets.",
+  "license": "No explicit reuse license in inspected OSF node metadata. Local research only; do not redistribute respondent extracts without clarifying terms.",
+  "privacy": "Only numeric scale items, scored test components, group indicator and completion times retained. Names, response IDs, participant codewords, dates, demographics, school/class identifiers and free text excluded.",
+  "coverage": {
+    "security_context": true,
+    "motivational_regulations": true,
+    "performance_competence": true,
+    "perceived_competence_need": false,
+    "relatedness_need": false,
+    "autonomy_need": false,
+    "full_assal": false
+  },
+  "limits": [
+    "Two files, trial arms and three waves are not separate independent datasets.",
+    "No cross-file participant join by row order.",
+    "SJT performance is distinct from perceived competence in Assal.",
+    "Motivation file lacks all three psychological-need scales.",
+    "Observed-score checks do not reproduce latent change score modeling or cluster-adjusted causal inference.",
+    "Sample is vocational apprentices, not a professional software-developer sample."
+  ]
+}

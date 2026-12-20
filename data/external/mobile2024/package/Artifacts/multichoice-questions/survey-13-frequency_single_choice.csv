@@ -1,0 +1,7 @@
+AnswerOption,Count,Percentage
+Using only well-established and trusted libraries/frameworks,106,39.26%
+Regularly updating libraries/frameworks to their latest versions,92,34.07%
+Using vulnerability/security scanners,33,12.22%
+Rely on security reviews conducted by others on the libraries/framework,30,11.11%
+Other,9,3.33%
+Total,270,100.00%

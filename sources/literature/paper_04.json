@@ -1,0 +1,35 @@
+{
+  "doi": "10.1109/icse-seip66354.2025.00054",
+  "title": "“Immediateshortterm3mthsafterthatlol”: Developer Secure-Coding Sentiment, Practice and Culture in Organisations",
+  "publisher": "IEEE",
+  "venue": "2025 IEEE/ACM 47th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+  "type": "proceedings-article",
+  "authors": [
+    {
+      "given": "Ita",
+      "family": "Ryan"
+    },
+    {
+      "given": "Utz",
+      "family": "Roedig"
+    },
+    {
+      "given": "Klaas-Jan",
+      "family": "Stol"
+    }
+  ],
+  "published": [
+    [
+      2025,
+      4,
+      27
+    ]
+  ],
+  "url": "https://doi.org/10.1109/icse-seip66354.2025.00054",
+  "links": [
+    {
+      "url": "http://xplorestaging.ieee.org/ielx8/11121614/11121615/11121680.pdf?arnumber=11121680",
+      "content_type": "unspecified"
+    }
+  ]
+}

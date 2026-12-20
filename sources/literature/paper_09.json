@@ -1,0 +1,42 @@
+{
+  "doi": "10.1186/s42400-020-00064-4",
+  "title": "Sifu - a cybersecurity awareness platform with challenge assessment and intelligent coach",
+  "publisher": "Springer Science and Business Media LLC",
+  "venue": "Cybersecurity",
+  "type": "journal-article",
+  "authors": [
+    {
+      "given": "Tiago",
+      "family": "Espinha Gasiba"
+    },
+    {
+      "given": "Ulrike",
+      "family": "Lechner"
+    },
+    {
+      "given": "Maria",
+      "family": "Pinto-Albuquerque"
+    }
+  ],
+  "published": [
+    [
+      2020,
+      12
+    ]
+  ],
+  "url": "https://doi.org/10.1186/s42400-020-00064-4",
+  "links": [
+    {
+      "url": "http://link.springer.com/content/pdf/10.1186/s42400-020-00064-4.pdf",
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "http://link.springer.com/article/10.1186/s42400-020-00064-4/fulltext.html",
+      "content_type": "text/html"
+    },
+    {
+      "url": "http://link.springer.com/content/pdf/10.1186/s42400-020-00064-4.pdf",
+      "content_type": "application/pdf"
+    }
+  ]
+}
