@@ -1,5 +1,5 @@
 {
-  "name": "secure-coding-survey-analytics",
+  "name": "bao-mat-phan-mem-kien-thuc-dong-luc",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -39,7 +39,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Trun26/bao-mat-phan-mem-assal.git"
+    "url": "https://github.com/Trun26/bao-mat-phan-mem-kien-thuc-dong-luc.git"
   },
   "author": "Đào Quốc Trung"
 }

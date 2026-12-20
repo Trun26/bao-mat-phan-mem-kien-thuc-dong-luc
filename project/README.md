@@ -4,7 +4,7 @@
 
 - Sinh viên: Đào Quốc Trung — MSSV 1150080121.
 - Giảng viên hướng dẫn: Phạm Trọng Huynh.
-- Repository: https://github.com/Trun26/bao-mat-phan-mem-assal
+- Repository: https://github.com/Trun26/bao-mat-phan-mem-kien-thuc-dong-luc
 - Bài báo gốc: Assal và cộng sự, [Software security in practice: knowledge and motivation](https://doi.org/10.1093/cybsec/tyaf005).
 
 ## Project thực hiện gì?
@@ -18,8 +18,8 @@ Bài Assal sử dụng phỏng vấn và Grounded Theory; mô hình là khung gi
 Cần **Node.js 24.x** và npm. Không cần Python hoặc Docker.
 
 ```powershell
-git clone https://github.com/Trun26/bao-mat-phan-mem-assal.git
-cd bao-mat-phan-mem-assal/project
+git clone https://github.com/Trun26/bao-mat-phan-mem-kien-thuc-dong-luc.git
+cd bao-mat-phan-mem-kien-thuc-dong-luc/project
 npm ci
 npm run verify
 npm start
