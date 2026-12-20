@@ -25,7 +25,7 @@ npm run verify
 npm start
 ```
 
-Mở **http://127.0.0.1:3039/#corpus-review** trong trình duyệt. Giữ terminal đang chạy; Ctrl+C để dừng. Trên Windows có thể bấm **CHAY_WEB.cmd** sau khi cài Node.js. Nếu cổng 3039 đang được dùng, dừng bản chạy cũ hoặc đặt biến môi trường PORT trước khi chạy.
+Sau khi khởi động, dùng địa chỉ do chương trình in ra để xem giao diện và giữ terminal đang chạy. Ctrl+C hoặc đóng terminal sẽ dừng phần mềm. Trên Windows có thể nhấp đúp **CHAY_WEB.cmd** trong thư mục đã giải nén sau khi cài Node.js; lần dùng sau cần chạy tệp này lại.
 
 ## Chạy lại phần chính
 
