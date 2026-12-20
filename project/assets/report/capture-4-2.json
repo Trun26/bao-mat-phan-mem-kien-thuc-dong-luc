@@ -1,0 +1,17 @@
+{
+  "captured_utc": "2026-12-20T06:25:57.881Z",
+  "method": "Unmodified real application, headless Chrome, screenshot of the main content area",
+  "viewport": {
+    "width": 1240,
+    "height": 1000
+  },
+  "deviceScaleFactor": 3,
+  "clip": {
+    "x": 284,
+    "y": 260.75,
+    "width": 916,
+    "height": 618.703125
+  },
+  "source": "Ứng dụng project chạy trên localhost, mục Bài gốc Assal, hai bảng số liệu công khai.",
+  "sha256": "956fde585fbaaaa8bf4d15999b4275110c963d44f26a898f7d8d43dca1d1bb67"
+}
