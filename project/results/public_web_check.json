@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-20T04:48:04.726Z",
+  "checked_utc": "2026-12-20T05:37:05.753Z",
   "source": "Clean public submission clone, dependencies installed by npm ci",
   "passed": true,
   "checks": [
@@ -36,7 +36,7 @@
     {
       "path": "/api/full-corpus",
       "status": 200,
-      "bytes": 1206082
+      "bytes": 1206188
     },
     {
       "path": "/api/framework",
